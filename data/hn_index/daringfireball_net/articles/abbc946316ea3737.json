@@ -1,0 +1,30 @@
+{
+  "id": "abbc946316ea3737",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 42544367,
+  "story_title": "OpenAI’s board, paraphrased: ‘All we need is unimaginable sums of money’",
+  "story_date": "2024-12-29",
+  "story_timestamp": 1735495596,
+  "story_url": "https://daringfireball.net/2024/12/openai_unimaginable",
+  "final_url": "https://daringfireball.net/2024/12/openai_unimaginable",
+  "hn_score": 325,
+  "hn_comments": 313,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42544367",
+  "title": "OpenAI’s Board, Paraphrased: ‘To Succeed, All We Need Is Unimaginable Sums of Money’",
+  "text": "OpenAI’s Board, Paraphrased: ‘To Succeed, All We Need Is Unimaginable Sums of Money’\n\nFrom an un-bylined post from OpenAI’s board of directors on Friday:\n\nThe hundreds of billions of dollars that major companies are now investing into AI development show what it will really take for OpenAI to continue pursuing the mission. We once again need to raise more capital than we’d imagined. Investors want to back us but, at this scale of capital, need conventional equity and less structural bespokeness.\n\nMy take on OpenAI is that both of the following are true:\n\nOpenAI currently offers, by far, the best product experience of any AI chatbot assistant.\n\nThere is no technical moat in this field, and so OpenAI is the epicenter of an investment bubble.\n\nThus, effectively, OpenAI is to this decade’s generative-AI revolution what Netscape was to the 1990s’ Internet revolution. The revolution is real, but it’s ultimately going to be a commodity technology layer, not the foundation of a defensible proprietary moat. In 1995, investors mistakenly thought investing in Netscape was a good way to bet on the future of the open Internet and the World Wide Web in particular. Investing in OpenAI today is a bit like that — generative AI technology has a bright future and is transforming the world, but it’s wishful thinking that the breakthrough client implementation is going to form the basis of a lasting industry titan.\n\nThere’s even a loosely similar origin story. Netscape started life as Mosaic , a free-of-charge browser that debuted in January 1993 and instantly revolutionized the nascent-but-still-obscure World Wide Web by adding support for images. Mosaic was developed and released by a team led by Marc Andreessen at the National Center for Supercomputing Applications ( NCSA ). A year later Andreessen and his team left NCSA and, with Silicon Graphics founder James Clark, founded Netscape Communications Corporation, using the Mosaic browser as the foundation for Netscape Navigator. OpenAI’s whole “ forget about this being a public-benefit thing, let’s make it a for-profit thing ” transition is very reminiscent of the Mosaic-to-Netscape transition.\n\nThe biggest difference is that Netscape went public quickly , and that’s when the investment money poured in. NCSA Mosaic debuted in January 1993 and Netscape’s IPO was just 2.5 years later, in August 1995. OpenAI has raised tens of billions of dollars already — $13 billion from Microsoft alone — while still in this uncertain transition from an ostensibly not-for-profit foundation to a totally-for-profit company.\n\nOpenAI’s board now stating “We once again need to raise more capital than we’d imagined” less than three months after raising another $6.6 billion at a valuation of $157 billion sounds alarmingly like a Ponzi scheme — an argument akin to “ Trust us, we can maintain our lead, and all it will take is a never-ending stream of infinite investment. ”\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3006,
+    "paragraph_count": 11
+  },
+  "content_hash": "ea15ce0018048d48eff92f8ae46fbe08600ed837",
+  "fetched_at": "2026-02-11T23:45:07+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

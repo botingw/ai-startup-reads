@@ -1,0 +1,30 @@
+{
+  "id": "d37b8ecb9f9f2518",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 20178672,
+  "story_title": "The New Dropbox Sucks",
+  "story_date": "2019-06-13",
+  "story_timestamp": 1560446422,
+  "story_url": "https://daringfireball.net/linked/2019/06/13/dropbox-sucks",
+  "final_url": "https://daringfireball.net/linked/2019/06/13/dropbox-sucks",
+  "hn_score": 124,
+  "hn_comments": 58,
+  "hn_item_url": "https://news.ycombinator.com/item?id=20178672",
+  "title": "The New Dropbox Sucks",
+  "text": "Today, we’re unveiling the new Dropbox. It’s the Dropbox you know and love, but better. It’s a single workspace to organize your content, connect your tools, and bring everyone together, wherever you are. The first thing you’ll notice is an all-new Dropbox desktop app that we’re introducing today through our early access program. It’s more than an app, though — it’s a completely new experience.\n\nI don’t want any of this. All I want from Dropbox is a folder that syncs perfectly across my devices and allows sharing with friends and colleagues. That’s it: a folder that syncs with sharing. And that’s what Dropbox was.\n\nNow it’s a monstrosity that embeds its own incredibly resource-heavy web browser engine . In a sense Steve Jobs was right — the old Dropbox was a feature not a product. But it was a feature well-worth paying for, and which made millions of people very happy.\n\nIf iCloud Drive folder sharing works as well as promised when it ships this fall, I’ll probably ditch Dropbox completely. There’s simply no clarity to this new Dropbox. I don’t even understand much of what Dropbox is saying it can do. I think they’re trying to be Slack or something? I already have Slack. All I want is a folder that syncs, with sharing.\n\nSee Also: Michael Tsai’s roundup of links .\n\n★ Thursday, 13 June 2019\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1384,
+    "paragraph_count": 7
+  },
+  "content_hash": "ac37a8ad922626007d038742b8d021ebcd55bd76",
+  "fetched_at": "2026-02-11T23:45:10+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

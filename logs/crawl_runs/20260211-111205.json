@@ -1,0 +1,44 @@
+{
+  "started_at": "2026-02-11T17:11:06+00:00",
+  "ended_at": "2026-02-11T17:12:05+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "output_root": "data/domains",
+    "max_domains": 100,
+    "domain": "krebsonsecurity.com",
+    "max_urls_per_domain": 25,
+    "crawl_depth": 2,
+    "crawl_pages_per_domain": 8,
+    "min_article_chars": 200,
+    "dry_run": false
+  },
+  "domain_results": [
+    {
+      "domain": "krebsonsecurity.com",
+      "rank": 2,
+      "adapter": "krebsonsecurity",
+      "discovered_urls": 25,
+      "fetched_articles": 25,
+      "saved_articles": 23,
+      "skipped_existing": 0,
+      "skipped_duplicate_content": 2,
+      "skipped_non_html": 0,
+      "fetch_failures": 0,
+      "extraction_failures": 0,
+      "discovery_counts": {
+        "feed": 22,
+        "sitemap": 11847,
+        "crawl": 0
+      },
+      "errors": []
+    }
+  ],
+  "totals": {
+    "domains": 1,
+    "discovered_urls": 25,
+    "fetched_articles": 25,
+    "saved_articles": 23,
+    "fetch_failures": 0,
+    "extraction_failures": 0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "domain": "krebsonsecurity.com",
+  "base_url": "https://krebsonsecurity.com/",
+  "adapter": "krebsonsecurity",
+  "notes": "Adjust include/exclude rules here when adding custom domain tuning."
+}

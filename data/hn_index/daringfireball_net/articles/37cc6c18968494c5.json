@@ -1,0 +1,30 @@
+{
+  "id": "37cc6c18968494c5",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 28634027,
+  "story_title": "Apple's Texas-Sized Problem",
+  "story_date": "2021-09-23",
+  "story_timestamp": 1632410807,
+  "story_url": "https://daringfireball.net/linked/2021/09/23/apple-texas-sized-problem",
+  "final_url": "https://daringfireball.net/linked/2021/09/23/apple-texas-sized-problem",
+  "hn_score": 104,
+  "hn_comments": 157,
+  "hn_item_url": "https://news.ycombinator.com/item?id=28634027",
+  "title": "Apple’s Texas-Sized Problem",
+  "text": "Judd Legum, writing at Popular Information:\n\nOn Friday, CEO Tim Cook answered a question about Apple’s stance on the Texas ban at an all-staff meeting . Cook said that “the company was looking into whether it could aid the legal fight against the new law.” Apple has considerable leverage over the abortion debate in Texas and across the country — but it is not related to its ability to pay for lawyers. Apple’s leverage rests in its status as a major employer and driver of economic growth. If Apple believes that its employees should be able to “make their own decisions regarding their reproductive health,” it could publicly state that it will not expand its workforce in states that limit abortion rights. That would have a major influence not only in Texas but in numerous states considering following Texas’ lead .\n\nLast week, TechCrunch published the text of a company-wide memo posted to an internal Apple message board regarding Texas’s near-outlawing of abortion. It began:\n\nA message about women’s reproductive health care At Apple, we support our employees’ rights to make their own decisions regarding their reproductive health.\n\nLegum is right — it’s untenable for Apple, or any other company, to “support our employees’ rights to make their own decisions regarding their reproductive health” and ask any woman to work for the company in a state with a law like Texas’s. An immediate hiring and construction freeze in Texas — explicitly tied to this outrageous law (which makes no exceptions for rape or incest) — is the only tenable action compatible with Apple’s stated values.\n\nDavid Simon, linking to Legum’s post :\n\nIf an employer, this is beyond politics. I’m turning in scripts next month on an HBO non-fiction miniseries based on events in Texas, but I can’t and won’t ask female cast/crew to forgo civil liberties to film there. What else looks like Dallas/Ft. Worth?\n\nThat’s the answer. You move your business out of Texas. Any company that expands or initiates new operations in Texas implicitly supports Texas’s abortion ban.\n\n★ Thursday, 23 September 2021\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2160,
+    "paragraph_count": 10
+  },
+  "content_hash": "9ac045c0d4537f23e5a7d3f745edf3f5c7b07eee",
+  "fetched_at": "2026-02-11T23:45:10+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

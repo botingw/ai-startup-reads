@@ -1,0 +1,30 @@
+{
+  "id": "f6da62c799349ebd",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 41426982,
+  "story_title": "Owners of 1-Time Passcode Theft Service Plead Guilty",
+  "story_date": "2024-09-02",
+  "story_timestamp": 1725281793,
+  "story_url": "https://krebsonsecurity.com/2024/09/owners-of-1-time-passcode-theft-service-plead-guilty",
+  "final_url": "https://krebsonsecurity.com/2024/09/owners-of-1-time-passcode-theft-service-plead-guilty/",
+  "hn_score": 183,
+  "hn_comments": 111,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41426982",
+  "title": "Owners of 1-Time Passcode Theft Service Plead Guilty",
+  "text": "Three men in the United Kingdom have pleaded guilty to operating otp[.]agency , a once popular online service that helped attackers intercept the one-time passcodes (OTPs) that many websites require as a second authentication factor in addition to passwords.\n\nLaunched in November 2019, OTP Agency was a service for intercepting one-time passcodes needed to log in to various websites. Scammers who had already stolen someone’s bank account credentials could enter the target’s phone number and name, and the service would initiate an automated phone call to the target that warned them about unauthorized activity on their account.\n\nThe call would prompt the target to enter a one-time passcode that was sent to the user via SMS when the thieves attempted to log in. Any codes shared by the target were then relayed to the scammer’s user panel at the OTP Agency website.\n\nA statement published Aug. 30 by the U.K.’s National Crime Agency (NCA) said three men pleaded guilty to running OTP Agency: Callum Picari , 22, from Hornchurch, Essex; Vijayasidhurshan Vijayanathan , 21, from Aylesbury, Buckinghamshire; and Aza Siddeeque , 19, from Milton Keynes, Buckinghamshire.\n\nKrebsOnSecurity profiled OTP Agency in a February 2021 story about arrests tied to another phishing-related service based in the U.K. Someone claiming to represent OTP Agency then posted several comments on the piece, wherein they claimed the story was libelous and that they were a legitimate anti-fraud service. However, the service’s Telegram channel clearly showed its proprietors had built OTP Agency with one purpose in mind: To help their customers take over online accounts.\n\nWithin hours of that publication, OTP Agency shuttered its website and announced it was closing up shop and purging its user database. The NCA said the February 2021 story prompted a panicked message exchange between Picari and Vijayanathan:\n\nPicari said: bro we are in big trouble… U will get me bagged… Bro delete the chat Vijayanathan: Are you sure Picari: So much evidence in there Vijayanathan: Are you 100% sure Picari: It’s so incriminating…Take a look and search ‘fraud’…Just think of all the evidence…that we cba to find…in the OTP chat…they will find Vijayanathan: Exactly so if we just shut EVERYTHING down Picari: They went to our first ever msg…We look incriminating…if we shut down…I say delete the chat…Our chat is Fraud 100% Vijayanathan : Everyone with a brain will tell you stop it here and move on Picari: Just because we close it doesn’t mean we didn’t do it…But deleting our chat…Will f*^k their investigations…There’s nothing fraudulent on the site\n\nDespite deleting its Telegram channel, OTP Agency evidently found it difficult to walk away from its customers (and/or the money). Instead of shutting down as Vijayanathan wisely advised, just a few days later OTP Agency was communicating with customers on a new Telegram channel , offering a new login page and assuring existing customers that their usernames, passwords and balances would remain the same.\n\nOTP Agency, immediately after their initial shutdown, telling customers their existing logins will still work.\n\nBut that revival would be short-lived. The NCA said the site was taken offline less than a month later when the trio were arrested. NCA investigators said more than 12,500 people were targeted by OTP Agency users during the 18 months the service was active.\n\nPicari was the owner, developer and main beneficiary of the service, and his personal information and ownership of OTP Agency was revealed in February 2020 in a “dox” posted to the now-defunct English-language cybercrime forum Raidforums . The NCA said it began investigating the service in June 2020.\n\nThe OTP Agency operators who pleaded guilty to running the service; Aza Siddeeque, Callum Picari, and Vijayasidhurshan Vijayanathan.\n\nOTP Agency might be gone, but several other similar OTP interception services are still in operation and accepting new customers, including a long-running service KrebsOnSecurity profiled in September 2021 called SMSRanger . More on SMSRanger in an upcoming post.\n\nText messages, emails and phone calls warning recipients about potential fraud are some of the most common scam lures. If someone (or something) calls saying they’re from your bank, or asks you to provide any personal or financial information, do not respond . Just hang up, full stop.\n\nIf the call has you worried about the security and integrity of your account, check the account status online, or call your financial institution — ideally using a phone number that came from the bank’s Web site or from the back of your payment card.\n\nFurther reading: When in Doubt, Hang Up, Look Up, and Call Back\n\nThis entry was posted on Monday 2nd of September 2024 12:46 PM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4777,
+    "paragraph_count": 17
+  },
+  "content_hash": "8d56053de5c1d4eef0b05bb8af023206ebb946c0",
+  "fetched_at": "2026-02-11T23:44:01+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "d29b98aefe1f9c2f",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 43043752,
+  "story_title": "Apple Resumes Advertising on X",
+  "story_date": "2025-02-13",
+  "story_timestamp": 1739479443,
+  "story_url": "https://daringfireball.net/linked/2025/02/12/apple-advertising-x",
+  "final_url": "https://daringfireball.net/linked/2025/02/12/apple-advertising-x",
+  "hn_score": 133,
+  "hn_comments": 108,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43043752",
+  "title": "Apple Has Resumed Advertising on X for the First Time Since Late 2023",
+  "text": "Joe Rossignol, MacRumors:\n\nApple this month started advertising on X for the first time in more than a year. The company had stopped advertising on the social media platform in November 2023 following controversial remarks made by its owner Elon Musk. For example, the @Apple account is running an ad promoting Safari’s privacy features. The ad was spotted by MacRumors contributor Aaron Perris . The @AppleTV account has also been running ads for the Apple TV+ show Severance.\n\nThe November 2023 outrage was in response to, among other things, Musk replying “You have said the actual truth” to a tweet from a rando that stated “I’m deeply disinterested in giving the tiniest shit now about western Jewish populations coming to the disturbing realization that those hordes of minorities that support flooding their country don’t exactly like them too much. You want truth said to your face, there it is.”\n\nMusk clearly learned his lesson. Since then, he’s been lying low, out of the public eye, and refraining from any sort of controversial statements or actions. He barely even tweets anymore. The one and only time I can recall him even being in the news in the last 18 months was this year-ago profile in the Wall Street Journal documenting Musk’s health and nutrition regimen. So it’s all cool now and Apple feels comfortable advertising on the social network Musk wholly owns.\n\n★ Wednesday, 12 February 2025\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1488,
+    "paragraph_count": 6
+  },
+  "content_hash": "08a7f61415f6cc82d574ea81004b21e29521ccb1",
+  "fetched_at": "2026-02-11T23:45:09+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

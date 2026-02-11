@@ -1,0 +1,30 @@
+{
+  "id": "f54ff28a19117d8c",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 38162597,
+  "story_title": "Who's behind the SWAT USA reshipping service?",
+  "story_date": "2023-11-06",
+  "story_timestamp": 1699260955,
+  "story_url": "https://krebsonsecurity.com/2023/11/whos-behind-the-swat-usa-reshipping-service",
+  "final_url": "https://krebsonsecurity.com/2023/11/whos-behind-the-swat-usa-reshipping-service/",
+  "hn_score": 154,
+  "hn_comments": 180,
+  "hn_item_url": "https://news.ycombinator.com/item?id=38162597",
+  "title": "Who’s Behind the SWAT USA Reshipping Service?",
+  "text": "Last week, KrebsOnSecurity broke the news that one of the largest cybercrime services for laundering stolen merchandise was hacked recently, exposing its internal operations, finances and organizational structure. In today’s Part II, we’ll examine clues about the real-life identity of “ Fearlless ,” the nickname chosen by the proprietor of the SWAT USA Drops service.\n\nBased in Russia, SWAT USA recruits people in the United States to reship packages containing pricey electronics that are purchased with stolen credit cards. As detailed in this Nov. 2 story , SWAT currently employs more than 1,200 U.S. residents, all of whom will be cut loose without a promised payday at the end of their first month reshipping stolen goods.\n\nThe current co-owner of SWAT, a cybercriminal who uses the nickname “Fearlless,” operates primarily on the cybercrime forum Verified . This Russian-language forum has tens of thousands of members, and it has suffered several hacks that exposed more than a decade’s worth of user data and direct messages.\n\nJanuary 2021 posts on Verified show that Fearlless and his partner Universalo purchased the SWAT reshipping business from a Verified member named SWAT, who’d been operating the service for years. SWAT agreed to transfer the business in exchange for 30 percent of the net profit over the ensuing six months.\n\nCyber intelligence firm Intel 471 says Fearlless first registered on Verified in February 2013. The email address Fearlless used on Verified leads nowhere, but a review of Fearlless’ direct messages on Verified indicates this user originally registered on Verified a year earlier as a reshipping vendor, under the alias “ Apathyp .”\n\nThere are two clues supporting the conclusion that Apathyp and Fearlless are the same person. First, the Verified administrators warned Apathyp he had violated the forum’s rules barring the use of multiple accounts by the same person, and that Verified’s automated systems had detected that Apathyp and Fearlless were logging in from the same device. Second, in his earliest private messages on Verified, Fearlless told others to contact him on an instant messenger address that Apathyp had claimed as his.\n\nIntel 471 says Apathyp registered on Verified using the email address triploo@mail.ru . A search on that email address at the breach intelligence service Constella Intelligence found that a password commonly associated with it was “ niceone .” But the triploo@mail.ru account isn’t connected to much else that’s interesting except a now-deleted account at Vkontakte , the Russian answer to Facebook.\n\nHowever, in Sept. 2020, Apathyp sent a private message on Verified to the owner of a stolen credit card shop, saying his credentials no longer worked. Apathyp told the proprietor that his chosen password on the service was “ 12Apathy .”\n\nA search on that password at Constella reveals it was used by just four different email addresses, two of which are particularly interesting: gezze@yandex.ru and gezze@mail.ru . Constella discovered that both of these addresses were previously associated with the same password as triploo@mail.ru — “niceone,” or some variation thereof.\n\nConstella found that years ago gezze@mail.ru was used to create a Vkontakte account under the name Ivan Sherban (former password: “ 12niceone “) from Magnitogorsk, an industrial city in the southern region of Russia. That same email address is now tied to a Vkontakte account for an Ivan Sherban who lists his home as Saint Petersburg, Russia. Sherban’s profile photo shows a heavily tattooed, muscular and recently married individual with his beautiful new bride getting ready to drive off in a convertible sports car.\n\nA pivotal clue for validating the research into Apathyp/Fearlless came from the identity intelligence firm myNetWatchman , which found that gezze@mail.ru at one time used the passwords “ геззи1991 ” (gezze1991) and “ gezze18081991 .”\n\nCare to place a wager on when Vkontakte says is Mr. Sherban’s birthday? Ten points if you answered August 18 (18081991).\n\nMr. Sherban did not respond to multiple requests for comment.\n\nThis entry was posted on Monday 6th of November 2023 08:51 AM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4167,
+    "paragraph_count": 14
+  },
+  "content_hash": "bed58aac8044ba3a37ee7aa5ab0b7eba6fbab50b",
+  "fetched_at": "2026-02-11T23:44:17+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

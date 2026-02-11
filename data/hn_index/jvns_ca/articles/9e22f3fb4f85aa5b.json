@@ -1,0 +1,30 @@
+{
+  "id": "9e22f3fb4f85aa5b",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 18022149,
+  "story_title": "Build Impossible Programs",
+  "story_date": "2018-09-19",
+  "story_timestamp": 1537323767,
+  "story_url": "https://jvns.ca/blog/2018/09/18/build-impossible-programs",
+  "final_url": "https://jvns.ca/blog/2018/09/18/build-impossible-programs/",
+  "hn_score": 652,
+  "hn_comments": 124,
+  "hn_item_url": "https://news.ycombinator.com/item?id=18022149",
+  "title": "Build impossible programs",
+  "text": "Build impossible programs\n\nHello! My talk from Deconstruct this year ( “Build impossible programs” ) is up. It’s about my experience building a Ruby profiler. This is the second talk I’ve given about building a profiler – the first one ( Building a Ruby profiler ) was more of a tech deep dive. This one is a squishier talk about myths I believed about doing ambitious work and how a lot of those myths turn out not to be true.\n\nThere’s a transcript on Deconstruct’s site . They’re also gradually putting up the other talks from Deconstruct 2018 , which were generally excellent.\n\nAs usual these days I drew the slides by hand. It’s way easier/faster, and it’s more fun.\n\nOne extremely awesome thing that happened at Deconstruct was that Gary agreed to print 2300 zines to give away to folks at the conference. They all got taken home which was really nice to see :)\n\nAn awesome new Python profiler: py-spy! New zine: Help! I have a manager!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 941,
+    "paragraph_count": 6
+  },
+  "content_hash": "ad230fa6272bd78d1eb9b69a7dda56fb9277de9a",
+  "fetched_at": "2026-02-11T23:45:15+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

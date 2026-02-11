@@ -1,0 +1,30 @@
+{
+  "id": "6abb0d77388450b1",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 21378319,
+  "story_title": "SQLite is easy to compile",
+  "story_date": "2019-10-28",
+  "story_timestamp": 1572265255,
+  "story_url": "https://jvns.ca/blog/2019/10/28/sqlite-is-really-easy-to-compile",
+  "final_url": "https://jvns.ca/blog/2019/10/28/sqlite-is-really-easy-to-compile/",
+  "hn_score": 192,
+  "hn_comments": 54,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21378319",
+  "title": "SQLite is really easy to compile",
+  "text": "SQLite is really easy to compile\n\nIn the last week I’ve been working on another SQL website ( https://sql-steps.wizardzines.com/ , a list of SQL examples). I’m running all the queries on that site with sqlite, and I wanted to use window functions in one of the examples ( this one ).\n\nBut I’m using the version of sqlite from Ubuntu 18.04, and that version is too old and doesn’t support window functions. So I needed to upgrade sqlite!\n\nThis turned to out be surprisingly annoying (as usual), but in a pretty interesting way! I was reminded of some things about how executables and shared libraries work and it had a very satisfying conclusion. So I wanted to write it up here.\n\n(spoiler: the summary is that https://www.sqlite.org/howtocompile.html explains how to compile SQLite and it takes like 5 seconds to do and it’s 20x easier than my usual experiences compiling software from source)\n\nattempt 1: download a SQLite binary from their website\n\nThe SQLite download page has a link to a Linux binary for the SQLite command line tool. I downloaded it, it worked on my laptop, and I thought I was done.\n\nBut then I tried to run it on a build server I was using (Netlify), and I got this extremely strange error message: “File not found”. I straced it, and sure enough execve was returning the error code ENOENT, which means “File not found”. This was kind of maddening because the file was DEFINITELY there and it had the correct permissions and everything.\n\nI googled this problem (by searching “execve enoent”), found this stack overflow answer , which pointed out that to run a binary, you don’t just need the binary to exist! You also need its loader to exist. (the path to the loader is inside the binary)\n\nTo see the path for the loader you can use ldd , like this:\n\n$ ldd sqlite3 linux-gate.so.1 (0xf7f9d000) libdl.so.2 => /lib/i386-linux-gnu/libdl.so.2 (0xf7f70000) libm.so.6 => /lib/i386-linux-gnu/libm.so.6 (0xf7e6e000) libz.so.1 => /lib/i386-linux-gnu/libz.so.1 (0xf7e4f000) libc.so.6 => /lib/i386-linux-gnu/libc.so.6 (0xf7c73000) /lib/ld-linux.so.2\n\nSo /lib/ld-linux.so.2 is the loader,and that file doesn’t exist on the build server, probably because that Xenial installation didn’t have support for 32-bit binaries (?), and I needed to try something different.\n\nattempt 2: install the Debian sqlite3 package\n\nOkay, I thought, maybe I can install the sqlite package from debian testing . Trying to install a package from a different Debian version that I’m not using is literally never a good idea, but for some reason I decided to try it anyway.\n\nDoing this completely unsurprisingly broke the sqlite installation on my computer (which also broke git), but I managed to recover from that with a bunch of sudo dpkg --purge --force-all libsqlite3-0 and make everything that depended on sqlite work again.\n\nattempt 3: extract the Debian sqlite3 package\n\nI also briefly tried to just extract the sqlite3 binary from the Debian sqlite package and run it. Unsurprisingly, this also didn’t work, but in a more understandable way: I had an older version of libreadline (.so.7) and it wanted .so.8.\n\n$ ./usr/bin/sqlite3 ./usr/bin/sqlite3: error while loading shared libraries: libreadline.so.8: cannot open shared object file: No such file or directory\n\nattempt 4: compile it from source\n\nThe whole reason I spent all this time trying to download sqlite binaries is that I assumed it would be annoying or time consuming to compile sqlite from source. But obviously downloading random sqlite binaries was not working for me at all, so I finally decided to try to compile it myself.\n\nHere are the directions: How to compile SQLite . And they’re the EASIEST THING IN THE UNIVERSE. Often compiling things feels like this:\n\nrealize i’m missing a dependency\n\nrun ./configure again\n\nthe compiler fails because actually i have the wrong version of some dependency\n\ngo do something else and try to find a binary\n\nCompiling SQLite works like this:\n\ndownload an amalgamation tarball from the download page\n\nrun gcc shell.c sqlite3.c -lpthread -ldl\n\nAll the code is in one file ( sqlite.c ), and there are no weird dependencies! It’s amazing.\n\nFor my specific use case I didn’t actually need threading support or readline support or anything, so I used the instructions on the compile page to create a very simple binary that only used libc and no other shared libraries.\n\n$ ldd sqlite3 linux-vdso.so.1 (0x00007ffe8e7e9000) libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fbea4988000) /lib64/ld-linux-x86-64.so.2 (0x00007fbea4d79000)\n\nthis is nice because it makes it easy to experiment with sqlite\n\nI think it’s cool that SQLite’s build process is so simple because in the past I’ve had fun editing sqlite’s source code to understand how its btree implementation works.\n\nThis isn’t really super surprising given what I know about SQLite (it’s made to work really well in restricted / embedded contexts, so it makes sense that it would be possible to compile it in a really simple/minimal way). But it is super nice!\n\nYour Linux Toolbox: a box set of my free zines Some research on shipping print zines",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 5103,
+    "paragraph_count": 35
+  },
+  "content_hash": "0a097df19d84f0525596e7f4b7bb01d282c8e7f8",
+  "fetched_at": "2026-02-11T23:45:41+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

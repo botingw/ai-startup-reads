@@ -1,0 +1,30 @@
+{
+  "id": "7dd2113e77220e9e",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42123909,
+  "story_title": "Qwen2.5-Coder-32B is an LLM that can code well that runs on my Mac",
+  "story_date": "2024-11-13",
+  "story_timestamp": 1731467807,
+  "story_url": "https://simonwillison.net/2024/Nov/12/qwen25-coder",
+  "final_url": "https://simonwillison.net/2024/Nov/12/qwen25-coder/",
+  "hn_score": 164,
+  "hn_comments": 65,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42123909",
+  "title": "Qwen2.5-Coder-32B is an LLM that can code well that runs on my Mac",
+  "text": "Simon Willison’s Weblog\n\nQwen2.5-Coder-32B is an LLM that can code well that runs on my Mac\n\nThere’s a whole lot of buzz around the new Qwen2.5-Coder Series of open source (Apache 2.0 licensed) LLM releases from Alibaba’s Qwen research team. On first impression it looks like the buzz is well deserved.\n\nQwen2.5-Coder-32B-Instruct has become the current SOTA open-source code model, matching the coding capabilities of GPT-4o.\n\nThat’s a big claim for a 32B model that’s small enough that it can run on my 64GB MacBook Pro M2. The Qwen published scores look impressive, comparing favorably with GPT-4o and Claude 3.5 Sonnet (October 2024) edition across various code-related benchmarks:\n\nHow about benchmarks from other researchers? Paul Gauthier’s Aider benchmarks have a great reputation and Paul reports :\n\nThe new Qwen 2.5 Coder models did very well on aider’s code editing benchmark. The 32B Instruct model scored in between GPT-4o and 3.5 Haiku. 84% 3.5 Sonnet, 75% 3.5 Haiku, 74% Qwen2.5 Coder 32B, 71% GPT-4o, 69% Qwen2.5 Coder 14B, 58% Qwen2.5 Coder 7B\n\nThat was for the Aider “whole edit” benchmark. The “diff” benchmark scores well too, with Qwen2.5 Coder 32B tying with GPT-4o (but a little behind Claude 3.5 Haiku).\n\nGiven these scores (and the positive buzz on Reddit ) I had to try it for myself.\n\nMy attempts to run the Qwen/Qwen2.5-Coder-32B-Instruct-GGUF Q8 using llm-gguf were a bit too slow, because I don’t have that compiled to use my Mac’s GPU at the moment.\n\nBut both the Ollama version and the MLX version worked great!\n\nI installed the Ollama version using:\n\nollama pull qwen2.5-coder:32b\n\nThat fetched a 20GB quantized file. I ran a prompt through that using my LLM tool and Sergey Alexandrov’s llm-ollama plugin like this:\n\nllm install llm-ollama llm models # Confirming the new model is present llm -m qwen2.5-coder:32b 'python function that takes URL to a CSV file and path to a SQLite database, fetches the CSV with the standard library, creates a table with the right columns and inserts the data'\n\nHere’s the result . The code worked, but I had to work around a frustrating ssl bug first (which wouldn’t have been an issue if I’d allowed the model to use requests or httpx instead of the standard library).\n\nI also tried running it using the Apple Silicon fast array framework MLX using the mlx-llm library directly, run via uv like this:\n\nuv run --with mlx-lm \\ mlx_lm.generate \\ --model mlx-community/Qwen2.5-Coder-32B-Instruct-8bit \\ --max-tokens 4000 \\ --prompt 'write me a python function that renders a mandelbrot fractal as wide as the current terminal'\n\nThat gave me a very satisfying result —when I ran the code it generated in a terminal I got this:\n\nMLX reported the following performance metrics:\n\nPrompt: 49 tokens, 95.691 tokens-per-sec Generation: 723 tokens, 10.016 tokens-per-sec Peak memory: 32.685 GB\n\nLet’s see how it does on the Pelican on a bicycle benchmark .\n\nllm -m qwen2.5-coder:32b 'Generate an SVG of a pelican riding a bicycle'\n\nQuestionable Pelican SVG drawings aside, this is a really promising development. 32GB is just small enough that I can run the model on my Mac without having to quit every other application I’m running, and both the speed and the quality of the results feel genuinely competitive with the current best of the hosted models.\n\nGiven that code assistance is probably around 80% of my LLM usage at the moment this is a meaningfully useful release for how I engage with this class of technology.\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is Qwen2.5-Coder-32B is an LLM that can code well that runs on my Mac by Simon Willison, posted on 12th November 2024 .\n\nPart of series LLMs on personal devices\n\nMany options for running Mistral models in your terminal using LLM - Dec. 18, 2023, 6:18 p.m.\n\nOptions for accessing Llama 3 from the terminal using LLM - April 22, 2024, 1:38 p.m.\n\nRunning Llama 3.2 Vision and Phi-3.5 Vision on a Mac with mistral.rs - Oct. 19, 2024, 4:14 p.m.\n\nQwen2.5-Coder-32B is an LLM that can code well that runs on my Mac - Nov. 12, 2024, 11:37 p.m.\n\nI can now run a GPT-4 class model on my laptop - Dec. 9, 2024, 3:08 p.m.\n\nDeepSeek-R1 and exploring DeepSeek-R1-Distill-Llama-8B - Jan. 20, 2025, 3:20 p.m.\n\nUsing pip to install a Large Language Model that's under 100MB - Feb. 7, 2025, 6:34 a.m.\n\nNext: Project: Civic Band - scraping and searching PDF meeting minutes from hundreds of municipalities\n\nPrevious: Visualizing local election results with Datasette, Observable and MapLibre GL\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4897,
+    "paragraph_count": 42
+  },
+  "content_hash": "8aa716c26ce85f20b940e39d9b0520260efff5fc",
+  "fetched_at": "2026-02-11T23:45:04+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

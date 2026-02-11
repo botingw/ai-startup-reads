@@ -1,0 +1,30 @@
+{
+  "id": "d7f3051b7f5fc950",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41638987,
+  "story_title": "Xkcd 1425 (Tasks) turns ten years old today",
+  "story_date": "2024-09-24",
+  "story_timestamp": 1727185070,
+  "story_url": "https://simonwillison.net/2024/Sep/24/xkcd-1425-turns-ten-years-old-today",
+  "final_url": "https://simonwillison.net/2024/Sep/24/xkcd-1425-turns-ten-years-old-today/",
+  "hn_score": 1003,
+  "hn_comments": 467,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41638987",
+  "title": "XKCD 1425 (Tasks) turns ten years old today",
+  "text": "Simon Willison’s Weblog\n\nXKCD 1425 (Tasks) turns ten years old today ( via ) One of the all-time great XKCDs. It's amazing that \"check whether the photo is of a bird\" has gone from PhD-level to trivially easy to solve (with a vision LLM , or CLIP , or ResNet+ImageNet among others).\n\nThe key idea still very much stands though. Understanding the difference between easy and hard challenges in software development continues to require an enormous depth of experience.\n\nI'd argue that LLMs have made this even worse.\n\nUnderstanding what kind of tasks LLMs can and cannot reliably solve remains incredibly difficult and unintuitive. They're computer systems that are terrible at maths and that can't reliably lookup facts!\n\nOn top of that, the rise of AI-assisted programming tools means more people than ever are beginning to create their own custom software.\n\nThese brand new AI-assisted proto-programmers are having a crash course in this easy-v.s.-hard problem.\n\nI saw someone recently complaining that they couldn't build a Claude Artifact that could analyze images, even though they knew Claude itself could do that. Understanding why that's not possible involves understanding how the CSP headers that are used to serve Artifacts prevent the generated code from making its own API calls out to an LLM!\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1720,
+    "paragraph_count": 13
+  },
+  "content_hash": "14e1efbe36dd9725cd34725e1b232833aaaf585b",
+  "fetched_at": "2026-02-11T23:44:40+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

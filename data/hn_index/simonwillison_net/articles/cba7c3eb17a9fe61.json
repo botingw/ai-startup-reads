@@ -1,0 +1,30 @@
+{
+  "id": "cba7c3eb17a9fe61",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 40954879,
+  "story_title": "Give people something to link to",
+  "story_date": "2024-07-13",
+  "story_timestamp": 1720872867,
+  "story_url": "https://simonwillison.net/2024/Jul/13/give-people-something-to-link-to",
+  "final_url": "https://simonwillison.net/2024/Jul/13/give-people-something-to-link-to/",
+  "hn_score": 326,
+  "hn_comments": 72,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40954879",
+  "title": "Give people something to link to so they can talk about your features and ideas",
+  "text": "Simon Willison’s Weblog\n\nGive people something to link to so they can talk about your features and ideas\n\nIf you have a project, an idea, a product feature, or anything else that you want other people to understand and have conversations about... give them something to link to!\n\nTwo illustrative examples are ChatGPT Code Interpreter and Boring Technology.\n\nChatGPT Code Interpreter is effectively invisible\n\nChatGPT Code Interpreter has been one of my favourite AI tools for over a year. It’s the feature of ChatGPT which allows the bot to write and then execute Python code as part of responding to your prompts. It’s incredibly powerful... and almost invisible! If you don’t know how to use prompts to activate the feature you may not realize it exists.\n\nOpenAI don’t even have a help page for it (and it very desperately needs documentation)—if you search their site you’ll find confusing technical docs about an API feature and misleading outdated forum threads .\n\nI evangelize this tool a lot , but OpenAI really aren’t helping me do that. I end up linking people to my code-interpreter tag page because it’s more useful than anything on OpenAI’s own site.\n\nCompare this with Claude’s similar Artifacts feature which at least has an easily discovered help page —though the Artifacts announcement post was shared with Claude 3.5 Sonnet so isn’t obviously linkable. Even that help page isn’t quite what I’m after. Features deserve dedicated pages!\n\nGitHub understand this: here are their feature landing pages for Codespaces and Copilot (I could even guess the URL for Copilot’s page based on the Codespaces one).\n\nUpdate: It turns out there IS documentation about Code Interpreter mode... but I failed to find it because it didn’t use those terms anywhere on the page! The title is Data analysis with ChatGPT .\n\nThis amuses me greatly because OpenAI have been oscillating on the name for this feature almost since they launched—Code Interpreter, then Advanced Data Analysis, now Data analysis with ChatGPT. I made fun of this last year .\n\nBoring Technology: an idea with a website\n\nDan McKinley coined the term Boring Technology in an essay in 2015 . The key idea is that any development team has a limited capacity to solve new problems which should be reserved for the things that make their product unique. For everything else they should pick the most boring and well-understood technologies available to them—stuff where any bugs or limitations have been understood and discussed online for years.\n\n(I’m very proud that Django has earned the honorific of “boring technology” in this context!)\n\nDan turned that essay into a talk, and then he turned that talk into a website with a brilliant domain name:\n\nboringtechnology.club\n\nThe idea has stuck. I’ve had many productive conversations about it, and more importantly if someone hasn’t heard the term before I can drop in that one link and they’ll be up to speed a few minutes later.\n\nI’ve tried to do this myself for some of my own ideas: baked data , git scraping and prompt injection all have pages that I frequently link people to. I never went as far as committing to a domain though and I think maybe that was a mistake—having a clear message that “this is the key page to link to” is a very powerful thing.\n\nThis is about both SEO and conversations\n\nOne obvious goal here is SEO: if someone searches for your product feature you want them to land on your own site, not surrender valuable attention to someone else who’s squatting on the search term.\n\nI personally value the conversation side of it even more. Hyperlinks are the best thing about the web—if I want to talk about something I’d much rather drop in a link to the definitive explanation rather than waste a paragraph (as I did earlier with Code Interpreter) explaining what the thing is for the upmteenth time!\n\nIf you have an idea, project or feature that you want people to understand and discuss, build it the web page it deserves. Give people something to link to!\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is Give people something to link to so they can talk about your features and ideas by Simon Willison, posted on 13th July 2024 .\n\nNext: Imitation Intelligence, my keynote for PyCon US 2024\n\nPrevious: Weeknotes: a livestream, a surprise keynote and progress on Datasette Cloud billing\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4722,
+    "paragraph_count": 32
+  },
+  "content_hash": "54c45e4468af0f115ef995399404318c256b2273",
+  "fetched_at": "2026-02-11T23:44:51+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

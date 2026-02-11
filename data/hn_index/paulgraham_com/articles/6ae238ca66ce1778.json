@@ -1,0 +1,30 @@
+{
+  "id": "6ae238ca66ce1778",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 18300458,
+  "story_title": "How to Raise Money (2013)",
+  "story_date": "2018-10-25",
+  "story_timestamp": 1540457379,
+  "story_url": "http://paulgraham.com/fr.html",
+  "final_url": "https://paulgraham.com/fr.html",
+  "hn_score": 168,
+  "hn_comments": 61,
+  "hn_item_url": "https://news.ycombinator.com/item?id=18300458",
+  "title": "How to Raise Money",
+  "text": "I think in general we've done ok at fundraising, but I managed to screw up twice at the exact same thing — trying to focus on building the company and fundraising at the same time.\n\nThis is the most important section. I think it might bear stating even more clearly. \"Investors will deliberately affect more interest than they have to preserve optionality. If an investor seems very interested in you, they still probably won't invest. The solution for this is to assume the worst — that an investor is just feigning interest — until you get a definite commitment.\"\n\nInvestors are professional negotiators and can negotiate on the spot very easily. If only one founder is in the room, you can say \"I need to circle back with my co-founder\" before making any commitments. I used to do this all the time.\n\nIt's hard to mentally deal with the sheer scale of rejection in fundraising and if you are not in the right mindset you will fail. Users may love you but these supposedly smart investors may not understand you at all. At this point for me, rejection still rankles but I've come to accept that investors are just not super thoughtful for the most part and you need to play the game according to certain somewhat depressing rules (many of which you are listing) in order to win.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1280,
+    "paragraph_count": 4
+  },
+  "content_hash": "5b77d98e3edaa28ab6c71f23aeab21a11f8ab9e4",
+  "fetched_at": "2026-02-11T23:42:37+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

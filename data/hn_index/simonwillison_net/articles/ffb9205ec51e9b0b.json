@@ -1,0 +1,30 @@
+{
+  "id": "ffb9205ec51e9b0b",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 44094980,
+  "story_title": "GitHub issues is almost the best notebook in the world",
+  "story_date": "2025-05-26",
+  "story_timestamp": 1748230884,
+  "story_url": "https://simonwillison.net/2025/May/26/notes",
+  "final_url": "https://simonwillison.net/2025/May/26/notes/",
+  "hn_score": 314,
+  "hn_comments": 195,
+  "hn_item_url": "https://news.ycombinator.com/item?id=44094980",
+  "title": "GitHub issues for notes",
+  "text": "Simon Willison’s Weblog\n\nGitHub issues is almost the best notebook in the world.\n\nFree and unlimited, for both public and private notes.\n\nComprehensive Markdown support, including syntax highlighting for almost any language. Plus you can drag and drop images or videos directly onto a note.\n\nIt has fantastic inter-linking abilities. You can paste in URLs to other issues (in any other repository on GitHub) in a markdown list like this :\n\n- https://github.com/simonw/llm/issues/1078 - https://github.com/simonw/llm/issues/1080\n\nYour issue will pull in the title of the other issue, plus that other issue will get back a link to yours - taking issue visibility rules into account.\n\nIt has excellent search, both within a repo, across all of your repos or even across the whole of GitHub if you've completely forgotten where you put something.\n\nIt has a comprehensive API, both for exporting notes and creating and editing new ones. Add GitHub Actions, triggered by issue events, and you can automate it to do almost anything.\n\nThe one missing feature? Synchronized offline support. I still mostly default to Apple Notes on my phone purely because it works with or without the internet and syncs up with my laptop later on.\n\nA few extra notes inspired by the discussion of this post on Hacker News:\n\nI'm not worried about privacy here. A lot of companies pay GitHub a lot of money to keep the source code and related assets safe. I do not think GitHub are going to sacrifice that trust to \"train a model\" or whatever.\n\nThere is always the risk of bug that might expose my notes, across any note platform. That's why I keep things like passwords out of my notes!\n\nNot paying and not self-hosting is a very important feature. I don't want to risk losing my notes to a configuration or billing error!\n\nThe thing where notes can include checklists using - [ ] item syntax is really useful. You can even do - [ ] #ref to reference another issue and the checkbox will be automatically checked when that other issue is closed.\n\nI've experimented with a bunch of ways of backing up my notes locally, such as github-to-sqlite . I'm not running any of them on cron on a separate machine at the moment, but I really should!\n\nI'll go back to pen and paper as soon as my paper notes can be instantly automatically backed up to at least two different continents.\n\nGitHub issues also scales ! microsoft/vscode has 195,376 issues. flutter/flutter has 106,572. I'm not going to run out of space.\n\nHaving my notes in a format that's easy to pipe into an LLM is really fun. Here's a recent example where I summarized a 50+ comment, 1.5 year long issue thread into a new comment using llm-fragments-github .\n\nI was curious how many issues and comments I've created on GitHub. With Claude's help I figured out you can get that using a GraphQL query:\n\n{ viewer { issueComments { totalCount } issues { totalCount } } }\n\nRunning that with the GitHub GraphQL Explorer tool gave me this:\n\n{ \"data\" : { \"viewer\" : { \"issueComments\" : { \"totalCount\" : 39087 }, \"issues\" : { \"totalCount\" : 9413 } } } }\n\nThat's 48,500 combined issues and comments!\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3531,
+    "paragraph_count": 29
+  },
+  "content_hash": "c2284251d086139442a70c153db6cdd205faf589",
+  "fetched_at": "2026-02-11T23:44:52+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

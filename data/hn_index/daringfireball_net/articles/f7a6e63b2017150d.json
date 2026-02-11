@@ -1,0 +1,30 @@
+{
+  "id": "f7a6e63b2017150d",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 40474236,
+  "story_title": "Publishing AI Slop Is a Choice",
+  "story_date": "2024-05-25",
+  "story_timestamp": 1716621952,
+  "story_url": "https://daringfireball.net/linked/2024/05/24/publishing-ai-slop-is-a-choice",
+  "final_url": "https://daringfireball.net/linked/2024/05/24/publishing-ai-slop-is-a-choice",
+  "hn_score": 167,
+  "hn_comments": 76,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40474236",
+  "title": "Publishing AI Slop Is a Choice",
+  "text": "From a New York Times story by Nico Grant, under the headline “Google’s A.I. Search Errors Cause a Furor Online”:\n\nWith each mishap, tech industry insiders have criticized the company for dropping the ball. But in interviews, financial analysts said Google needed to move quickly to keep up with its rivals, even if it meant growing pains. Google “doesn’t have a choice right now,” Thomas Monteiro, a Google analyst at Investing.com, said in an interview. “Companies need to move really fast, even if that includes skipping a few steps along the way. The user experience will just have to catch up.”\n\nThat quote is insane. There’s no reason Google had to enable this feature now. None. If their search monopoly has been losing share recently , it’s not because of rivals who are serving up AI-generated slop. It’s because even before this, Google’s search results quality was slipping in obvious ways . This is just making it worse. They’ve turned Google Search — the crown jewel of the company, arguably the greatest consumer product ever made — into the butt of jokes.\n\nLLM-powered search results are a bauble. The trust Google has built with users over the last 25 years is the most valuable asset the company owns. Google most certainly does have a choice, and they’ve chosen to erode that trust just so they can avoid accusations that they’re “behind”.\n\nBehind is where you want to be when those who are ahead are publishing nonsense.\n\n★ Friday, 24 May 2024\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1538,
+    "paragraph_count": 7
+  },
+  "content_hash": "f290a715fcc183e99fb54c716f34232961ec0f88",
+  "fetched_at": "2026-02-11T23:45:09+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

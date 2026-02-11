@@ -1,0 +1,30 @@
+{
+  "id": "26f26ee302a36286",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 32511086,
+  "story_title": "PayPal phishing scam uses invoices sent via PayPal",
+  "story_date": "2022-08-18",
+  "story_timestamp": 1660822506,
+  "story_url": "https://krebsonsecurity.com/2022/08/paypal-phishing-scam-uses-invoices-sent-via-paypal",
+  "final_url": "https://krebsonsecurity.com/2022/08/paypal-phishing-scam-uses-invoices-sent-via-paypal/",
+  "hn_score": 320,
+  "hn_comments": 133,
+  "hn_item_url": "https://news.ycombinator.com/item?id=32511086",
+  "title": "PayPal Phishing Scam Uses Invoices Sent Via PayPal",
+  "text": "Scammers are using invoices sent through PayPal.com to trick recipients into calling a number to dispute a pending charge. The missives — which come from Paypal.com and include a link at Paypal.com that displays an invoice for the supposed transaction — state that the user’s account is about to be charged hundreds of dollars. Recipients who call the supplied toll-free number to contest the transaction are soon asked to download software that lets the scammers assume remote control over their computer.\n\nKrebsOnSecurity recently heard from a reader who received an email from paypal.com that he immediately suspected was phony. The message’s subject read, “Billing Department of PayPal updated your invoice.”\n\nA copy of the phishing message included in the PayPal.com invoice.\n\nWhile the phishing message attached to the invoice is somewhat awkwardly worded, there are many convincing aspects of this hybrid scam. For starters, all of the links in the email lead to paypal.com. Hovering over the “View and Pay Invoice” button shows the button indeed wants to load a link at paypal.com, and clicking that link indeed brings up an active invoice at paypal.com.\n\nAlso, the email headers in the phishing message (PDF) show that it passed all email validation checks as being sent by PayPal, and that it was sent through an Internet address assigned to PayPal.\n\nBoth the email and the invoice state that “there is evidence that your PayPal account has been accessed unlawfully.” The message continues:\n\n“$600.00 has been debited to your account for the Walmart Gift Card purchase. This transaction will appear in the automatically deducted amount on PayPal activity after 24 hours. If you suspect you did not make this transaction, immediately contact us at the toll-free number….”\n\nHere’s the invoice that popped up when the “View and Pay Invoice” button was clicked:\n\nThe phony PayPal invoice, which was sent and hosted by PayPal.com.\n\nThe reader who shared this phishing email said he logged into his PayPal account and could find no signs of the invoice in question. A call to the toll-free number listed in the invoice was received by a man who answered the phone as generic “customer service,” instead of trying to spoof PayPal or Walmart. Very quickly into the conversation he suggested visiting a site called globalquicksupport[.]com to download a remote administration tool. It was clear then where the rest of this call was going .\n\nI can see this scam tricking a great many people, especially since both the email and invoice are sent through PayPal’s systems — which practically guarantees that the message will be successfully delivered. The invoices appear to have been sent from a compromised or fraudulent PayPal Business account , which allows users to send invoices like the one shown above. Details of this scam were shared Wednesday with PayPal’s anti-abuse (phishing@paypal.com) and media relations teams.\n\nPayPal said in a written statement that phishing attempts are common and can take many forms .\n\n“We have a zero-tolerance policy on our platform for attempted fraudulent activity, and our teams work tirelessly to protect our customers,” PayPal said. “We are aware of this well-known phishing scam and have put additional controls in place to mitigate this specific incident. Nonetheless, we encourage customers to always be vigilant online and to contact Customer Service directly if they suspect they are a target of a scam.”\n\nIt’s remarkable how well today’s fraudsters have adapted to hijacking the very same tools that financial institutions have long used to make their customers feel safe transacting online. It’s no accident that one of the most prolific scams going right now — the Zelle Fraud Scam — starts with a text message about an unauthorized payment that appears to come from your bank. After all, financial institutions have spent years encouraging customers to sign up for mobile alerts via SMS about suspicious transactions, and to expect the occasional inbound call about possibly fraudulent transactions.\n\nAlso, today’s scammers are less interested in stealing your PayPal login than they are in phishing your entire computer and online life with remote administration software, which seems to be the whole point of so many scams these days. Because why rob just one online account when you can plunder them all?\n\nThe best advice to sidestep phishing scams is to avoid clicking on links that arrive unbidden in emails, text messages and other mediums. Most phishing scams invoke a temporal element that warns of dire consequences should you fail to respond or act quickly. If you’re unsure whether the message is legitimate, take a deep breath and visit the site or service in question manually — ideally, using a browser bookmark to avoid potential typosquatting sites .\n\nThis entry was posted on Thursday 18th of August 2022 11:27 AM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4883,
+    "paragraph_count": 17
+  },
+  "content_hash": "bae164544268f73d23696fc2fbb738f34e9112d3",
+  "fetched_at": "2026-02-11T23:43:13+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

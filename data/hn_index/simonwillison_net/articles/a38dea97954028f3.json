@@ -1,0 +1,30 @@
+{
+  "id": "a38dea97954028f3",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 45820872,
+  "story_title": "I’m worried that they put co-pilot in Excel",
+  "story_date": "2025-11-05",
+  "story_timestamp": 1762314851,
+  "story_url": "https://simonwillison.net/2025/Nov/5/brenda",
+  "final_url": "https://simonwillison.net/2025/Nov/5/brenda/",
+  "hn_score": 494,
+  "hn_comments": 334,
+  "hn_item_url": "https://news.ycombinator.com/item?id=45820872",
+  "title": "A quote from Ada James",
+  "text": "Simon Willison’s Weblog\n\nI'm worried that they put co-pilot in Excel because Excel is the beast that drives our entire economy and do you know who has tamed that beast? Brenda. Who is Brenda? She is a mid-level employee in every finance department, in every business across this stupid nation and the Excel goddess herself descended from the heavens, kissed Brenda on her forehead and the sweat from Brenda's brow is what allows us to do capitalism. [...] She's gonna birth that formula for a financial report and then she's gonna send that financial report to a higher up and he's gonna need to make a change to the report and normally he would have sent it back to Brenda but he's like oh I have AI and AI is probably like smarter than Brenda and then the AI is gonna fuck it up real bad and he won't be able to recognize it because he doesn't understand Excel because AI hallucinates. You know who's not hallucinating? Brenda.\n\n— Ada James , @belligerentbarbies on TikTok\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1257,
+    "paragraph_count": 6
+  },
+  "content_hash": "fb08309b02ca19678c33998fa8ebc30c94e6b248",
+  "fetched_at": "2026-02-11T23:44:46+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

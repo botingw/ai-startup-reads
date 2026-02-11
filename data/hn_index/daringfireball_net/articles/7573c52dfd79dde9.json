@@ -1,0 +1,30 @@
+{
+  "id": "7573c52dfd79dde9",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 38496143,
+  "story_title": "Calling 'fake' on the iPhone computational photography glitch",
+  "story_date": "2023-12-02",
+  "story_timestamp": 1701476492,
+  "story_url": "https://daringfireball.net/linked/2023/12/01/fake-iphone-computational-photography-glitch",
+  "final_url": "https://daringfireball.net/linked/2023/12/01/fake-iphone-computational-photography-glitch",
+  "hn_score": 66,
+  "hn_comments": 37,
+  "hn_item_url": "https://news.ycombinator.com/item?id=38496143",
+  "title": "Calling ‘Fake’ on the ‘iPhone Computational Photography Glitch in a Bridal Shop’ Viral Photo",
+  "text": "Wesley Hillard, self-described “Rumor Expert”, writing at AppleInsider:\n\nA U.K. comedian and actor named Tessa Coates was trying on wedding dresses when a shocking photo of her was taken, according to her Instagram post shared by PetaPixel. The photo shows Coates in a dress in front of two mirrors, but each of the three versions of her had a different pose. One mirror showed her with her arms down, the other mirror showed her hands joined at her waist, and her real self was standing with her left arm at her side. To anyone who doesn’t know better, this could prove to be quite a shocking image.\n\nTo the contrary, to anyone who “knows better”, this image clearly seems fake. But it’s a viral sensation:\n\nCoates’s original post on Instagram has over 5,000 likes.\n\nA reposting from Trung Phan on Twitter has 8,500 likes, 1,600 retweets, and, if Twitter/X stats are to believed, over 1.8 million views.\n\nCoates, in her Instagram description, claims “This is a real photo, not photoshopped, not a pano, not a Live Photo”, but I’m willing to say she’s either lying or wrong about how the photo was taken. Doing so feels slightly uncomfortable, given that the post was meant to celebrate her engagement, but I just don’t buy it. These are three entirely different arm poses, not three moments in time fractions of a second apart — and all three poses in the image are perfectly sharp. iPhone photography just doesn’t work in a way that would produce this image. I’d feel less certain this was a fake if there were motion blur in the arms in the mirrors. You can get very weird-looking photos from an iPhone’s Pano mode , but again, Coates states this is not a Pano mode image. (Perhaps you can generate an image like this using a Google Pixel 8’s Best Take feature , but this is purportedly from an iPhone, which doesn’t have a feature like that. And even with Best Take, that’s a feature you invoke manually, using multiple original images as input. I don’t think any phone camera, let alone an iPhone, produces single still images such as this.)\n\nIn a thread on Threads , where several commenters are rightfully skeptical:\n\nTyler Stalman (who hosts a great podcast on photography and videography): Any iPhone photographer can confirm that this is not an image processing error, it would never look like this.\n\nDavid Imel (a writer/researcher for MKBHD): I really, REALLY do not think this is a real image. HDR on phones takes 5-7 frames with split-second exposure times. Whole process like .05 sec. Even a live photo is < 2 seconds. Even if the phone thought they were diff people it wouldn’t stitch like this and wouldn’t have time. This is spreading everywhere and it’s driving me insane.\n\nI challenge anyone who thinks this is legit to produce such an image using an iPhone with even a single mirror in the scene, let alone two. If I’m wrong, let me know.\n\nUpdate 1: Claude Zeins takes me up on my challenge.\n\nUpdate 2: In a long-winded story post , Coates says she went to an Apple Store for an explanation and was told by Roger, the “grand high wizard” of Geniuses at the store, that Apple is “beta testing” a feature like Google’s Best Take. Which is not something Apple does, and if they did do, would require her to have knowingly installed an iOS beta.\n\nUpdate 3: Best theory to date: it was, despite Coates’s claim to the contrary, taken in Panoramic mode .\n\n★ Friday, 1 December 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3471,
+    "paragraph_count": 15
+  },
+  "content_hash": "41114615c8a0fee43adc58abdb9e3583d0eeb1bf",
+  "fetched_at": "2026-02-11T23:45:12+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

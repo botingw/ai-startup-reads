@@ -1,0 +1,30 @@
+{
+  "id": "6e6df3ed6d5cdf37",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 23270232,
+  "story_title": "Siri, What Time Is It in London?",
+  "story_date": "2020-05-22",
+  "story_timestamp": 1590126018,
+  "story_url": "https://daringfireball.net/linked/2020/05/22/what-time-is-it-in-london",
+  "final_url": "https://daringfireball.net/2020/05/what_time_is_it_in_london",
+  "hn_score": 728,
+  "hn_comments": 748,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23270232",
+  "title": "‘What Time Is It in London?’",
+  "text": "‘What Time Is It in London?’\n\nNilay Patel asked this of Siri on his Apple Watch . After too long of a wait, he got the correct answer — for London Canada. I tried on my iPhone and got the same result. Stupid and slow is a heck of a combination.\n\nYou can argue that giving the time in London Ontario isn’t wrong per se, but that’s nonsense. The right answer is the common sense answer. If you had a human assistant and asked them “What’s the time in London?” and they honestly thought the best way to answer that question was to give you the time for the nearest London, which happened to be in Ontario or Kentucky, you’d fire that assistant. You wouldn’t fire them for getting that one answer wrong, you’d fire them because that one wrong answer is emblematic of a serious cognitive deficiency that permeates everything they try to do. You’d never have hired them in the first place, really, because there’s no way a person this lacking in common sense would get through a job interview. You don’t have to be particularly smart or knowledgeable to assume that “London” means “London England”, you just have to not be stupid.\n\nWorse, I tried on my HomePod and Siri gave me the correct answer : the time in London England. I say this is worse because it exemplifies how inconsistent Siri is. Why in the world would you get a completely different answer to a very simple question based solely on which device answers your question? At least when most computer systems are wrong they’re consistently wrong.\n\nI tried the same question on every other system I know where it should work: “What time is it in London?”\n\nDuckDuckGo: got it right .\n\nGoogle (including Google Assistant on a Pixel 4): got it right .\n\nAlexa: got it right.\n\nBing: got it right , with bonus points for the best results presentation, which includes a live analog clock .\n\nSo every other service that tries to answer “What time is it in London?” gets it right. Only Siri gets it wrong.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2027,
+    "paragraph_count": 11
+  },
+  "content_hash": "e1b8c80f9f74e95a87fced1907988b4c7efcf0db",
+  "fetched_at": "2026-02-11T23:45:05+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "4ffd1b9fd953d89b",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 44476716,
+  "story_title": "Serving 200M requests per day with a CGI-bin",
+  "story_date": "2025-07-05",
+  "story_timestamp": 1751747538,
+  "story_url": "https://simonwillison.net/2025/Jul/5/cgi-bin-performance",
+  "final_url": "https://simonwillison.net/2025/Jul/5/cgi-bin-performance/",
+  "hn_score": 336,
+  "hn_comments": 329,
+  "hn_item_url": "https://news.ycombinator.com/item?id=44476716",
+  "title": "Serving 200 million requests per day with a cgi-bin",
+  "text": "Simon Willison’s Weblog\n\nServing 200 million requests per day with a cgi-bin ( via ) Jake Gold tests how well 90s-era CGI works today, using a Go + SQLite CGI program running on a 16-thread AMD 3700X.\n\nUsing CGI on modest hardware, it’s possible to serve 2400+ requests per second or 200M+ requests per day.\n\nI got my start in web development with CGI back in the late 1990s - I was a huge fan of NewsPro , which was effectively a weblog system before anyone knew what a weblog was.\n\nCGI works by starting, executing and terminating a process for every incoming request. The nascent web community quickly learned that this was a bad idea, and invented technologies like PHP and FastCGI to help avoid that extra overhead and keep code resident in-memory instead.\n\nThis lesson ended up baked into my brain, and I spent the next twenty years convinced that you should never execute a full process as part of serving a web page.\n\nOf course, computers in those two decades got a lot faster. I finally overcame that twenty-year core belief in 2020, when I built datasette-ripgrep , a Datasette plugin that shells out to the lightning fast ripgrep CLI tool (written in Rust) to execute searches. It worked great!\n\nAs was pointed out on Hacker News , part of CGI's problem back then was that we were writing web scripts in languages like Perl, Python and Java which had not been designed for lightning fast startup speeds. Using Go and Rust today helps make CGI-style requests a whole lot more effective.\n\nJake notes that CGI-style request handling is actually a great way to take advantage of multiple CPU cores:\n\nThese days, we have servers with 384 CPU threads. Even a small VM can have 16 CPUs. The CPUs and memory are much faster as well. Most importantly, CGI programs, because they run as separate processes, are excellent at taking advantage of many CPUs!\n\nMaybe we should start coding web applications like it's 1998, albeit with Go and Rust!\n\nTo clarify, I don't think most people should do this. I just think it's interesting that it's not as bad an idea as it was ~25 years ago.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2496,
+    "paragraph_count": 17
+  },
+  "content_hash": "1dd0537963a2673fa8f75c136fd6a1ce222a5f74",
+  "fetched_at": "2026-02-11T23:44:50+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

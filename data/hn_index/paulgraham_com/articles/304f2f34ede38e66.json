@@ -1,0 +1,30 @@
+{
+  "id": "304f2f34ede38e66",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 27675603,
+  "story_title": "How to Work Hard",
+  "story_date": "2021-06-29",
+  "story_timestamp": 1624959549,
+  "story_url": "http://paulgraham.com/hwh.html",
+  "final_url": "https://paulgraham.com/hwh.html",
+  "hn_score": 1223,
+  "hn_comments": 1124,
+  "hn_item_url": "https://news.ycombinator.com/item?id=27675603",
+  "title": "How to Work Hard",
+  "text": "with each new book of mine I have, as I say, the feeling that this time I have picked a lemon in the garden of literature. A good thing, really, I suppose. Keeps one up on one's toes and makes one rewrite every sentence ten times. Or in many cases twenty times.\n\nI think around age 13 or 14. I have a clear memory from around then of sitting in the sitting room, staring outside, and wondering why I was wasting my summer holiday.\n\nI do not remember having felt, as a boy, any passion for mathematics, and such notions as I may have had of the career of a mathematician were far from noble. I thought of mathematics in terms of examinations and scholarships: I wanted to beat other boys, and this seemed to be the way in which I could do so most decisively.\n\nI shall never forget the astonishment with which I read that remarkable work, the first inspiration for so many mathematicians of my generation, and learnt for the first time as I read it what mathematics really meant.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 977,
+    "paragraph_count": 4
+  },
+  "content_hash": "1b9511b0359c169e27c20b4020e6a49fe1c1bddf",
+  "fetched_at": "2026-02-11T23:42:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

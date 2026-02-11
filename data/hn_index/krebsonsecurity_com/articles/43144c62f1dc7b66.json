@@ -1,0 +1,30 @@
+{
+  "id": "43144c62f1dc7b66",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 35391370,
+  "story_title": "German police raid DDoS-friendly host FlyHosting",
+  "story_date": "2023-03-31",
+  "story_timestamp": 1680273464,
+  "story_url": "https://krebsonsecurity.com/2023/03/german-police-raid-ddos-friendly-host-flyhosting",
+  "final_url": "https://krebsonsecurity.com/2023/03/german-police-raid-ddos-friendly-host-flyhosting/",
+  "hn_score": 200,
+  "hn_comments": 43,
+  "hn_item_url": "https://news.ycombinator.com/item?id=35391370",
+  "title": "German Police Raid DDoS-Friendly Host ‘FlyHosting’",
+  "text": "Authorities in Germany this week seized Internet servers that powered FlyHosting , a dark web offering that catered to cybercriminals operating DDoS-for-hire services, KrebsOnSecurity has learned. FlyHosting first advertised on cybercrime forums in November 2022, saying it was a Germany-based hosting firm that was open for business to anyone looking for a reliable place to host malware, botnet controllers, or DDoS-for-hire infrastructure.\n\nA seizure notice left on the FlyHosting domains.\n\nA statement released today by the German Federal Criminal Police Office says they served eight search warrants on March 30, and identified five individuals aged 16-24 suspected of operating “an internet service” since mid-2021. The German authorities did not name the suspects or the Internet service in question.\n\n“Previously unknown perpetrators used the Internet service provided by the suspects in particular for so-called ‘DDoS attacks’, i.e. the simultaneous sending of a large number of data packets via the Internet for the purpose of disrupting other data processing systems,” the statement reads.\n\nNews of a raid on FlyHosting first surfaced Thursday in a Telegram chat channel that is frequented by people interested or involved in the DDoS-for-hire industry, where a user by the name Dstatcc broke the news to FlyHosting customers:\n\n“So Flyhosting made a ‘migration’ with it[s] systems to new rooms of the police ;),” the warning read. “Police says: They support ddos attacks, C&C/C2 and stresser a bit too much. We expect the police will take a deeper look into the files, payment logs and IP’s. If you had a server from them and they could find ‘bad things’ connected with you (payed with private paypal) you may ask a lawyer.”\n\nAn ad for FlyHosting posted by the the user “bnt” on the now-defunct cybercrime forum BreachForums. Image: Ke-la.com.\n\nThe German authorities said that as a result of the DDoS attacks facilitated by the defendants, the websites of various companies as well as those of the Hesse police have been overloaded in several cases since mid-2021, “so that they could only be operated to a limited extent or no longer at times.”\n\nThe statement says police seized mobile phones, laptops, tablets, storage media and handwritten notes from the unnamed defendants, and confiscated servers operated by the suspects in Germany, Finland and the Netherlands.\n\nIn response to questions from KrebsOnSecurity, Germany’s Hessen Police confirmed that the seizures were executed against FlyHosting.\n\nThe raids on FlyHosting come amid a broader law enforcement crackdown on DDoS-for-hire services internationally. The U.K.’s National Crime Agency announced last week that it’s been busy setting up phony DDoS-for-hire websites that seek to collect information on users, remind them that launching DDoS attacks is illegal, and generally increase the level of paranoia for people looking to hire such services.\n\nIn mid-December 2022, the U.S. Department of Justice (DOJ) announced “ Operation Power Off ,” which seized four-dozen DDoS-for-hire domains responsible for more than 30 million DDoS attacks, and charged six U.S. men with computer crimes related to their alleged ownership of popular DDoS-for-hire services.\n\nUpdate, April 3, 9:30 a.m. ET: Added confirmation from Hesse Police.\n\nThis entry was posted on Friday 31st of March 2023 02:35 PM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3361,
+    "paragraph_count": 14
+  },
+  "content_hash": "527df5b0033bc34daa549c37f9a61d3d027f6199",
+  "fetched_at": "2026-02-11T23:43:56+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

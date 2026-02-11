@@ -1,0 +1,30 @@
+{
+  "id": "fdadcca39496f36e",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 35254805,
+  "story_title": "It’s Game over on Vocal Deepfakes",
+  "story_date": "2023-03-21",
+  "story_timestamp": 1679429777,
+  "story_url": "https://daringfireball.net/2023/03/game_over_vocal_deepfakes",
+  "final_url": "https://daringfireball.net/2023/03/game_over_vocal_deepfakes",
+  "hn_score": 94,
+  "hn_comments": 116,
+  "hn_item_url": "https://news.ycombinator.com/item?id=35254805",
+  "title": "It’s Game Over on Vocal Deepfakes",
+  "text": "It’s Game Over on Vocal Deepfakes\n\nYou may recall back in October I linked to an AI-generated simulated interview between Joe Rogan and Steve Jobs . I wrote:\n\nI also don’t buy their claim that these voices are completely generated . Most of Jobs’s lines have auditorium echo — they sound like clips copy-and-pasted. If they can really generate these voices, why doesn’t their virtual Rogan actually say Steve Jobs’s name? Send me a clip of virtual Steve Jobs saying “John Gruber is a bozo, and I tell people not to waste their time reading Daring Fireball.” Then I’ll believe it.\n\nI neglected to follow up until now, but Ignaz Kowalczuk from ElevenLabs (the company behind Prime Voice AI) took me up on the challenge and sent me this clip:\n\nThat clip sounds noticeably stilted, but it does sound like Steve Jobs.\n\nNow come this: a Twitter thread from John Meyer , who trained a clone of Jobs’s voice and then hooked it up to ChatGPT to generate the words. The clips he posted to Twitter are freakishly uncanny. It really sounds like Jobs. The only hitch is that it sounds like Jobs reading from a script, not speaking extemporaneously. But damned if it doesn’t sound like him.\n\nIt’s all fun and games in these demos, but this is inevitably going to be put to use by ratfuckers to create fake scandals in political campaigns. Recall the infamous “When you’re a star, they let you do it. Grab them by the pussy” Access Hollywood tape that The Washington Post published in October 2016 . That tape obviously didn’t prevent him from winning the election, but it did hurt him by a few percent in the polls. There was no question at the time that the tape was legitimate. But if it came out now?\n\nAnd it feels inevitable that a Roger Stone or Steve Bannon type will use this technology to commission, say, a recording of Joe Biden forgetting his own name or what year it is, or Kamala Harris claiming to be running an abortion clinic in the Eisenhower Executive Office Building or admitting to the existence of a Democrat-run sex-trafficking pedophile ring. A dangerous chunk of wingnuts bought into such a conspiracy in 2016 without compelling deepfake forgeries.\n\nReal recordings will be called fake and fake recordings will be leaked as purportedly real. I don’t think the general population is prepared for this, and I worry that news media organizations aren’t either .\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2444,
+    "paragraph_count": 10
+  },
+  "content_hash": "2d588049bc2b5de88b1bf035894e22f51645bd76",
+  "fetched_at": "2026-02-11T23:45:11+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

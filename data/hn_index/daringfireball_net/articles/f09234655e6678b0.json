@@ -1,0 +1,30 @@
+{
+  "id": "f09234655e6678b0",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 24786752,
+  "story_title": "Telegram, Apple, Belarus, and Conflating ‘Irrelevance’ with ‘Inconvenience’",
+  "story_date": "2020-10-15",
+  "story_timestamp": 1602741150,
+  "story_url": "https://daringfireball.net/2020/10/telegram_apple_belarus",
+  "final_url": "https://daringfireball.net/2020/10/telegram_apple_belarus",
+  "hn_score": 254,
+  "hn_comments": 136,
+  "hn_item_url": "https://news.ycombinator.com/item?id=24786752",
+  "title": "Telegram, Apple, Belarus, and Conflating ‘Irrelevance’ With ‘Inconvenience’",
+  "text": "Telegram, Apple, Belarus, and Conflating ‘Irrelevance’ With ‘Inconvenience’\n\nTelegram CEO Pavel Durov has been writing about a controversy that I think is fairly summarized as follows: Pro-democracy protestors in Belarus have been using Telegram to (among many other purposes, of course) post information about those who stole the recent election for President Aleksandr Lukashenko. Apple asked Telegram to delete certain posts on the grounds that the posts revealed personal information contrary to App Store rules for “user generated content”.\n\nDurov originally claimed Apple was asking Telegram to shut down certain channels; Apple says no, they’re just asking for specific posts to be taken down; but Durov says such posts are the entire point of said channels, so effectively Apple is asking Telegram to take down the channels. This whole issue of Apple injecting itself into the internal policing of a third-party social network is complicated , to say the least.\n\nBut at a second level, it’s not complicated. Durov :\n\nPreviously, when removing posts at Apple’s request, Telegram replaced those posts with a notice that cited the exact rule limiting such content for iOS users. However, Apple reached out to us a while ago and said our app is not allowed to show users such notices because they were “irrelevant”. Similarly, when Facebook wanted to inform its users that 30% of the fees users were paying for online events went to Apple, Apple didn’t let Facebook do it saying this information was (once more) “irrelevant”. I strongly disagree with Apple’s definition of “irrelevant”. I think the reason certain content was censored or why the price is 30% higher is the opposite of irrelevant.\n\nThis has nothing to do with relevance and everything to do with convenience. I’ve said it before and will adamantly say it again: it is prima facie wrong that one of the rules of the App Store is that an app is not allowed to explain the rules of the App Store. I’m hard pressed to think of an exception to this conviction, not just on Apple’s App Store, but in any sphere of life — whether a harmless game or the administration of the law .\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2219,
+    "paragraph_count": 7
+  },
+  "content_hash": "eaa87fbe8857b51d61b52d0ae66dd10576e3f84f",
+  "fetched_at": "2026-02-11T23:45:08+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

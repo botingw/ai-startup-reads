@@ -1,0 +1,30 @@
+{
+  "id": "35f5b9272a6421d8",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 21613561,
+  "story_title": "Cook: ‘China Hasn’t Pressured Us’",
+  "story_date": "2019-11-23",
+  "story_timestamp": 1574489763,
+  "story_url": "https://daringfireball.net/linked/2019/11/21/cook-china-pressure",
+  "final_url": "https://daringfireball.net/linked/2019/11/21/cook-china-pressure",
+  "hn_score": 215,
+  "hn_comments": 118,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21613561",
+  "title": "Cook: ‘China Really Hasn’t Pressured Us’",
+  "text": "Cook said he isn’t concerned over Apple’s relationship with China. “China really hasn’t pressured us, and so I don’t envision that,” he added.\n\nIf China hasn’t pressured Apple, why was the Taiwanese flag emoji removed from iOS devices in Hong Kong?\n\nIt’s far from the biggest issue surrounding China. I get that. It’s just a flag emoji, and we’re talking about a regime that has put over a million people into concentration camps . But it is bullshit. Under the one-country-two-systems arrangement China itself agreed to regarding Hong Kong, there is nothing illegal about the Taiwanese flag.\n\nIt’s flat-out wrong that Apple removed the Taiwanese flag emoji in Hong Kong. But if they did so at the behest of China at least we’d have a reason why. If China hasn’t pressured Apple on this point, small though it may be, why in the world did Apple remove the flag?\n\nIt reeks of cowardice.\n\n★ Thursday, 21 November 2019\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 991,
+    "paragraph_count": 7
+  },
+  "content_hash": "5ddfca0e2f696c3fdef330ec3c79a506bc3d7ce7",
+  "fetched_at": "2026-02-11T23:45:08+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

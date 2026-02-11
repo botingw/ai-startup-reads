@@ -1,0 +1,30 @@
+{
+  "id": "a35caa7af9b3f330",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 31009313,
+  "story_title": "New(ish) command line tools",
+  "story_date": "2022-04-12",
+  "story_timestamp": 1649790532,
+  "story_url": "https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools",
+  "final_url": "https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools/",
+  "hn_score": 760,
+  "hn_comments": 244,
+  "hn_item_url": "https://news.ycombinator.com/item?id=31009313",
+  "title": "A list of new(ish) command line tools",
+  "text": "A list of new(ish) command line tools\n\nHello! Today I asked on twitter about newer command line tools, like ripgrep and fd and fzf and exa and bat .\n\nI got a bunch of replies with tools I hadn’t heard of, so I thought I’d make a list here. A lot of people also pointed at the modern-unix list.\n\nreplacements for standard tools\n\nripgrep , ag , ack (grep)\n\ndelta (a pager for git)\n\nbtm , btop , glances , gtop , zenith (top)\n\nxxd, hexyl (hexdump)\n\nHere are some tools that are not exactly replacements for standard tools:\n\nz , fasd , autojump , zoxide (tools to make it easier to find files / change directories)\n\nbroot , nnn , ranger (file manager)\n\ndirenv (load environment variables depending on the current directory)\n\nfzf , peco (“fuzzy finder”)\n\ncroc and magic-wormhole (send files from one computer to another)\n\nhyperfine (benchmarking)\n\nhttpie , curlie , xh (for making HTTP requests)\n\nentr (run arbitrary commands when files change)\n\nasdf (version manager for multiple languages)\n\ntig , lazygit (interactive interfaces for git)\n\nlazydocker (interactive interface for docker)\n\nchoose (the basics of awk/cut)\n\nctop (top for containers)\n\nfuck (autocorrect command line errors)\n\ntmate (share your terminal with a friend)\n\nlnav , angle-grinder (tools for managing logs)\n\nmdp , glow (ways to display markdown in the terminal)\n\npbcopy/pbpaste (for clipboard <> stdin/stdout) maybe aren’t “new” but were mentioned a lot. You can use xclip to do the same thing on Linux.\n\natuin (extremely fancy shell history)\n\nJSON/YAML/CSV things:\n\njq (a great JSON-wrangling tool)\n\njc (convert various tools’ output into JSON)\n\njo (create JSON objects)\n\nyq (like jq , but for YAML). there’s also another yq\n\nfq (like jq , but for binary)\n\nhtmlq (like jq , but for HTML)\n\nfx (interactive json tool)\n\nxsv (a command line tool for csv files, from burntsushi)\n\nvisidata (“an interactive multitool for tabular data”)\n\nmiller (“like awk/sed/cut/join/sort for CSV/TSV/JSON/JSON lines”)\n\npdfgrep (grep for PDF)\n\ngron (make JSON greppable)\n\nripgrep-all (ripgrep, but also PDF, zip, ebooks, etc)\n\nHere are a few of not-so-new tools folks mentioned aren’t that well known:\n\npv (“pipe viewer”, gives you a progress bar for a pipe)\n\nvidir (from moreutils , lets you batch rename/delete files in vim)\n\nsponge, ts, parallel (also from moreutils)\n\nsome of my favourites\n\nMy favourites of these that I use already are entr , ripgrep , git-delta , httpie , plocate , and jq .\n\nI’m interested in trying out direnv , btm , z , xsv , and duf , but I think the most exciting tool I learned about is vidir .\n\nImplementing a toy version of TLS 1.3 New zine: How DNS Works!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2632,
+    "paragraph_count": 50
+  },
+  "content_hash": "73960d7aefdb9bf7f2e781913f056162715fdb8f",
+  "fetched_at": "2026-02-11T23:45:15+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

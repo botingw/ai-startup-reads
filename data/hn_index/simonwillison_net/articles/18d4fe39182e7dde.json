@@ -1,0 +1,30 @@
+{
+  "id": "18d4fe39182e7dde",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 46250332,
+  "story_title": "OpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI",
+  "story_date": "2025-12-12",
+  "story_timestamp": 1765564219,
+  "story_url": "https://simonwillison.net/2025/Dec/12/openai-skills",
+  "final_url": "https://simonwillison.net/2025/Dec/12/openai-skills/",
+  "hn_score": 587,
+  "hn_comments": 324,
+  "hn_item_url": "https://news.ycombinator.com/item?id=46250332",
+  "title": "OpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI",
+  "text": "Simon Willison’s Weblog\n\nOpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI\n\nOne of the things that most excited me about Anthropic’s new Skills mechanism back in October is how easy it looked for other platforms to implement. A skill is just a folder with a Markdown file and some optional extra resources and scripts, so any LLM tool with the ability to navigate and read from a filesystem should be capable of using them. It turns out OpenAI are doing exactly that, with skills support quietly showing up in both their Codex CLI tool and now also in ChatGPT itself.\n\nI learned about this from Elias Judin this morning. It turns out the Code Interpreter feature of ChatGPT now has a new /home/oai/skills folder which you can access simply by prompting:\n\nCreate a zip file of /home/oai/skills\n\nI tried that myself and got back this zip file . Here’s a UI for exploring its content ( more about that tool ).\n\nSo far they cover spreadsheets, docx and PDFs. Interestingly their chosen approach for PDFs and documents is to convert them to rendered per-page PNGs and then pass those through their vision-enabled GPT models, presumably to maintain information from layout and graphics that would be lost if they just ran text extraction.\n\nElias shared copies in a GitHub repo . They look very similar to Anthropic’s implementation of the same kind of idea, currently published in their anthropics/skills repository.\n\nI tried it out by prompting:\n\nCreate a PDF with a summary of the rimu tree situation right now and what it means for kakapo breeding season\n\nSure enough, GPT-5.2 Thinking started with:\n\nReading skill.md for PDF creation guidelines\n\nSearching rimu mast and Kākāpō 2025 breeding status\n\nIt took just over eleven minutes to produce this PDF , which was long enough that I had Claude Code for web build me a custom PDF viewing tool while I waited.\n\nHere’s ChatGPT’s PDF in that tool .\n\n(I am very excited about Kākāpō breeding season this year .)\n\nThe reason it took so long is that it was fastidious about looking at and tweaking its own work. I appreciated that at one point it tried rendering the PDF and noticed that the macrons in kākāpō were not supported by the chosen font, so it switched to something else:\n\nMeanwhile, two weeks ago OpenAI’s open source Codex CLI tool landed a PR titled feat: experimental support for skills.md . The most recent docs for that are in docs/skills.md .\n\nThe documentation suggests that any folder in ~/.codex/skills will be treated as a skill.\n\nI dug around and found the code that generates the prompt that drives the skill system in codex-rs/core/src/skills/render.rs —here’s a Gist with a more readable version of that prompt .\n\nI used Claude Opus 4.5’s skill authoring skill to create this skill for creating Datasette plugins , then installed it into my Codex CLI skills folder like this:\n\ngit clone https://github.com/datasette/skill \\ ~ /.codex/skills/datasette-plugin\n\nYou have to run Codex with the --enable skills option. I ran this:\n\ncd /tmp mkdir datasette-cowsay cd datasette-cowsay codex --enable skills -m gpt-5.2\n\n- datasette-plugins — Writing Datasette plugins using Python + pluggy (file: /Users/simon/.codex/skills/datasette-plugin/SKILL.md) - Discovery — How to find/identify available skills (no SKILL.md path provided in the list)\n\nWrite a Datasette plugin in this folder adding a /-/cowsay?text=hello page that displays a pre with cowsay from PyPI saying that text\n\nIt worked perfectly! Here’s the plugin code it wrote and here’s a copy of the full Codex CLI transcript , generated with my terminal-to-html tool .\n\nYou can try that out yourself if you have uvx installed like this:\n\nuvx --with https://github.com/simonw/datasette-cowsay/archive/refs/heads/main.zip \\ datasette\n\nhttp://127.0.0.1:8001/-/cowsay?text=This+is+pretty+fun\n\nWhen I first wrote about skills in October I said Claude Skills are awesome, maybe a bigger deal than MCP . The fact that it’s just turned December and OpenAI have already leaned into them in a big way reinforces to me that I called that one correctly.\n\nSkills are based on a very light specification, if you could even call it that, but I still think it would be good for these to be formally documented somewhere. This could be a good initiative for the new Agentic AI Foundation ( previously ) to take on.\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is OpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI by Simon Willison, posted on 12th December 2025 .\n\nNext: JustHTML is a fascinating example of vibe engineering in action\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4980,
+    "paragraph_count": 40
+  },
+  "content_hash": "d6e2622161ad5a6ed47b8a7960aaa674ecd14aaf",
+  "fetched_at": "2026-02-11T23:44:45+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

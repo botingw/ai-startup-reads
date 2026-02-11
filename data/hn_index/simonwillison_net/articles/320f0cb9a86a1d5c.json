@@ -1,0 +1,30 @@
+{
+  "id": "320f0cb9a86a1d5c",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41347188,
+  "story_title": "Google's new pipe syntax in SQL",
+  "story_date": "2024-08-25",
+  "story_timestamp": 1724578403,
+  "story_url": "https://simonwillison.net/2024/Aug/24/pipe-syntax-in-sql",
+  "final_url": "https://simonwillison.net/2024/Aug/24/pipe-syntax-in-sql/",
+  "hn_score": 328,
+  "hn_comments": 182,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41347188",
+  "title": "SQL Has Problems. We Can Fix Them: Pipe Syntax In SQL",
+  "text": "Simon Willison’s Weblog\n\nSQL Has Problems. We Can Fix Them: Pipe Syntax In SQL ( via ) A new paper from Google Research describing custom syntax for analytical SQL queries that has been rolling out inside Google since February, reaching 1,600 \"seven-day-active users\" by August 2024.\n\nA key idea is here is to fix one of the biggest usability problems with standard SQL: the order of the clauses in a query. Starting with SELECT instead of FROM has always been confusing, see SQL queries don't start with SELECT by Julia Evans.\n\nHere's an example of the new alternative syntax, taken from the Pipe query syntax documentation that was added to Google's open source ZetaSQL project last week.\n\nSELECT component_id, COUNT ( * ) FROM ticketing_system_table WHERE assignee_user . email = ' username@email.com ' AND status IN ( ' NEW ' , ' ASSIGNED ' , ' ACCEPTED ' ) GROUP BY component_id ORDER BY component_id DESC ;\n\nThe Pipe query alternative would look like this:\n\nFROM ticketing_system_table |> WHERE assignee_user.email = 'username@email.com' AND status IN ('NEW', 'ASSIGNED', 'ACCEPTED') |> AGGREGATE COUNT(*) GROUP AND ORDER BY component_id DESC;\n\nThe Google Research paper is released as a two-column PDF. I snarked about this on Hacker News:\n\nGoogle: you are a web company. Please learn to publish your research papers as web pages.\n\nThis remains a long-standing pet peeve of mine. PDFs like this are horrible to read on mobile phones, hard to copy-and-paste from, have poor accessibility (see this Mastodon conversation ) and are generally just bad citizens of the web.\n\nHaving complained about this I felt compelled to see if I could address it myself. Google's own Gemini Pro 1.5 model can process PDFs, so I uploaded the PDF to Google AI Studio and prompted the gemini-1.5-pro-exp-0801 model like this:\n\nConvert this document to neatly styled semantic HTML\n\nThis worked surprisingly well . It output HTML for about half the document and then stopped, presumably hitting the output length limit, but a follow-up prompt of \"and the rest\" caused it to continue from where it stopped and run until the end.\n\nHere's the result (with a banner I added at the top explaining that it's a conversion): Pipe-Syntax-In-SQL.html\n\nI haven't compared the two completely, so I can't guarantee there are no omissions or mistakes.\n\nThe figures from the PDF aren't present - Gemini Pro output tags like <img src=\"figure1.png\" alt=\"Figure 1: SQL syntactic clause order doesn't match semantic evaluation order. (From [25].)\"> but did nothing to help me create those images.\n\nAmusingly the document ends with <p>(A long list of references, which I won't reproduce here to save space.)</p> rather than actually including the references from the paper!\n\nSo this isn't a perfect solution, but considering it took just the first prompt I could think of it's a very promising start. I expect someone willing to spend more than the couple of minutes I invested in this could produce a very useful HTML alternative version of the paper with the assistance of Gemini Pro.\n\nOne last amusing note: I posted a link to this to Hacker News a few hours ago. Just now when I searched Google for the exact title of the paper my HTML version was already the third result!\n\nI've now added a <meta name=\"robots\" content=\"noindex, follow\"> tag to the top of the HTML to keep this unverified AI slop out of their search index. This is a good reminder of how much better HTML is than PDF for sharing information on the web!\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3902,
+    "paragraph_count": 25
+  },
+  "content_hash": "03026768c062102582d5ea80596a84cf007285be",
+  "fetched_at": "2026-02-11T23:44:51+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

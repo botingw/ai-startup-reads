@@ -1,0 +1,30 @@
+{
+  "id": "f89d74d2257f373f",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 25005305,
+  "story_title": "Why There Aren't More Googles (2008)",
+  "story_date": "2020-11-06",
+  "story_timestamp": 1604624365,
+  "story_url": "http://paulgraham.com/googles.html",
+  "final_url": "https://paulgraham.com/googles.html",
+  "hn_score": 175,
+  "hn_comments": 160,
+  "hn_item_url": "https://news.ycombinator.com/item?id=25005305",
+  "title": "Why There Aren't More Googles",
+  "text": "Google, despite serious interest from Microsoft and Yahoo—what must have seemed like lucrative interest at the time—didn't sell out. Google might simply have been nothing but Yahoo's or MSN's search box. Why isn't it? Because Google had a deeply felt sense of purpose: a conviction to change the world for the better.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.4,
+    "char_count": 317,
+    "paragraph_count": 1
+  },
+  "content_hash": "0151044ee688c98b75ec3e395a5c321af53c7c09",
+  "fetched_at": "2026-02-11T23:42:37+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

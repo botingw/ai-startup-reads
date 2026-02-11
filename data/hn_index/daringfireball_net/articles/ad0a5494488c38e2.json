@@ -1,0 +1,30 @@
+{
+  "id": "ad0a5494488c38e2",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 22171862,
+  "story_title": "How Popular Is “Sign in with Apple”?",
+  "story_date": "2020-01-28",
+  "story_timestamp": 1580215649,
+  "story_url": "https://daringfireball.net/linked/2020/01/28/sign-in-with-apple-popularity",
+  "final_url": "https://daringfireball.net/linked/2020/01/28/sign-in-with-apple-popularity",
+  "hn_score": 307,
+  "hn_comments": 323,
+  "hn_item_url": "https://news.ycombinator.com/item?id=22171862",
+  "title": "How Popular Is ‘Sign In With Apple’?",
+  "text": "Over the weekend I launched Mezzanine , a new theater diary app for iOS. Mezzanine is the first app I have launched since the introduction of Sign in with Apple, so I was interested to see how popular it would prove with users. The short answer: for Mezzanine users, Sign in with Apple is much more popular than using any other social account, and about as popular as using an email address.\n\nI just used Sign In With Apple for the first time a few weeks ago, and was surprised at how easy it was. I kept waiting for the “confirm your email address” email to arrive but it never did — because there isn’t one. It’s utterly private, where signing in with Google or Facebook is not at all, yet far more convenient than signing up with your email address.\n\n★ Tuesday, 28 January 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 856,
+    "paragraph_count": 4
+  },
+  "content_hash": "cc77b1bb6dd65ace49c4cd18067c063acefb764c",
+  "fetched_at": "2026-02-11T23:45:07+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "962f5481aa9336f7",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 42682305,
+  "story_title": "The Origins of Wokeness",
+  "story_date": "2025-01-13",
+  "story_timestamp": 1736749261,
+  "story_url": "https://paulgraham.com/woke.html",
+  "final_url": "https://paulgraham.com/woke.html",
+  "hn_score": 935,
+  "hn_comments": 2212,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42682305",
+  "title": "The Origins of Wokeness",
+  "text": "A self-righteously moralistic person who behaves as if superior to others.\n\nAn aggressively performative focus on social justice.\n\nThe middle-class student protestors of the New Left rejected the socialist/Marxist left as unhip. They were interested in sexier forms of oppression uncovered by cultural analysis (Marcuse) and abstruse \"Theory\". Labor politics became stodgy and old-fashioned. This took a couple generations to work through. The woke ideology's conspicuous lack of interest in the working class is the tell-tale sign. Such fragments as are, er, left of the old left are anti-woke, and meanwhile the actual working class shifted to the populist right and gave us Trump. Trump and wokeness are cousins. The middle-class origins of wokeness smoothed its way through the institutions because it had no interest in \"seizing the means of production\" (how quaint such phrases seem now), which would quickly have run up against hard state and corporate power. The fact that wokeness only expressed interest in other kinds of class (race, sex, etc) signalled compromise with existing power: give us power within your system and we'll bestow the resource we control — moral rectitude — upon you. As an ideological stalking horse for gaining control over discourse and institutions, this succeeded where a more ambitious revolutionary program would not have.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 1362,
+    "paragraph_count": 3
+  },
+  "content_hash": "5140e3bbd161146be854aec652249c9f972b9b68",
+  "fetched_at": "2026-02-11T23:34:17+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

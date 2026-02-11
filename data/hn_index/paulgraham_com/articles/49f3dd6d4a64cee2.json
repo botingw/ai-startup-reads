@@ -1,0 +1,30 @@
+{
+  "id": "49f3dd6d4a64cee2",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 42760054,
+  "story_title": "Why Twitter is such a big deal (2009)",
+  "story_date": "2025-01-19",
+  "story_timestamp": 1737293916,
+  "story_url": "https://paulgraham.com/twitter.html",
+  "final_url": "https://paulgraham.com/twitter.html",
+  "hn_score": 163,
+  "hn_comments": 295,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42760054",
+  "title": "Why Twitter is a Big Deal",
+  "text": "Why Twitter is a Big Deal --> April 2009 Om Malik is the most recent of many people to ask why Twitter is such a big deal. The reason is that it's a new messaging protocol, where you don't specify the recipients. New protocols are rare. Or more precisely, new protocols that take off are. There are only a handful of commonly used ones: TCP/IP (the Internet), SMTP (email), HTTP (the web), and so on. So any new protocol is a big deal. But Twitter is a protocol owned by a private company. That's even rarer. Curiously, the fact that the founders of Twitter have been slow to monetize it may in the long run prove to be an advantage. Because they haven't tried to control it too much, Twitter feels to everyone like previous protocols. One forgets it's owned by a private company. That must have made it easier for Twitter to spread.",
+  "parser": "minimal_fallback",
+  "quality": {
+    "score": 0.5,
+    "char_count": 833,
+    "paragraph_count": 1
+  },
+  "content_hash": "d423c501c7c90ecb0c13a06daaa5d7625a271a75",
+  "fetched_at": "2026-02-11T23:42:37+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

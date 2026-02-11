@@ -1,0 +1,25 @@
+{
+  "id": "2bae22cf42a67bea",
+  "rank": 1,
+  "domain": "paulgraham.com",
+  "base_url": "https://paulgraham.com/",
+  "url": "http://www.paulgraham.com/discover.html",
+  "final_url": "https://paulgraham.com/discover.html",
+  "sources": [
+    "feed"
+  ],
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "title": "Persuade xor Discover",
+  "text": "People who think the labor movement was the creation of heroic union organizers have a problem to explain: why are unions shrinking now? The best they can do is fall back on the default explanation of people living in fallen civilizations. Our ancestors were giants. The workers of the early twentieth century must have had a moral courage that's lacking today.\n\nEarly union organizers made heroic sacrifices to improve conditions for workers. But though labor unions are shrinking now, it's not because present union leaders are any less courageous. An employer couldn't get away with hiring thugs to beat up union leaders today, but if they did, I see no reason to believe today's union leaders would shrink from the challenge. So I think it would be a mistake to attribute the decline of unions to some kind of decline in the people who run them. Early union leaders were heroic, certainly, but we should not suppose that if unions have declined, it's because present union leaders are somehow inferior. The cause must be external. [ 1 ]",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 1040,
+    "paragraph_count": 2
+  },
+  "content_hash": "71b50028871cc7fba5fa49073ffbba5b75dd2283",
+  "fetched_at": "2026-02-11T17:10:06+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

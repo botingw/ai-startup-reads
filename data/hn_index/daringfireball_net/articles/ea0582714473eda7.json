@@ -1,0 +1,30 @@
+{
+  "id": "ea0582714473eda7",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 37203945,
+  "story_title": "Changing its name tanked X's downloads in App Store and Play Store",
+  "story_date": "2023-08-20",
+  "story_timestamp": 1692559849,
+  "story_url": "https://daringfireball.net/linked/2023/08/19/seufert-x-downloads",
+  "final_url": "https://daringfireball.net/linked/2023/08/19/seufert-x-downloads",
+  "hn_score": 142,
+  "hn_comments": 189,
+  "hn_item_url": "https://news.ycombinator.com/item?id=37203945",
+  "title": "Changing Its Name Tanked X’s Downloads in App Store and Play Store",
+  "text": "Speaking of Twitter/X, Eric Seufert, writing on Threads:\n\nTwitter has seen a dramatic decrease in its Top Downloaded chart position across both platforms since the app was renamed to X. Why? The situation presents a fascinating case study at the intersection of brand equity and mobile platform dynamics. The case is somewhat unprecedented: Twitter built a ubiquitous, household-name brand over the course of nearly 2 decades and then simply abandoned it, leaving it to be exploited by competitors, unopposed, through the mobile platforms’ branded search ads. [...] My hypothesis is that, while the terminally-online are entirely aware of Twitter’s rebrand to X, most consumers aren’t, and their searches for “Twitter” on platform stores surface ads and genuine search results that are in no way redolent of Twitter.\n\nSo if you don’t know that Twitter changed its name to X, and search for “Twitter”, the top result is a paid ad from a competitor (Snapchat, Facebook, Instagram, etc.), and the result for X doesn’t look anything like Twitter. It doesn’t have the name, doesn’t say “formerly Twitter”, and isn’t even blue. It’s just the ugly X icon and the insipid slogan “Blaze your glory!”\n\nAt this moment, Threads is #2 on the App Store’s top free downloads list, and X is #51. On the Play Store, Threads is #6 and X is ( scroll, scroll, scroll... ) #66. This rebranding would be a firing offense if the mastermind behind it didn’t own the company. (So much for Threads being the one that’s supposedly gasping for air .)\n\n★ Saturday, 19 August 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1626,
+    "paragraph_count": 6
+  },
+  "content_hash": "ed964c76052fb68ded14752339c29541f80dd424",
+  "fetched_at": "2026-02-11T23:45:09+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

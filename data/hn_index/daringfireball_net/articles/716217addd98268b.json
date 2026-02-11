@@ -1,0 +1,30 @@
+{
+  "id": "716217addd98268b",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 42520601,
+  "story_title": "Coding Font Selection 'Tournament'",
+  "story_date": "2024-12-27",
+  "story_timestamp": 1735267890,
+  "story_url": "https://daringfireball.net/linked/2024/12/24/coding-font-selection-tournament",
+  "final_url": "https://daringfireball.net/linked/2024/12/24/coding-font-selection-tournament",
+  "hn_score": 142,
+  "hn_comments": 122,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42520601",
+  "title": "Coding Font Selection ‘Tournament’",
+  "text": "Via Jason Snell (back in October), who points first to this thread on Mastodon where a few of us posted about our preferences for the fonts we use for writing, and then describes this fun “tournament” from Typogram that lets you pick your favorite monospaced coding font from 32 choices. One limitation is that the only options are free fonts — some of my favorite monospaced fonts aren’t free and thus aren’t included (e.g. Consolas , Berkeley Mono , or Apple’s SF Mono ). Another limitation is that some of the fonts in the tournament just plain suck. But it’s really pretty fun.\n\nIt’s also a good thing I procrastinated on linking to this for two months — it’s improved greatly in the weeks since Snell linked to it. The example code is now JavaScript, not CSS, which is a much better baseline for choosing a programming font. And there are some better font choices now.\n\nI highly recommend you disable showing the font names while you play, to avoid any bias toward fonts you already think you have an opinion about. But no matter how many times I play, I always get the same winner: Adobe’s Source Code Pro . My second favorite in this tournament is IBM Plex Mono . The most conspicuous omission: Intel One Mono .\n\n★ Tuesday, 24 December 2024\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1323,
+    "paragraph_count": 5
+  },
+  "content_hash": "594e79bd927934e3154ddab8edd8114e9ade3973",
+  "fetched_at": "2026-02-11T23:45:09+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

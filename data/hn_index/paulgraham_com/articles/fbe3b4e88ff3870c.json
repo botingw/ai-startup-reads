@@ -1,0 +1,30 @@
+{
+  "id": "fbe3b4e88ff3870c",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 23938024,
+  "story_title": "The Four Quadrants of Conformism",
+  "story_date": "2020-07-24",
+  "story_timestamp": 1595574372,
+  "story_url": "http://paulgraham.com/conformism.html",
+  "final_url": "https://paulgraham.com/conformism.html",
+  "hn_score": 638,
+  "hn_comments": 803,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23938024",
+  "title": "The Four Quadrants of Conformism",
+  "text": "I sometimes ask students what their position on slavery would have been had they been white and living in the South before abolition. Guess what? They all would have been abolitionists! They all would have bravely spoken out against slavery, and worked tirelessly against it.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.2,
+    "char_count": 275,
+    "paragraph_count": 1
+  },
+  "content_hash": "22087db760960923dda9516a56c57864e4624c7b",
+  "fetched_at": "2026-02-11T23:42:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "c2da789ec60282a2",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42580659,
+  "story_title": "I still don't think companies serve you ads based on your microphone",
+  "story_date": "2025-01-02",
+  "story_timestamp": 1735845957,
+  "story_url": "https://simonwillison.net/2025/Jan/2/they-spy-on-you-but-not-like-that",
+  "final_url": "https://simonwillison.net/2025/Jan/2/they-spy-on-you-but-not-like-that/",
+  "hn_score": 210,
+  "hn_comments": 343,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42580659",
+  "title": "I still don’t think companies serve you ads based on spying through your microphone",
+  "text": "Simon Willison’s Weblog\n\nI still don’t think companies serve you ads based on spying through your microphone\n\nOne of my weirder hobbies is trying to convince people that the idea that companies are listening to you through your phone’s microphone and serving you targeted ads is a conspiracy theory that isn’t true. I wrote about this previously: Facebook don’t spy on you through your microphone .\n\n(Convincing people of this is basically impossible. It doesn’t matter how good your argument is, if someone has ever seen an ad that relates to their previous voice conversation they are likely convinced and there’s nothing you can do to talk them out of it. Gimlet media did a great podcast episode about how impossible this is back in 2017.)\n\nThis is about to get even harder thanks to this proposed settlement: Siri “unintentionally” recorded private convos; Apple agrees to pay $95M (Ars Technica).\n\nApple are spending $95m (nine hours of profit), agreeing to settle while “denying wrongdoing”.\n\nWhat actually happened is it turns out Apple were capturing snippets of audio surrounding the “Hey Siri” wake word, sending those back to their servers and occasionally using them for QA, without informing users that they were doing this. This is bad.\n\nThe Reuters 2021 story Apple must face Siri voice assistant privacy lawsuit -U.S. judge reported that:\n\nOne Siri user said his private discussions with his doctor about a “brand name surgical treatment” caused him to receive targeted ads for that treatment, while two others said their discussions about Air Jordan sneakers, Pit Viper sunglasses and “Olive Garden” caused them to receive ads for those products.\n\nThe claim from that story was then repeated in the 2025 Reuters story about the settlement.\n\nThe Ars Technica story reframes that like this:\n\nThe only clue that users seemingly had of Siri’s alleged spying was eerily accurate targeted ads that appeared after they had just been talking about specific items like Air Jordans or brands like Olive Garden, Reuters noted .\n\nCrucially, this was never proven in court . And if Apple settle the case it never will be.\n\nLet’s think this through. For the accusation to be true, Apple would need to be recording those wake word audio snippets and transmitting them back to their servers for additional processing (likely true), but then they would need to be feeding those snippets in almost real time into a system which forwards them onto advertising partners who then feed that information into targeting networks such that next time you view an ad on your phone the information is available to help select the relevant ad.\n\nThat is so far fetched . Why would Apple do that? Especially given both their brand and reputation as a privacy-first company combined with the large amounts of product design and engineering work they’ve put into preventing apps from doing exactly this kind of thing by enforcing permission-based capabilities and ensuring a “microphone active” icon is available at all times when an app is listening in.\n\nI really don’t think this is happening—in particular for Siri wake words!\n\nI’ve argued these points before , but I’ll do it again here for good measure.\n\nYou don’t notice the hundreds of times a day you say something and don’t see a relevant advert a short time later. You see thousands of ads a day, can you remember what any of them are?\n\nThe tiny fraction of times where you see an ad that’s relevant to something you’ve just said (hence breaking through your filter that prevents you from seeing most ads at all) stick in your head.\n\nHuman beings are pattern matching machines with a huge bias towards personal anecdotes. If we’ve seen direct evidence of something ourselves, good luck talking us out of it!\n\nI think the truth of the matter here is much more pedestrian: the quality of ad targeting that’s possible just through apps sharing data on your regular actions within those apps is shockingly high... combined with the fact that it turns out just knowing “male, 40s, NYC” is often more than enough—we’re all pretty basic!\n\nI fully expect that this Apple story will be used as “proof” by conspiracy theorists effectively forever.\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is I still don’t think companies serve you ads based on spying through your microphone by Simon Willison, posted on 2nd January 2025 .\n\nNext: Weeknotes: Starting 2025 a little slow\n\nPrevious: Ending a year long posting streak\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4850,
+    "paragraph_count": 31
+  },
+  "content_hash": "cd43d3c04ee2e63af28908228db6e41ea1cde154",
+  "fetched_at": "2026-02-11T23:44:57+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

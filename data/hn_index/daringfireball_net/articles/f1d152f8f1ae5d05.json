@@ -1,0 +1,30 @@
+{
+  "id": "f1d152f8f1ae5d05",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 40726422,
+  "story_title": "Why Dolphin Isn't Coming to the App Store",
+  "story_date": "2024-06-19",
+  "story_timestamp": 1718774112,
+  "story_url": "https://daringfireball.net/linked/2024/06/18/dolphin-jit-apple",
+  "final_url": "https://daringfireball.net/linked/2024/06/18/dolphin-jit-apple",
+  "hn_score": 64,
+  "hn_comments": 75,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40726422",
+  "title": "Why Dolphin Isn’t Coming to the App Store (Spoiler: It Needs a JIT)",
+  "text": "“OatmealDome”, developer of an iOS fork of the GameCube and Wii emulator Dolphin:\n\nTwo weeks ago, Apple modified their App Store guidelines to allow retro game emulators in the App Store. This week, Delta, a multi-system emulator that was previously only available via AltStore, was released on the App Store. Since these events happened, we’ve been asked many times if we will submit DolphiniOS (our fork of Dolphin) to the App Store. Unfortunately, no. Apple still does not allow us to use a vital technology that is necessary for Dolphin to run with good performance: JIT. [...] Unfortunately, Apple generally does not allow apps to use JIT recompilers on iOS. The only exceptions are Safari and alternative web browsers in Europe. We submitted a DMA interoperability request to Apple for JIT support, but Apple denied the request a few weeks ago.\n\nSwift Playgrounds is an exception too. Apple trusts itself to use JIT compilation safely, but not third-party developers. That’s not unreasonable — but I’m not sure it’s compliant with the DMA.\n\n★ Tuesday, 18 June 2024\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 1146,
+    "paragraph_count": 5
+  },
+  "content_hash": "637458862dffb1ce43620869f2b0a183f9a44118",
+  "fetched_at": "2026-02-11T23:45:12+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

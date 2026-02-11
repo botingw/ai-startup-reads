@@ -1,0 +1,30 @@
+{
+  "id": "6d285f9649db1ebf",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 40053591,
+  "story_title": "Time Magazine's Best Inventions of 2023 Award for Humane's AI Pin",
+  "story_date": "2024-04-16",
+  "story_timestamp": 1713268230,
+  "story_url": "https://daringfireball.net/linked/2024/04/15/claim-chowder-time-humane",
+  "final_url": "https://daringfireball.net/linked/2024/04/15/claim-chowder-time-humane",
+  "hn_score": 56,
+  "hn_comments": 62,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40053591",
+  "title": "Nominee for Claim Chowder of the Year 2024: Time Magazine’s Best Inventions of 2023 Award for Humane’s AI Pin",
+  "text": "When this was published in late October it struck me as deeply weird that Time would give an award to a product that was, at the time of publication, over five months away from actually shipping. And now that it has shipped, and appears poised to go down in history as an Edsel-like infamous bomb, it seems even more weird. But in this case the footnote seemingly explains it:\n\n* (Investors in Humane include Time co-chairs and owners Marc and Lynne Benioff)\n\n★ Monday, 15 April 2024\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.5,
+    "char_count": 559,
+    "paragraph_count": 4
+  },
+  "content_hash": "a02e3615c82467286bff9202fccaf36cf9449413",
+  "fetched_at": "2026-02-11T23:45:13+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

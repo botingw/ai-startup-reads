@@ -1,0 +1,30 @@
+{
+  "id": "eef547464477dce6",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 22660841,
+  "story_title": "The Top Idea in Your Mind (2010)",
+  "story_date": "2020-03-22",
+  "story_timestamp": 1584917630,
+  "story_url": "http://www.paulgraham.com/top.html",
+  "final_url": "https://paulgraham.com/top.html",
+  "hn_score": 203,
+  "hn_comments": 35,
+  "hn_item_url": "https://news.ycombinator.com/item?id=22660841",
+  "title": "The Top Idea in Your Mind",
+  "text": "I see I have made myself a slave to Philosophy, but if I get free of Mr Linus's business I will resolutely bid adew to it eternally, excepting what I do for my privat satisfaction or leave to come out after me. For I see a man must either resolve to put out nothing new or become a slave to defend it. [ 4 ]\n\nRecall that at the time he wrote, Newton's \"slavery\" consisted of five replies to Liege, totalling fourteen printed pages, over the course of a year.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.4,
+    "char_count": 458,
+    "paragraph_count": 2
+  },
+  "content_hash": "1a4dae13c55f848792143e57647a2c884e021745",
+  "fetched_at": "2026-02-11T23:42:33+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

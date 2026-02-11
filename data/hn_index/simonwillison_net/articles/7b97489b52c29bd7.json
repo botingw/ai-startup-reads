@@ -1,0 +1,30 @@
+{
+  "id": "7b97489b52c29bd7",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42915905,
+  "story_title": "Anthropic: \"Applicants should not use AI assistants\"",
+  "story_date": "2025-02-03",
+  "story_timestamp": 1738550797,
+  "story_url": "https://simonwillison.net/2025/Feb/2/anthropic",
+  "final_url": "https://simonwillison.net/2025/Feb/2/anthropic/",
+  "hn_score": 477,
+  "hn_comments": 401,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42915905",
+  "title": "A quote from Anthropic",
+  "text": "Simon Willison’s Weblog\n\nWhile we encourage people to use AI systems during their role to help them work faster and more effectively, please do not use AI assistants during the application process. We want to understand your personal interest in Anthropic without mediation through an AI system, and we also want to evaluate your non-AI-assisted communication skills. Please indicate 'Yes' if you have read and agree. Why do you want to work at Anthropic? (We value this response highly - great answers are often 200-400 words.)\n\n— Anthropic , online job application form\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 854,
+    "paragraph_count": 6
+  },
+  "content_hash": "863b879d9e1efd3c5eebfa35ccb69cf9589d29f2",
+  "fetched_at": "2026-02-11T23:44:46+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

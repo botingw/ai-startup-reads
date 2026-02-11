@@ -1,0 +1,30 @@
+{
+  "id": "fd43236ee7249f4f",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 42667360,
+  "story_title": "James Thomson on the Origins of the macOS Dock",
+  "story_date": "2025-01-11",
+  "story_timestamp": 1736598431,
+  "story_url": "https://daringfireball.net/linked/2025/01/10/thomson-dock",
+  "final_url": "https://daringfireball.net/linked/2025/01/10/thomson-dock",
+  "hn_score": 71,
+  "hn_comments": 54,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42667360",
+  "title": "James Thomson on the Origins of the MacOS Dock",
+  "text": "So, we are coming up on a little anniversary for me this weekend. On the 5th of January 2000, Steve Jobs unveiled the new Aqua user interface of Mac OS X to the world at Macworld Expo. Towards the end of the presentation, he showed off the Dock. You all know the Dock, it’s been at the bottom of your Mac screen for what feels like forever (if you keep it in the correct location, anyway).\n\nI would not accept this Dock placement blasphemy from anyone else, but from Thomson, well, OK. (The correct location is on the right. Left, we’ll let you argue for. But definitely not on the bottom.)\n\nI didn’t design the dock — that was Bas Ording, a talented young UI designer that Steve had personally recruited. But it was my job to take his prototypes built in Macromind Director and turn them into working code, as part of the Finder team. I had already written another dock — DragThing — before I worked for Apple, and that had helped me get a job there. I moved over from Scotland to Ireland in late 1996 with my future wife, with both of us joining the small software team there. It was primarily a manufacturing plant, but there was a little bit of software and hardware testing and engineering that went on around the edges. In the middle of all that, when I was out in Cupertino, I was asked if I wanted to work on a secret project with the code name “Überbar”. I was shown some prototypes and basically told that six people had seen it, and if it leaked they would know it was me that had talked. I figured if anybody was finally going to kill off DragThing, it might as well be me.\n\nI’ve heard most of this story over the years — from James — but never all in one narrative like this. There are a lot of 25-year-old stories about how Mac OS X came together that I hope the participants start sharing. Even Apple folks should be free to talk about quarter-century-old work — and both the work and the stories are so good.\n\n★ Friday, 10 January 2025\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2027,
+    "paragraph_count": 6
+  },
+  "content_hash": "3536a51608eef6b37f3cec5b2644bbf10bed8c6a",
+  "fetched_at": "2026-02-11T23:45:11+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fb10be22cb46a1fc",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 22740652,
+  "story_title": "Zoom Falsely Claims Its Group Video Can Be End-to-End Encrypted",
+  "story_date": "2020-03-31",
+  "story_timestamp": 1585664435,
+  "story_url": "https://daringfireball.net/linked/2020/03/31/zoom-e2e",
+  "final_url": "https://daringfireball.net/linked/2020/03/31/zoom-e2e",
+  "hn_score": 60,
+  "hn_comments": 24,
+  "hn_item_url": "https://news.ycombinator.com/item?id=22740652",
+  "title": "Zoom Falsely Claims Its Group Video Can Be End-to-End Encrypted",
+  "text": "Micah Lee and Yael Grauer, reporting for The Intercept:\n\nZoom, the video conferencing service whose use has spiked amid the Covid-19 pandemic, claims to implement end-to-end encryption, widely understood as the most private form of internet communication, protecting conversations from all outside parties. In fact, Zoom is using its own definition of the term, one that lets Zoom itself access unencrypted video and audio from meetings.\n\n“Using its own definition of the term” is generously euphemistic on the part of The Intercept. This is simply a bald-faced lie intended to mislead.\n\n“When we use the phrase ‘End to End’ in our other literature, it is in reference to the connection being encrypted from Zoom end point to Zoom end point,” the Zoom spokesperson wrote, apparently referring to Zoom servers as “end points” even though they sit between Zoom clients. “The content is not decrypted as it transfers across the Zoom cloud” through the networking between these machines.\n\nIf video chat is only encrypted in transit between clients and Zoom’s servers, say so. That’s less than ideal, but it is what it is, and as The Intercept quotes an expert, E2E encryption is particularly hard with high-quality group video and audio. But lying about it is unconscionable. And again, like Zoom’s other issues , this can’t be explained as an honest mistake. It’s deliberate. “End-to-end” is not open to interpretation.\n\n★ Tuesday, 31 March 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1518,
+    "paragraph_count": 7
+  },
+  "content_hash": "d844ae845f292ea28576b8045133f0c2044c9743",
+  "fetched_at": "2026-02-11T23:45:12+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

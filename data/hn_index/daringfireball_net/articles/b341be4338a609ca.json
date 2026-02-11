@@ -1,0 +1,30 @@
+{
+  "id": "b341be4338a609ca",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 23624626,
+  "story_title": "Senate Republicans propose law to outlaw end-to-end encryption",
+  "story_date": "2020-06-24",
+  "story_timestamp": 1592964405,
+  "story_url": "https://daringfireball.net/linked/2020/06/23/senate-republicans-propose-outlawing-e2e-encryption",
+  "final_url": "https://daringfireball.net/linked/2020/06/23/senate-republicans-propose-outlawing-e2e-encryption",
+  "hn_score": 61,
+  "hn_comments": 6,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23624626",
+  "title": "Senate Republicans Propose Law to Outlaw End-to-End Encryption",
+  "text": "The U.S. Senate Judiciary Committee press release:\n\nSenate Judiciary Committee Chairman Lindsey Graham (R-South Carolina) and U.S. Senators Tom Cotton (R-Arkansas) and Marsha Blackburn (R-Tennessee) today introduced the Lawful Access to Encrypted Data Act, a bill to bolster national security interests and better protect communities across the country by ending the use of “warrant-proof” encrypted technology by terrorists and other bad actors to conceal illicit behavior.\n\nThis is breathtaking. At least they’re being somewhat clear here: they’re proposing outlawing all end-to-end encryption. Encryption that is “warrant-proof” is everything-proof — there are no decryption keys in the middle. Encryption that can be undone at the behest of a lawful warrant can also be undone by anyone with access to the keys.\n\nAt the risk of oversimplifying things, it’s worth pointing out that you can’t just “add a backdoor” to a proper end-to-end encryption scheme. It’s the nature of the design not just that there are no backdoors but that there can be no backdoors . You can prove it, cryptographically, which is how you can trust it.\n\nThe Lawful Access to Encrypted Data Act is a balanced solution that keeps in mind the constitutional rights afforded to all Americans, […]\n\nwhile providing law enforcement the tools needed to protect the public from everyday violent crime and threats to our national security.\n\nRead the room, Republicans.\n\nThe bill would require service providers and device manufacturers to provide assistance to law enforcement when access to encrypted devices or data is necessary — but only after a court issues a warrant, based on probable cause that a crime has occurred, authorizing law enforcement to search and seize the data.\n\nThat’s how the law works today . What these fools are proposing is to make it illegal to build systems where even the company providing the service doesn’t hold the keys.\n\nThe best hope for this legislation is that it’s mere posturing by Republicans.\n\n★ Tuesday, 23 June 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2104,
+    "paragraph_count": 12
+  },
+  "content_hash": "0906b1d72ca039ff1d983040f9fdcdff2364c2c4",
+  "fetched_at": "2026-02-11T23:45:12+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

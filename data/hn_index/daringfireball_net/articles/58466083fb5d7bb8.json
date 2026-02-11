@@ -1,0 +1,30 @@
+{
+  "id": "58466083fb5d7bb8",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 27065853,
+  "story_title": "Berkshire Hathaway’s Stock Price vs. 32-Bit Integers",
+  "story_date": "2021-05-06",
+  "story_timestamp": 1620304827,
+  "story_url": "https://daringfireball.net/linked/2021/05/05/berkshire-32-bit-ints",
+  "final_url": "https://daringfireball.net/linked/2021/05/05/berkshire-32-bit-ints",
+  "hn_score": 95,
+  "hn_comments": 74,
+  "hn_item_url": "https://news.ycombinator.com/item?id=27065853",
+  "title": "Berkshire Hathaway’s Stock Price vs. 32-Bit Integers",
+  "text": "Alexander Osipovich, reporting for The Wall Street Journal ( News+ link ):\n\nBerkshire Hathaway Inc. is trading at more than $421,000 per Class A share, and the market is optimistic. That’s a problem. […] On Tuesday, Nasdaq Inc. temporarily suspended broadcasting prices for Class A shares of Berkshire over several popular data feeds. Such feeds provide real-time price updates for a number of online brokerages and finance websites. Nasdaq’s computers can only count so high because of the compact digital format they use for communicating prices. The biggest number they can handle is $429,496.7295. Nasdaq is rushing to finish an upgrade later this month that would fix the problem.\n\nThat number will look familiar to the programmers among you: it’s the limit of an unsigned 32-bit integer. Using 32-bit integers for share prices, with four digits reserved for decimals, isn’t that crazy, though, given that no other stock in the U.S. has a share price that’s even close to the limit:\n\nThe U.S. stock with the second-highest share price, home builder NVR Inc., is trading just above $5,100 a share. Using compact formats that take up less memory can make software more efficient, a high priority in the world of electronic stock trading. At the root of the problem is Mr. Buffett’s decadeslong refusal to execute a stock split of Berkshire’s Class A shares. The 90-year-old billionaire has signed birthday cards to friends with the message, “May you live until Berkshire splits,” according to Fortune magazine.\n\nUpdate: Worth noting that they’re not using integers to store fractional values — what they’re doing is using 10,000ths of a dollar as their integral unit. The decimal gets shifted left by four digits simply to display prices as dollar values, but the math is all done in 10,000ths of a dollar units.\n\nNot sure what their fix is going to be, but going to 64-bit integers would let them handle per-share prices up to $1,844,674,407,370,955.1615 — over $1.8 quadrillion — which should buy them some time, even if Berkshire continues to grow yet refuses to split.\n\n★ Wednesday, 5 May 2021\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2176,
+    "paragraph_count": 8
+  },
+  "content_hash": "1332cf5574c6b096da84c22a56c080779bb78115",
+  "fetched_at": "2026-02-11T23:45:11+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

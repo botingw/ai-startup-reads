@@ -1,0 +1,30 @@
+{
+  "id": "41c02ffed4f05537",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42852866,
+  "story_title": "Promising results from DeepSeek R1 for code",
+  "story_date": "2025-01-28",
+  "story_timestamp": 1738057446,
+  "story_url": "https://simonwillison.net/2025/Jan/27/llamacpp-pr",
+  "final_url": "https://simonwillison.net/2025/Jan/27/llamacpp-pr/",
+  "hn_score": 979,
+  "hn_comments": 746,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42852866",
+  "title": "ggml : x2 speed for WASM by optimizing SIMD",
+  "text": "Simon Willison’s Weblog\n\nggml : x2 speed for WASM by optimizing SIMD ( via ) PR by Xuan-Son Nguyen for llama.cpp :\n\nThis PR provides a big jump in speed for WASM by leveraging SIMD instructions for qX_K_q8_K and qX_0_q8_0 dot product functions. Surprisingly, 99% of the code in this PR is written by DeekSeek-R1 . The only thing I do is to develop tests and write prompts (with some trails and errors)\n\nThey shared their prompts here, which they ran directly through R1 on chat.deepseek.com - it spent 3-5 minutes \"thinking\" about each prompt.\n\nI've been seeing some very promising results from DeepSeek R1 for code as well. Here's a recent transcript where I used it to rewrite the llm_groq.py plugin to imitate the cached model JSON pattern used by llm_mistral.py , resulting in this PR .\n\nI tried the same thing against o1 , but I think DeepSeek R1 did it better. In particular, from the R1 chain of thought:\n\nWait, but in the model_map, \"groq-gemma\" maps to \"gemma-7b-it\". So, perhaps the model_map is needed to map the local model IDs to the actual Groq model names. But since the model_map is hardcoded, and the API returns available models, perhaps the model_map should be built dynamically from the API response. Alternatively, perhaps the model_map can be eliminated, and the models are registered based on the fetched models. Wait, perhaps the model_map is no longer necessary. Instead, when the models are fetched from the API, each model's \"id\" is the actual model name used in the Groq API. So, when registering the models, the local model ID is \"groq-{id}\", and the groq_model_id is \"id\".\n\n(It thought about model_map a lot before finally deciding to eliminate it, which was also my preferred resolution.)\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2133,
+    "paragraph_count": 13
+  },
+  "content_hash": "146c4a604958ed38df6bd6cb1e6e01ef4a44f2be",
+  "fetched_at": "2026-02-11T23:44:40+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

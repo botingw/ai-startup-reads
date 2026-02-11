@@ -1,0 +1,30 @@
+{
+  "id": "a04b6a10bb62dc5b",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 46762150,
+  "story_title": "The browser is the sandbox",
+  "story_date": "2026-01-26",
+  "story_timestamp": 1769386981,
+  "story_url": "https://simonwillison.net/2026/Jan/25/the-browser-is-the-sandbox",
+  "final_url": "https://simonwillison.net/2026/Jan/25/the-browser-is-the-sandbox/",
+  "hn_score": 352,
+  "hn_comments": 191,
+  "hn_item_url": "https://news.ycombinator.com/item?id=46762150",
+  "title": "the browser is the sandbox",
+  "text": "Simon Willison’s Weblog\n\nthe browser is the sandbox . Paul Kinlan is a web platform developer advocate at Google and recently turned his attention to coding agents. He quickly identified the importance of a robust sandbox for agents to operate in and put together these detailed notes on how the web browser can help:\n\nThis got me thinking about the browser. Over the last 30 years, we have built a sandbox specifically designed to run incredibly hostile, untrusted code from anywhere on the web, the instant a user taps a URL. [...] Could you build something like Cowork in the browser? Maybe. To find out, I built a demo called Co-do that tests this hypothesis. In this post I want to discuss the research I've done to see how far we can get, and determine if the browser's ability to run untrusted code is useful (and good enough) for enabling software to do more for us directly on our computer.\n\nPaul then describes how the three key aspects of a sandbox - filesystem, network access and safe code execution - can be handled by browser technologies: the File System Access API (still Chrome-only as far as I can tell), CSP headers with <iframe sandbox> and WebAssembly in Web Workers.\n\nCo-do is a very interesting demo that illustrates all of these ideas in a single application:\n\nYou select a folder full of files and configure an LLM provider and set an API key, Co-do then uses CSP-approved API calls to interact with that provider and provides a chat interface with tools for interacting with those files. It does indeed feel similar to Claude Cowork but without running a multi-GB local container to provide the sandbox.\n\nMy biggest complaint about <iframe sandbox> remains how thinly documented it is, especially across different browsers. Paul's post has all sorts of useful details on that which I've not encountered elsewhere, including a complex double-iframe technique to help apply network rules to the inner of the two frames.\n\nThanks to this post I also learned about the <input type=\"file\" webkitdirectory> tag which turns out to work on Firefox, Safari and Chrome and allows a browser read-only access to a full directory of files at once. I had Claude knock up a webkitdirectory demo to try it out and I'll certainly be using it for projects in the future.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2692,
+    "paragraph_count": 13
+  },
+  "content_hash": "bd301b10bb35c96b638cdf9ba363cfb1fb8778d7",
+  "fetched_at": "2026-02-11T23:44:49+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "0e3484a94eee2ef4",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42191781,
+  "story_title": "Foursquare Open Source Places: A new foundational dataset",
+  "story_date": "2024-11-20",
+  "story_timestamp": 1732072779,
+  "story_url": "https://simonwillison.net/2024/Nov/20/foursquare-open-source-places",
+  "final_url": "https://simonwillison.net/2024/Nov/20/foursquare-open-source-places/",
+  "hn_score": 154,
+  "hn_comments": 28,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42191781",
+  "title": "Foursquare Open Source Places: A new foundational dataset for the geospatial community",
+  "text": "Simon Willison’s Weblog\n\nFoursquare Open Source Places: A new foundational dataset for the geospatial community ( via ) I did not expect this!\n\n[...] we are announcing today the general availability of a foundational open data set, Foursquare Open Source Places (\"FSQ OS Places\"). This base layer of 100mm+ global places of interest (\"POI\") includes 22 core attributes (see schema here ) that will be updated monthly and available for commercial use under the Apache 2.0 license framework.\n\nThe data is available as Parquet files hosted on Amazon S3.\n\nHere's how to list the available files:\n\naws s3 ls s3://fsq-os-places-us-east-1/release/dt=2024-11-19/places/parquet/\n\nI got back places-00000.snappy.parquet through places-00024.snappy.parquet , each file around 455MB for a total of 10.6GB of data.\n\nI ran duckdb and then used DuckDB's ability to remotely query Parquet on S3 to explore the data a bit more without downloading it to my laptop first:\n\nselect count(*) from 's3://fsq-os-places-us-east-1/release/dt=2024-11-19/places/parquet/places-00000.snappy.parquet';\n\nThis got back 4,180,424 - that number is similar for each file, suggesting around 104,000,000 records total.\n\nUpdate: DuckDB can use wildcards in S3 paths (thanks, Paul ) so this query provides an exact count:\n\nselect count(*) from 's3://fsq-os-places-us-east-1/release/dt=2024-11-19/places/parquet/places-*.snappy.parquet';\n\nThat returned 104,511,073 - and Activity Monitor on my Mac confirmed that DuckDB only needed to fetch 1.2MB of data to answer that query.\n\nI ran this query to retrieve 1,000 places from that first file as newline-delimited JSON:\n\ncopy ( select * from 's3://fsq-os-places-us-east-1/release/dt=2024-11-19/places/parquet/places-00000.snappy.parquet' limit 1000 ) to '/tmp/places.json';\n\nHere's that places.json file , and here it is imported into Datasette Lite .\n\nFinally, I got ChatGPT Code Interpreter to convert that file to GeoJSON and pasted the result into this Gist , giving me a map of those thousand places (because Gists automatically render GeoJSON):\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2472,
+    "paragraph_count": 22
+  },
+  "content_hash": "68c36455ffad43a2e4271e37a40b948874a5fec0",
+  "fetched_at": "2026-02-11T23:45:05+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

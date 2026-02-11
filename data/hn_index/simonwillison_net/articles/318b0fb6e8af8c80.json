@@ -1,0 +1,30 @@
+{
+  "id": "318b0fb6e8af8c80",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 46686418,
+  "story_title": "Scaling long-running autonomous coding",
+  "story_date": "2026-01-19",
+  "story_timestamp": 1768850581,
+  "story_url": "https://simonwillison.net/2026/Jan/19/scaling-long-running-autonomous-coding",
+  "final_url": "https://simonwillison.net/2026/Jan/19/scaling-long-running-autonomous-coding/",
+  "hn_score": 182,
+  "hn_comments": 110,
+  "hn_item_url": "https://news.ycombinator.com/item?id=46686418",
+  "title": "Scaling long-running autonomous coding",
+  "text": "Simon Willison’s Weblog\n\nScaling long-running autonomous coding . Wilson Lin at Cursor has been doing some experiments to see how far you can push a large fleet of \"autonomous\" coding agents:\n\nThis post describes what we've learned from running hundreds of concurrent agents on a single project, coordinating their work, and watching them write over a million lines of code and trillions of tokens.\n\nThey ended up running planners and sub-planners to create tasks, then having workers execute on those tasks - similar to how Claude Code uses sub-agents. Each cycle ended with a judge agent deciding if the project was completed or not.\n\nIn my predictions for 2026 the other day I said that by 2029:\n\nI think somebody will have built a full web browser mostly using AI assistance, and it won’t even be surprising. Rolling a new web browser is one of the most complicated software projects I can imagine[...] the cheat code is the conformance suites. If there are existing tests that it’ll get so much easier.\n\nI may have been off by three years, because Cursor chose \"building a web browser from scratch\" as their test case for their agent swarm approach:\n\nTo test this system, we pointed it at an ambitious goal: building a web browser from scratch. The agents ran for close to a week, writing over 1 million lines of code across 1,000 files. You can explore the source code on GitHub .\n\nBut how well did they do? Their initial announcement a couple of days ago was met with unsurprising skepticism , especially when it became apparent that their GitHub Actions CI was failing and there were no build instructions in the repo.\n\nIt looks like they addressed that within the past 24 hours. The latest README includes build instructions which I followed on macOS like this:\n\ncd /tmp git clone https://github.com/wilsonzlin/fastrender cd fastrender git submodule update --init vendor/ecma-rs cargo run --release --features browser_ui --bin browser\n\nThis got me a working browser window! Here are screenshots I took of google.com and my own website:\n\nHonestly those are very impressive! You can tell they're not just wrapping an existing rendering engine because of those very obvious rendering glitches, but the pages are legible and look mostly correct.\n\nThe FastRender repo even uses Git submodules to include various WhatWG and CSS-WG specifications in the repo, which is a smart way to make sure the agents have access to the reference materials that they might need.\n\nThis is the second attempt I've seen at building a full web browser using AI-assisted coding in the past two weeks - the first was HiWave browser , a new browser engine in Rust first announced in this Reddit thread .\n\nWhen I made my 2029 prediction this is more-or-less the quality of result I had in mind. I don't think we'll see projects of this nature compete with Chrome or Firefox or WebKit any time soon but I have to admit I'm very surprised to see something this capable emerge so quickly.\n\nUpdate 23rd January 2026 : I recorded a 47 minute conversation with Wilson about this project and published it on YouTube. Here's the video and accompanying highlights .\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3551,
+    "paragraph_count": 22
+  },
+  "content_hash": "b86d2b15ca440e94208336db4311081e183680fb",
+  "fetched_at": "2026-02-11T23:44:59+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

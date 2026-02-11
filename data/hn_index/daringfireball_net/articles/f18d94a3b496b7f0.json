@@ -1,0 +1,30 @@
+{
+  "id": "f18d94a3b496b7f0",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 24761430,
+  "story_title": "Spotify, Ever the Fans of Openness",
+  "story_date": "2020-10-12",
+  "story_timestamp": 1602538527,
+  "story_url": "https://daringfireball.net/linked/2020/10/12/spotify-songshift",
+  "final_url": "https://daringfireball.net/linked/2020/10/12/spotify-songshift",
+  "hn_score": 184,
+  "hn_comments": 125,
+  "hn_item_url": "https://news.ycombinator.com/item?id=24761430",
+  "title": "Spotify, Ever the Fans of Openness",
+  "text": "SongShift is a nifty utility that lets you move playlists from one streaming music service to another. They support a bunch of services, including Apple Music, Spotify, Pandora, YouTube Music, and more. But one of these services is being a dick:\n\nUnfortunately, as of SongShift v5.1.2, you will no longer be able to create transfers from Spotify to another music service. We understand this will be a disappointment for a lot of you. We wish we didn’t have to. Why then? The Spotify Developer Platform Team reached out and let us know we’d need to remove transferring from their service to a competing music service or have our API access revoked due to TOS violation. While this is not the news we wanted to hear, we respect their decision. As we advance To continue to provide some level of support for Spotify, we’ll still be supporting transferring from other services to Spotify.\n\nSpotify: happy to let you move playlists to their service, unwilling to let you move them from their service.\n\n★ Monday, 12 October 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 1098,
+    "paragraph_count": 5
+  },
+  "content_hash": "cdf6b401a4967d8ba21207d7d37a321f2ea909b5",
+  "fetched_at": "2026-02-11T23:45:08+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

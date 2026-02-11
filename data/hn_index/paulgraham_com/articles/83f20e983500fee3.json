@@ -1,0 +1,30 @@
+{
+  "id": "83f20e983500fee3",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 24836090,
+  "story_title": "Early Work",
+  "story_date": "2020-10-20",
+  "story_timestamp": 1603178313,
+  "story_url": "http://paulgraham.com/early.html",
+  "final_url": "https://paulgraham.com/early.html",
+  "hn_score": 577,
+  "hn_comments": 151,
+  "hn_item_url": "https://news.ycombinator.com/item?id=24836090",
+  "title": "Early Work",
+  "text": "Good work is not done by \"humble\" men. It is one of the first duties of a professor, for example, in any subject, to exaggerate a little both the importance of his subject and his importance in it.\n\nI think there may be something related to being a hack that can be powerful � the idea of making the tenuousness and implausibility a feature . \"Yes, it's a bit ridiculous, right? I'm just trying to see how far such a naive approach can get.\" YC seemed to me to have this characteristic.\n\nThe value of a medium without a vast gulf between the early work and the final work is exemplified in game mods. The original Quake game was a golden age for mods, because everything was very flexible, but so crude due to technical limitations, that quick hacks to try out a gameplay idea weren't all that far from the official game. Many careers were born from that, but as the commercial game quality improved over the years, it became almost a full time job to make a successful mod that would be appreciated by the community. This was dramatically reversed with Minecraft and later Roblox, where the entire esthetic of the experience was so explicitly crude that innovative gameplay concepts became the overriding value. These \"crude\" game mods by single authors are now often bigger deals than massive professional teams' work.\n\ntreat new things as experiments. That way there's no such thing as failing, since you learn something no matter what. You treat it like an experiment in the sense that if it really rules something out, you give up and move on, but if there's some way to vary it to make it work better, go ahead and do that",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1628,
+    "paragraph_count": 4
+  },
+  "content_hash": "53c403ec01184c1aaf1025c4c5e8c08e58f39b20",
+  "fetched_at": "2026-02-11T23:42:25+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

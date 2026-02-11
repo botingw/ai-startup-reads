@@ -1,0 +1,30 @@
+{
+  "id": "d6356fa470282e14",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 23503644,
+  "story_title": "Disney almost bought Twitter in 2016",
+  "story_date": "2020-06-12",
+  "story_timestamp": 1591979760,
+  "story_url": "https://daringfireball.net/linked/2020/06/12/disney-twitter-bob-iger",
+  "final_url": "https://daringfireball.net/linked/2020/06/12/disney-twitter-bob-iger",
+  "hn_score": 87,
+  "hn_comments": 37,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23503644",
+  "title": "Disney Almost Bought Twitter in 2016",
+  "text": "Fascinating passage from Bob Iger’s autobiography:\n\nTwitter was a potentially powerful platform for us, but I couldn’t get past the challenges that would come with it. The challenges and controversies were almost too much to list, but they included how to manage hate speech, and making fraught decisions regarding freedom of speech, what to do about fake accounts algorithmically spewing out political “messaging” to influence elections, and the general rage and lack of civility that was sometimes evident on the platform. Those would become our problems. They were so unlike any we’d encountered, and I felt they would be corrosive to the Disney brand. On the Sunday after the board had just given me the go-ahead to pursue the acquisition of Twitter, I sent a note to all of the members telling them I had “cold feet”, and explaining my reasoning for withdrawing. Then I called Jack Dorsey, Twitter’s CEO, who was also a member of the Disney board. Jack was stunned, but very polite. I wished Jack luck, and I hung up feeling relieved.\n\nIn hindsight it makes no sense for Twitter to be under Disney’s brand. It might make sense if Disney were just one brand under the ABC umbrella (as opposed to the reality of ABC and ESPN being brands under the Disney umbrella), but not with Disney as the foundation. But: maybe? Presumably a Twitter under Disney would be a very different Twitter today.\n\n★ Friday, 12 June 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1494,
+    "paragraph_count": 5
+  },
+  "content_hash": "b1d974eba70d84b0e17a54a58fd0be5d325ae44e",
+  "fetched_at": "2026-02-11T23:45:11+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

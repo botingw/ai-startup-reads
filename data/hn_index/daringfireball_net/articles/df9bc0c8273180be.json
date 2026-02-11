@@ -1,0 +1,30 @@
+{
+  "id": "df9bc0c8273180be",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 32208698,
+  "story_title": "Apple Silicon is an inconvenient truth",
+  "story_date": "2022-07-23",
+  "story_timestamp": 1658605305,
+  "story_url": "https://daringfireball.net/linked/2022/07/23/apple-silicon-inconvenient-truth",
+  "final_url": "https://daringfireball.net/linked/2022/07/23/apple-silicon-inconvenient-truth",
+  "hn_score": 103,
+  "hn_comments": 168,
+  "hn_item_url": "https://news.ycombinator.com/item?id=32208698",
+  "title": "Apple Silicon Is an Inconvenient Truth",
+  "text": "Jack Wellborn, “A Burger Without Heinz” at Worms and Viruses:\n\nWirecutter’s exclusion of MacBooks from a category that is effectively “best laptop” is the latest bit of evidence in a recent trend I’ve noticed wherein reviewers have inexplicably stopped comparing Wintel laptops to Apple’s MacBooks. Compare ArsTechnica’s review of the Surface Laptop Go 2 from this month to their review of the Surface Book 2 from 2017 . The current review only includes other Wintel laptops in benchmarks whereas the one from 2017 included that year’s MacBook. If memory serves, including Macs in PC hardware comparisons was more or less the norm just a few years ago. I can’t fathom why some reviewers have recently stopped doing so. Is it that reviewers don’t think they could fairly compare x86 and ARM laptops? It seems easy enough to me . Are they afraid that constantly showing MacBooks outperforming Wintel laptops will give the impression that they are in the bag for Apple? I don’t see why. Facts are facts, and a lot of people need or want to buy a Windows laptop regardless. I can’t help but wonder if, in the minds of many reviewers, MacBooks were PCs so long as they used Intel, and therefore they stopped being PCs once Apple switched to using their own silicon.\n\nI feel quite certain Wellborn had it right the first time: reviewers at ostensibly neutral publications are afraid that reiterating the plain truth about x86 vs. Apple silicon — that Apple silicon wins handily in both performance and efficiency — is not going to be popular with a large segment of their audience. Apple silicon is a profoundly inconvenient truth for many computer enthusiasts who do not like Macs, so they’ve gone into denial, like Fox News cultists with regard to climate change . It’s that simple. There’s no other explanation for omitting MacBooks from comparisons like Ars Technica’s.\n\n★ Saturday, 23 July 2022\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1969,
+    "paragraph_count": 5
+  },
+  "content_hash": "4ff3c0daa44b9da0ea269d106df703eb13768f9c",
+  "fetched_at": "2026-02-11T23:45:10+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

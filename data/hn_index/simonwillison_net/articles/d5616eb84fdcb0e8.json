@@ -1,0 +1,30 @@
+{
+  "id": "d5616eb84fdcb0e8",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42894215,
+  "story_title": "Notes on OpenAI o3-mini",
+  "story_date": "2025-01-31",
+  "story_timestamp": 1738351482,
+  "story_url": "https://simonwillison.net/2025/Jan/31/o3-mini",
+  "final_url": "https://simonwillison.net/2025/Jan/31/o3-mini/",
+  "hn_score": 211,
+  "hn_comments": 76,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42894215",
+  "title": "OpenAI o3-mini, now available in LLM",
+  "text": "Simon Willison’s Weblog\n\nOpenAI o3-mini, now available in LLM\n\nOpenAI’s o3-mini is out today . As with other o-series models it’s a slightly difficult one to evaluate—we now need to decide if a prompt is best run using GPT-4o, o1, o3-mini or (if we have access) o1 Pro.\n\nConfusing matters further, the benchmarks in the o3-mini system card (PDF) aren’t a universal win for o3-mini across all categories. It generally benchmarks higher than GPT-4o and o1 but not across everything.\n\nThe biggest win for o3-mini is on the Codeforces ELO competitive programming benchmark, which I think is described by this 2nd January 2025 paper , with the following scores:\n\no3-mini (medium) 2036\n\nWeirdly, that GPT-4o score was in an older copy of the System Card PDF which has been replaced by an updated document that doesn’t mention Codeforces ELO scores at all.\n\nOne note from the System Card that stood out for me concerning intended applications of o3-mini for OpenAI themselves:\n\nWe also plan to allow users to use o3-mini to search the internet and summarize the results in ChatGPT. We expect o3-mini to be a useful and safe model for doing this, especially given its performance on the jailbreak and instruction hierarchy evals detailed in Section 4 below.\n\nThis is notable because the existing o1 models on ChatGPT have not yet had access to their web search tool—despite the mixture of search and “reasoning” models having very clear benefits.\n\no3-mini does not and will not support vision. We will have to wait for future OpenAI reasoning models for that.\n\nI released LLM 0.21 with support for the new model, plus its -o reasoning_effort high (or medium or low ) option for tweaking the reasoning effort—details in this issue .\n\nNote that the new model is currently only available for Tier 3 and higher users, which requires you to have spent at least $100 on the API.\n\no3-mini is priced at $1.10/million input tokens, $4.40/million output tokens—less than half the price of GPT-4o (currently $2.50/$10) and massively cheaper than o1 ($15/$60). The GPT-4o comparison isn’t quite as simple as that though, as o3-mini’s invisible reasoning tokens still count towards the output tokens you get charged for.\n\nI tried using it to summarize this conversation about o3-mini on Hacker News , using my hn-summary.sh script .\n\nhn-summary.sh 42890627 -o o3-mini\n\nHere’s the result —it used 18,936 input tokens and 2,905 output tokens for a total cost of 3.3612 cents.\n\no3-mini (and o1-mini) are text-only models: they don’t accept image inputs. The full o1 API model can accept images in the same way as GPT-4o.\n\nAnother characteristic worth noting is o3-mini’s token output limit—the measure of how much text it can output in one go. That’s 100,000 tokens, compared to 16,000 for GPT-4o and just 8,000 for both DeepSeek R1 and Claude 3.5.\n\nInvisible “reasoning tokens” come out of the same budget, so it’s likely not possible to have it output the full 100,000.\n\nThe model accepts up to 200,000 tokens of input, an improvement on GPT-4o’s 128,000.\n\nAn application where output limits really matter is translation between human languages, where the output can realistically be expected to have a similar length to the input. It will be interesting seeing how well o3-mini works for that, especially given its low price.\n\nUpdate: Here’s a fascinating comment on this by professional translator Tom Gally on Hacker News:\n\nI just did a test in which both R1 and o3-mini got worse at translation in the latter half of a long text. [...] An initial comparison of the output suggested that, while R1 didn’t seem bad, o3-mini produced a writing style closer to what I asked for in the prompt—smoother and more natural English. But then I noticed that the output length was 5,855 characters for R1, 9,052 characters for o3-mini, and 11,021 characters for my own polished version. Comparing the three translations side-by-side with the original Japanese, I discovered that R1 had omitted entire paragraphs toward the end of the speech, and that o3-mini had switched to a strange abbreviated style (using slashes instead of “and” between noun phrases, for example) toward the end as well. The vanilla versions of ChatGPT, Claude, and Gemini that I ran the same prompt and text through a month ago had had none of those problems.\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is OpenAI o3-mini, now available in LLM by Simon Willison, posted on 31st January 2025 .\n\nNext: Using pip to install a Large Language Model that's under 100MB\n\nPrevious: A selfish personal argument for releasing code as Open Source\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4977,
+    "paragraph_count": 33
+  },
+  "content_hash": "7e5f3bc745482ed1aeac762d90b6f327ca395fbf",
+  "fetched_at": "2026-02-11T23:44:56+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

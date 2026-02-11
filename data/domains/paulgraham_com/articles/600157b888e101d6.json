@@ -1,0 +1,25 @@
+{
+  "id": "600157b888e101d6",
+  "rank": 1,
+  "domain": "paulgraham.com",
+  "base_url": "https://paulgraham.com/",
+  "url": "http://www.paulgraham.com/laundry.html",
+  "final_url": "https://paulgraham.com/laundry.html",
+  "sources": [
+    "feed"
+  ],
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "title": "A Version 1.0",
+  "text": "% I didn't consciously notice the BR stuff at the time. % I'm noticing it now from raw memories. % naturalistic and weird: breugel % not allowed to write about painting % like nothing more than to be wrong-- because surprise % called opinionated, because I express opinions in ways % that violate the usual social conventions, much as surgeons % do things to your body that violate the usual social % conventions. % but not opinionated in the sense that I won't change my % opinions. I love to be surprised, and to be surprised is % always to have been at least implicitly mistaken\n\n% people will get angry, accuse you of making unsupported statements % mere opinions % as if problem was structure, not content % whole question of qualification, support % all the good writers seem to be english % practically the algorithm for life: look for anomalies % actually start the one about the role of color in fashion % try to write sound bites % length kind of arbitrary, based on human reader, % not needs of topic\n\n%friend liked %why about novels? %imagine if aliens showed up. %If you feel like what you're doing is pointless, you're right. %took an english course in college and was so disgusted I % never took another %Big diff is essays are about figuring things out, not % choosing a position and arguing it like a lawyer. %don't learn hardest thing, which is to cut %waugh test %read aloud %mark uncomfortable bits %stitch sentences together %rhythm",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.65,
+    "char_count": 1453,
+    "paragraph_count": 3
+  },
+  "content_hash": "f294901ae5f08859cb9fc66266ad19c6a14f5640",
+  "fetched_at": "2026-02-11T17:10:09+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

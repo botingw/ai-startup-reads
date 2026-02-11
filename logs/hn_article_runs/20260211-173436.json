@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-02-11T23:34:17+00:00",
+  "ended_at": "2026-02-11T23:34:36+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "index_root": "data/hn_index",
+    "max_domains": 2,
+    "domain": "",
+    "max_articles_per_domain": 10,
+    "min_article_chars": 200,
+    "refresh_existing": false
+  },
+  "domain_results": [
+    {
+      "domain": "paulgraham.com",
+      "rank": 1,
+      "stories_available": 10,
+      "saved_articles": 9,
+      "fetch_failures": 0,
+      "extract_failures": 1,
+      "skipped_existing": 0
+    },
+    {
+      "domain": "krebsonsecurity.com",
+      "rank": 2,
+      "stories_available": 10,
+      "saved_articles": 10,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 0
+    }
+  ],
+  "totals": {
+    "domains": 2,
+    "stories_available": 20,
+    "saved_articles": 19,
+    "fetch_failures": 0,
+    "extract_failures": 1,
+    "skipped_existing": 0
+  }
+}

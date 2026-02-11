@@ -1,0 +1,30 @@
+{
+  "id": "2c082f43d03e6120",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 25892588,
+  "story_title": "Hush: Noiseless Browsing for Safari",
+  "story_date": "2021-01-24",
+  "story_timestamp": 1611482635,
+  "story_url": "https://daringfireball.net/linked/2021/01/23/hush",
+  "final_url": "https://daringfireball.net/linked/2021/01/23/hush",
+  "hn_score": 164,
+  "hn_comments": 86,
+  "hn_item_url": "https://news.ycombinator.com/item?id=25892588",
+  "title": "Hush: Noiseless Browsing for Safari",
+  "text": "Lovely new Safari content blocking extension for Safari (iOS and Mac) by Joel Arvidsson. It targets those insipid, never-ending, utterly pointless “cookie notices”, popovers begging you to join email newsletters, and other bits of tracking. It kills dickbars and dickbar-like annoyances. I’ve been running it for days and it’s the sort of thing you don’t notice at all until you disable it and all of a sudden you’re back to approving cookie access every single goddamn time you load an article at The Guardian and squinting to find the hidden “X” that closes a popover asking if you’ll sign up for something you don’t want and never asked for.\n\nHush is a throwback to the days when good clever people made good clever things, polished them to perfection simply because they care, and just shared them with the world. Hush is free of charge, open source , specifically written for Safari (using SwiftUI), and it is very small and lightweight. It’s also completely private — everything Hush does, it does on your device and it doesn’t ask for permission to see what you’re doing on the web. And it’s super-simple: just download from the App Store and enable it in Safari’s preferences on Mac or Settings → Safari → Content Blockers on iOS. *\n\nI’d recommend Hush to anyone who uses Safari, and I thank Arvidsson for making it .\n\n* The one and only catch: Hush requires MacOS 11 Big Sur and iOS 14 or later. Honestly, though, I recommend both of those to everyone, too.\n\n★ Saturday, 23 January 2021\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1571,
+    "paragraph_count": 6
+  },
+  "content_hash": "b1626e00b3f158f4ecb07d9850ddff39d3a4125e",
+  "fetched_at": "2026-02-11T23:45:09+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

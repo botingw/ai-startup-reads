@@ -1,0 +1,30 @@
+{
+  "id": "0ed90cd561c0a871",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 21858962,
+  "story_title": "Fashionable Problems",
+  "story_date": "2019-12-22",
+  "story_timestamp": 1577023694,
+  "story_url": "http://paulgraham.com/fp.html",
+  "final_url": "https://paulgraham.com/fp.html",
+  "hn_score": 365,
+  "hn_comments": 185,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21858962",
+  "title": "Fashionable Problems",
+  "text": "Fashionable Problems --> December 2019 I've seen the same pattern in many different fields: even though lots of people have worked hard in the field, only a small fraction of the space of possibilities has been explored, because they've all worked on similar things. Even the smartest, most imaginative people are surprisingly conservative when deciding what to work on. People who would never dream of being fashionable in any other way get sucked into working on fashionable problems. If you want to try working on unfashionable problems, one of the best places to look is in fields that people think have already been fully explored: essays, Lisp, venture funding � you may notice a pattern here. If you can find a new approach into a big but apparently played out field, the value of whatever you discover will be multiplied by its enormous surface area. The best protection against getting drawn into working on the same things as everyone else may be to genuinely love what you're doing. Then you'll continue to work on it even if you make the same mistake as other people and think that it's too marginal to matter. Japanese Translation Arabic Translation French Translation",
+  "parser": "minimal_fallback",
+  "quality": {
+    "score": 0.5,
+    "char_count": 1181,
+    "paragraph_count": 1
+  },
+  "content_hash": "39c0167ed4e27aa3fc02543e83a8b53447031852",
+  "fetched_at": "2026-02-11T23:42:29+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

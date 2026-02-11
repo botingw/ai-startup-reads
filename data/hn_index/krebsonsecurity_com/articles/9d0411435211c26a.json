@@ -1,0 +1,30 @@
+{
+  "id": "9d0411435211c26a",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 32663296,
+  "story_title": "Final thoughts on Ubiquiti",
+  "story_date": "2022-08-31",
+  "story_timestamp": 1661944903,
+  "story_url": "https://krebsonsecurity.com/2022/08/final-thoughts-on-ubiquiti",
+  "final_url": "https://krebsonsecurity.com/2022/08/final-thoughts-on-ubiquiti/",
+  "hn_score": 539,
+  "hn_comments": 228,
+  "hn_item_url": "https://news.ycombinator.com/item?id=32663296",
+  "title": "Final Thoughts on Ubiquiti",
+  "text": "Last year, I posted a series of articles about a purported “breach” at Ubiquiti. My sole source for that reporting was the person who has since been indicted by federal prosecutors for his alleged wrongdoing – which includes providing false information to the press.\n\nAs a result of the new information that has been provided to me, I no longer have faith in the veracity of my source or the information he provided to me. I always endeavor to ensure that my articles are properly sourced and factual.\n\nThis time, I missed the mark and, as a result, I would like to extend my sincerest apologies to Ubiquiti, and I have decided to remove those articles from my website.\n\nThis entry was posted on Wednesday 31st of August 2022 11:14 AM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 734,
+    "paragraph_count": 4
+  },
+  "content_hash": "16adec1fbecf2e5c1347089c7405aaed0b7eaa1c",
+  "fetched_at": "2026-02-11T23:42:53+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

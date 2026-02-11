@@ -1,0 +1,30 @@
+{
+  "id": "0e55a7cb4a5c7e4c",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 40543990,
+  "story_title": "Stealing everything you've ever typed on your Windows Recall PC is now possible",
+  "story_date": "2024-06-01",
+  "story_timestamp": 1717217009,
+  "story_url": "https://simonwillison.net/2024/Jun/1/stealing-everything-youve-ever-typed",
+  "final_url": "https://simonwillison.net/2024/Jun/1/stealing-everything-youve-ever-typed/",
+  "hn_score": 165,
+  "hn_comments": 22,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40543990",
+  "title": "Stealing everything you’ve ever typed or viewed on your own Windows PC is now possible with two lines of code — inside the Copilot+ Recall disaster",
+  "text": "Simon Willison’s Weblog\n\nStealing everything you’ve ever typed or viewed on your own Windows PC is now possible with two lines of code — inside the Copilot+ Recall disaster ( via ) Recall is a new feature in Windows 11 which takes a screenshot every few seconds, runs local device OCR on it and stores the resulting text in a SQLite database. This means you can search back through your previous activity, against local data that has remained on your device.\n\nThe security and privacy implications here are still enormous because malware can now target a single file with huge amounts of valuable information:\n\nDuring testing this with an off the shelf infostealer, I used Microsoft Defender for Endpoint — which detected the off the shelve infostealer — but by the time the automated remediation kicked in (which took over ten minutes) my Recall data was already long gone.\n\nI like Kevin Beaumont's argument here about the subset of users this feature is appropriate for:\n\nAt a surface level, it is great if you are a manager at a company with too much to do and too little time as you can instantly search what you were doing about a subject a month ago. In practice, that audience’s needs are a very small (tiny, in fact) portion of Windows userbase — and frankly talking about screenshotting the things people in the real world , not executive world, is basically like punching customers in the face.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1818,
+    "paragraph_count": 11
+  },
+  "content_hash": "2b015bb01224b2c400efb91b987fea2c713e6665",
+  "fetched_at": "2026-02-11T23:45:04+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

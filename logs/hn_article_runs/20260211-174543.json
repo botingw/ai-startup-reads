@@ -1,0 +1,68 @@
+{
+  "started_at": "2026-02-11T23:42:19+00:00",
+  "ended_at": "2026-02-11T23:45:43+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "index_root": "data/hn_index",
+    "max_domains": 5,
+    "domain": "",
+    "max_articles_per_domain": 80,
+    "min_article_chars": 200,
+    "refresh_existing": false
+  },
+  "domain_results": [
+    {
+      "domain": "paulgraham.com",
+      "rank": 1,
+      "stories_available": 80,
+      "saved_articles": 55,
+      "fetch_failures": 0,
+      "extract_failures": 6,
+      "skipped_existing": 11
+    },
+    {
+      "domain": "krebsonsecurity.com",
+      "rank": 2,
+      "stories_available": 80,
+      "saved_articles": 70,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 10
+    },
+    {
+      "domain": "simonwillison.net",
+      "rank": 3,
+      "stories_available": 80,
+      "saved_articles": 80,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 0
+    },
+    {
+      "domain": "daringfireball.net",
+      "rank": 4,
+      "stories_available": 80,
+      "saved_articles": 80,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 0
+    },
+    {
+      "domain": "jvns.ca",
+      "rank": 5,
+      "stories_available": 80,
+      "saved_articles": 79,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 1
+    }
+  ],
+  "totals": {
+    "domains": 5,
+    "stories_available": 400,
+    "saved_articles": 364,
+    "fetch_failures": 0,
+    "extract_failures": 6,
+    "skipped_existing": 22
+  }
+}

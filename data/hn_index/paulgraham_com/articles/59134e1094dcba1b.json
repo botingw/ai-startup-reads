@@ -1,0 +1,30 @@
+{
+  "id": "59134e1094dcba1b",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 34502724,
+  "story_title": "How to get new ideas",
+  "story_date": "2023-01-24",
+  "story_timestamp": 1674545065,
+  "story_url": "http://paulgraham.com/getideas.html",
+  "final_url": "https://paulgraham.com/getideas.html",
+  "hn_score": 356,
+  "hn_comments": 216,
+  "hn_item_url": "https://news.ycombinator.com/item?id=34502724",
+  "title": "How to Get New Ideas",
+  "text": "How to Get New Ideas --> January 2023 ( Someone fed my essays into GPT to make something that could answer questions based on them, then asked it where good ideas come from. The answer was ok, but not what I would have said. This is what I would have said.) The way to get new ideas is to notice anomalies: what seems strange, or missing, or broken? You can see anomalies in everyday life (much of standup comedy is based on this), but the best place to look for them is at the frontiers of knowledge. Knowledge grows fractally. From a distance its edges look smooth, but when you learn enough to get close to one, you'll notice it's full of gaps. These gaps will seem obvious; it will seem inexplicable that no one has tried x or wondered about y. In the best case, exploring such gaps yields whole new fractal buds.",
+  "parser": "minimal_fallback",
+  "quality": {
+    "score": 0.5,
+    "char_count": 817,
+    "paragraph_count": 1
+  },
+  "content_hash": "428491aecb5f64cb0d4a80770277bd9daa69b5cf",
+  "fetched_at": "2026-02-11T23:42:29+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

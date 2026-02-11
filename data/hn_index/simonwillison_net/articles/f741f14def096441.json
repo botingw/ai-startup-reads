@@ -1,0 +1,30 @@
+{
+  "id": "f741f14def096441",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 39733605,
+  "story_title": "Google Scholar search: \"certainly, here is\" -chatgpt -llm",
+  "story_date": "2024-03-17",
+  "story_timestamp": 1710659696,
+  "story_url": "https://simonwillison.net/2024/Mar/15/certainly-here-is-google-scholar",
+  "final_url": "https://simonwillison.net/2024/Mar/15/certainly-here-is-google-scholar/",
+  "hn_score": 194,
+  "hn_comments": 94,
+  "hn_item_url": "https://news.ycombinator.com/item?id=39733605",
+  "title": "Google Scholar search: “certainly, here is” -chatgpt -llm",
+  "text": "Simon Willison’s Weblog\n\nGoogle Scholar search: \"certainly, here is\" -chatgpt -llm ( via ) Searching Google Scholar for “certainly, here is” turns up a huge number of academic papers that include parts that were evidently written by ChatGPT—sections that start with “Certainly, here is a concise summary of the provided sections:” are a dead giveaway.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 765,
+    "paragraph_count": 7
+  },
+  "content_hash": "678e3e38959f442017531dd1dafc6342845cb7be",
+  "fetched_at": "2026-02-11T23:44:59+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "8c499b70cd6668c1",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42923870,
+  "story_title": "\"A computer can never be held accountable\"",
+  "story_date": "2025-02-03",
+  "story_timestamp": 1738602098,
+  "story_url": "https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable",
+  "final_url": "https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/",
+  "hn_score": 445,
+  "hn_comments": 295,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42923870",
+  "title": "A computer can never be held accountable",
+  "text": "Simon Willison’s Weblog\n\nA computer can never be held accountable . This legendary page from an internal IBM training in 1979 could not be more appropriate for our new age of AI.\n\nA computer can never be held accountable Therefore a computer must never make a management decision\n\nBack in June 2024 I asked on Twitter if anyone had more information on the original source.\n\nJonty Wareing replied :\n\nIt was found by someone going through their father's work documents, and subsequently destroyed in a flood. I spent some time corresponding with the IBM archives but they can't locate it. Apparently it was common for branch offices to produce things that were not archived.\n\nHere's the reply Jonty got back from IBM:\n\nI believe the image was first shared online in this tweet by @bumblebike in February 2017. Here's where they confirm it was from 1979 internal training .\n\nHere's another tweet from @bumblebike from December 2021 about the flood:\n\nUnfortunately destroyed by flood in 2019 with most of my things. Inquired at the retirees club zoom last week, but there’s almost no one the right age left. Not sure where else to ask.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1545,
+    "paragraph_count": 15
+  },
+  "content_hash": "48176bbc684182144e08006b3a85ab6f95f1413c",
+  "fetched_at": "2026-02-11T23:44:47+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

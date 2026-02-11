@@ -1,0 +1,30 @@
+{
+  "id": "402cb271db1149a7",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 38489533,
+  "story_title": "Llamafile is the new best way to run a LLM on your own computer",
+  "story_date": "2023-12-01",
+  "story_timestamp": 1701434210,
+  "story_url": "http://simonwillison.net/2023/Nov/29/llamafile",
+  "final_url": "https://simonwillison.net/2023/Nov/29/llamafile/",
+  "hn_score": 195,
+  "hn_comments": 47,
+  "hn_item_url": "https://news.ycombinator.com/item?id=38489533",
+  "title": "llamafile is the new best way to run an LLM on your own computer",
+  "text": "Simon Willison’s Weblog\n\nllamafile is the new best way to run an LLM on your own computer\n\nMozilla’s innovation group and Justine Tunney just released llamafile , and I think it’s now the single best way to get started running Large Language Models (think your own local copy of ChatGPT) on your own computer.\n\nA llamafile is a single multi-GB file that contains both the model weights for an LLM and the code needed to run that model—in some cases a full local server with a web UI for interacting with it.\n\nThe executable is compiled using Cosmopolitan Libc , Justine’s incredible project that supports compiling a single binary that works, unmodified, on multiple different operating systems and hardware architectures.\n\nHere’s how to get started with LLaVA 1.5 , a large multimodal model (which means text and image inputs, like GPT-4 Vision) fine-tuned on top of Llama 2. I’ve tested this process on an M2 Mac, but it should work on other platforms as well (though be sure to read the Gotchas section of the README, and take a look at Justine’s list of supported platforms in a comment on Hacker News).\n\nDownload the 4.29GB llava-v1.5-7b-q4.llamafile file from Justine’s repository on Hugging Face . curl -LO https://huggingface.co/jartine/llava-v1.5-7B-GGUF/resolve/main/llava-v1.5-7b-q4.llamafile\n\nMake that binary executable, by running this in a terminal: chmod 755 llava-v1.5-7b-q4.llamafile\n\nRun your new executable, which will start a web server on port 8080: ./llava-v1.5-7b-q4.llamafile\n\nNavigate to http://127.0.0.1:8080/ to start interacting with the model in your browser.\n\nThat’s all there is to it. On my M2 Mac it runs at around 55 tokens a second, which is really fast. And it can analyze images—here’s what I got when I uploaded a photograph and asked “Describe this plant”:\n\nThere are a number of different components working together here to make this work.\n\nThe LLaVA 1.5 model by Haotian Liu, Chunyuan Li, Yuheng Li and Yong Jae Lee is described in this paper , with further details on llava-vl.github.io .\n\nThe models are executed using llama.cpp , and in the above demo also use the llama.cpp server example to provide the UI.\n\nCosmopolitan Libc is the magic that makes one binary work on multiple platforms. I wrote more about that in a TIL a few months ago, Catching up with the Cosmopolitan ecosystem .\n\nThe llamafile README currently links to binaries for Mistral-7B-Instruct , LLaVA 1.5 and WizardCoder-Python-13B .\n\nYou can also download a much smaller llamafile binary from their releases , which can then execute any model that has been compiled to GGUF format:\n\nI grabbed llamafile-server-0.1 (4.45MB) like this:\n\ncurl -LO https://github.com/Mozilla-Ocho/llamafile/releases/download/0.1/llamafile-server-0.1 chmod 755 llamafile-server-0.1\n\nThen ran it against a 13GB llama-2-13b.Q8_0.gguf file I had previously downloaded :\n\n./llamafile-server-0.1 -m llama-2-13b.Q8_0.gguf\n\nThis gave me the same interface at http://127.0.0.1:8080/ (without the image upload) and let me talk with the model at 24 tokens per second.\n\nOne file is all you need\n\nI think my favourite thing about llamafile is what it represents. This is a single binary file which you can download and then use, forever, on (almost) any computer.\n\nYou don’t need a network connection, and you don’t need to keep track of more than one file.\n\nStick that file on a USB stick and stash it in a drawer as insurance against a future apocalypse. You’ll never be without a language model ever again.\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is llamafile is the new best way to run an LLM on your own computer by Simon Willison, posted on 29th November 2023 .\n\nPart of series LLMs on personal devices\n\nLet's be bear or bunny - May 1, 2023, 6:37 p.m.\n\nLeaked Google document: \"We Have No Moat, And Neither Does OpenAI\" - May 4, 2023, 4:05 p.m.\n\nRun Llama 2 on your own Mac using LLM and Homebrew - Aug. 1, 2023, 6:56 p.m.\n\nllamafile is the new best way to run an LLM on your own computer - Nov. 29, 2023, 8:54 p.m.\n\nMany options for running Mistral models in your terminal using LLM - Dec. 18, 2023, 6:18 p.m.\n\nOptions for accessing Llama 3 from the terminal using LLM - April 22, 2024, 1:38 p.m.\n\nRunning Llama 3.2 Vision and Phi-3.5 Vision on a Mac with mistral.rs - Oct. 19, 2024, 4:14 p.m.\n\nNext: Datasette Enrichments: a new plugin framework for augmenting your data\n\nPrevious: Prompt injection explained, November 2023 edition\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4823,
+    "paragraph_count": 43
+  },
+  "content_hash": "dc0193aa8253cde94bca9da01a08e63d51288b5c",
+  "fetched_at": "2026-02-11T23:44:58+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

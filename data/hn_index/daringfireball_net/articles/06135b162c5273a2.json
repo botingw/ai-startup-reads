@@ -1,0 +1,30 @@
+{
+  "id": "06135b162c5273a2",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 36683199,
+  "story_title": "Facebook Wanted NSO Spyware to Monitor iOS Users",
+  "story_date": "2023-07-11",
+  "story_timestamp": 1689078039,
+  "story_url": "https://daringfireball.net/linked/2020/04/04/facebook-nso-group",
+  "final_url": "https://daringfireball.net/linked/2020/04/04/facebook-nso-group",
+  "hn_score": 99,
+  "hn_comments": 16,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36683199",
+  "title": "Facebook Wanted NSO Spyware to Monitor iOS Users",
+  "text": "Joseph Cox, who has been absolutely killing it in his reporting for Motherboard:\n\nAccording to a declaration from NSO CEO Shalev Hulio , two Facebook representatives approached NSO in October 2017 and asked to purchase the right to use certain capabilities of Pegasus. At the time, Facebook was in the early stages of deploying a VPN product called Onavo Protect, which, unbeknownst to some users, analyzed the web traffic of users who downloaded it to see what other apps they were using. According to the court documents, it seems the Facebook representatives were not interested in buying parts of Pegasus as a hacking tool to remotely break into phones, but more as a way to more effectively monitor phones of users who had already installed Onavo. “The Facebook representatives stated that Facebook was concerned that its method for gathering user data through Onavo Protect was less effective on Apple devices than on Android devices,” the court filing reads. “The Facebook representatives also stated that Facebook wanted to use purported capabilities of Pegasus to monitor users on Apple devices and were willing to pay for the ability to monitor Onavo Protect users.”\n\nThis was just a little over two years ago. The NSO software that Facebook was attempting to license is — according to NSO — intended for legitimate counterintelligence and law enforcement agencies to use in the pursuit of criminals and enemies of the state. There’s certainly a debate to be had regarding the NSO Group and its services, but Facebook’s stated intention for this software was to use it for mass surveillance of its own honest users. That is profoundly fucked up — sociopathic.\n\nLet me repeat what I’ve stated before : Facebook is a criminal enterprise.\n\n★ Saturday, 4 April 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1847,
+    "paragraph_count": 6
+  },
+  "content_hash": "83ea334d8eb9a1db5e17552e228f664971f094f7",
+  "fetched_at": "2026-02-11T23:45:10+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

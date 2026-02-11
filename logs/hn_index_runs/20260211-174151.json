@@ -1,0 +1,72 @@
+{
+  "started_at": "2026-02-11T23:39:37+00:00",
+  "ended_at": "2026-02-11T23:41:51+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "output_root": "data/hn_index",
+    "max_domains": 5,
+    "domain": "",
+    "max_stories_per_domain": 150,
+    "max_comment_lookups": 750,
+    "skip_comments": false
+  },
+  "domain_results": [
+    {
+      "domain": "paulgraham.com",
+      "rank": 1,
+      "stories_total": 150,
+      "stories_written": 150,
+      "comments_cached": 20,
+      "comments_fetched": 130,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    },
+    {
+      "domain": "krebsonsecurity.com",
+      "rank": 2,
+      "stories_total": 150,
+      "stories_written": 150,
+      "comments_cached": 20,
+      "comments_fetched": 130,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    },
+    {
+      "domain": "simonwillison.net",
+      "rank": 3,
+      "stories_total": 150,
+      "stories_written": 150,
+      "comments_cached": 20,
+      "comments_fetched": 130,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    },
+    {
+      "domain": "daringfireball.net",
+      "rank": 4,
+      "stories_total": 150,
+      "stories_written": 150,
+      "comments_cached": 0,
+      "comments_fetched": 150,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    },
+    {
+      "domain": "jvns.ca",
+      "rank": 5,
+      "stories_total": 150,
+      "stories_written": 150,
+      "comments_cached": 0,
+      "comments_fetched": 150,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    }
+  ],
+  "totals": {
+    "domains": 5,
+    "stories_written": 750,
+    "comments_cached": 60,
+    "comments_fetched": 690,
+    "comment_fetch_errors": 0
+  }
+}

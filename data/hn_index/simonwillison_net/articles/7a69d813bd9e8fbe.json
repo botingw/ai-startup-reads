@@ -1,0 +1,30 @@
+{
+  "id": "7a69d813bd9e8fbe",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 45726137,
+  "story_title": "The PSF has withdrawn a $1.5M proposal to US Government grant program",
+  "story_date": "2025-10-27",
+  "story_timestamp": 1761583928,
+  "story_url": "https://simonwillison.net/2025/Oct/27/psf-withdrawn-proposal",
+  "final_url": "https://simonwillison.net/2025/Oct/27/psf-withdrawn-proposal/",
+  "hn_score": 239,
+  "hn_comments": 9,
+  "hn_item_url": "https://news.ycombinator.com/item?id=45726137",
+  "title": "The PSF has withdrawn a $1.5 million proposal to US government grant program",
+  "text": "Simon Willison’s Weblog\n\nThe PSF has withdrawn a $1.5 million proposal to US government grant program . The Python Software Foundation was recently \"recommended for funding\" (NSF terminology) for a $1.5m grant from the US government National Science Foundation to help improve the security of the Python software ecosystem, after an grant application process lead by Seth Larson and Loren Crary.\n\nThe PSF's annual budget is less than $6m so this is a meaningful amount of money for the organization!\n\nWe were forced to withdraw our application and turn down the funding, thanks to new language that was added to the agreement requiring us to affirm that we \"do not, and will not during the term of this financial assistance award, operate any programs that advance or promote DEI, or discriminatory equity ideology in violation of Federal anti-discrimination laws.\"\n\nOur legal advisors confirmed that this would not just apply to security work covered by the grant - this would apply to all of the PSF's activities.\n\nThis was not an option for us. Here's the mission of the PSF:\n\nThe mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers.\n\nIf we accepted and spent the money despite this term, there was a very real risk that the money could be clawed back later. That represents an existential risk for the foundation since we would have already spent the money!\n\nI was one of the board members who voted to reject this funding - a unanimous but tough decision. I’m proud to serve on a board that can make difficult decisions like this.\n\nIf you'd like to sponsor the PSF you can find out more on our site . I'd love to see a few more of the large AI labs show up on our top-tier visionary sponsors list .\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2280,
+    "paragraph_count": 15
+  },
+  "content_hash": "1744aac17e0c114a931a14e2d2635bd009c05957",
+  "fetched_at": "2026-02-11T23:44:55+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

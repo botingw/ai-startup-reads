@@ -1,0 +1,30 @@
+{
+  "id": "62c794f6ca8f820f",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 21218529,
+  "story_title": "Tim Cook’s Company-Wide Email on Hkmap.live Doesn’t Add Up",
+  "story_date": "2019-10-10",
+  "story_timestamp": 1570722768,
+  "story_url": "https://daringfireball.net/linked/2019/10/10/cook-hkmap-live-email",
+  "final_url": "https://daringfireball.net/linked/2019/10/10/cook-hkmap-live-email",
+  "hn_score": 904,
+  "hn_comments": 363,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21218529",
+  "title": "Tim Cook’s Company-Wide Memo on HKmap.live Doesn’t Add Up",
+  "text": "I’ve seen a copy of Cook’s company-wide memo, and the copy reproduced here is accurate. Maciej Ceglowski — who has been in Hong Kong for weeks — responds:\n\nThe first allegation is that “the app was being used maliciously to target individual officers for violence”. This makes no sense at all. The app does not show the locations of individual officers at all. It shows general concentrations of police units, with a significant lag. As the developer and @charlesmok , a Hong Kong legislator, have pointed out, the app aggregates reports from Telegram, Facebook and other sources. It beggars belief that a campaign to target individual officers would use a world-readable crowdsourcing format like this. Moreover, what are these incidents where protesters have targeted individual police for a premeditated attack? Can Mr. Cook point to a single example? Can anyone? […] So not only is there no evidence for this claim, but it goes against the documentary record of 18 weeks of protests, and is not even possible given the technical constraints of the app (which tracks groups of police). The second, related allegation is that the app helps “victimize individuals and property where no police are present”. Again, does Mr. Cook have any evidence for this claim? The app does not show an absence of police, it shows concentrations of police, tear gas, riot flags etc.\n\nSo, three questions, no answers:\n\nWhen was HKmap.live “used maliciously to target individual officers for violence”?\n\nWhen was it used to “victimize individuals and property where no police are present”?\n\nWhat local laws in Hong Kong does it violate?\n\nI can’t recall an Apple memo or statement that crumbles so quickly under scrutiny. For a company that usually measures umpteen times before cutting anything, it’s both sad and startling.\n\n★ Thursday, 10 October 2019\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1912,
+    "paragraph_count": 9
+  },
+  "content_hash": "fdb55db6a116aa13221c7cf82d4c7f3132b822fb",
+  "fetched_at": "2026-02-11T23:45:05+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

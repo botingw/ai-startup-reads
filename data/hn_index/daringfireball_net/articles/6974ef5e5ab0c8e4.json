@@ -1,0 +1,30 @@
+{
+  "id": "6974ef5e5ab0c8e4",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 44210606,
+  "story_title": "Bill Atkinson has died",
+  "story_date": "2025-06-07",
+  "story_timestamp": 1749298798,
+  "story_url": "https://daringfireball.net/linked/2025/06/07/bill-atkinson-rip",
+  "final_url": "https://daringfireball.net/linked/2025/06/07/bill-atkinson-rip",
+  "hn_score": 1589,
+  "hn_comments": 273,
+  "hn_item_url": "https://news.ycombinator.com/item?id=44210606",
+  "title": "Bill Atkinson Dies From Cancer at 74",
+  "text": "From his family, on Atkinson’s Facebook page:\n\nWe regret to write that our beloved husband, father, and stepfather Bill Atkinson passed away on the night of Thursday, June 5th, 2025, due to pancreatic cancer. He was at home in Portola Valley in his bed, surrounded by family. We will miss him greatly, and he will be missed by many of you, too. He was a remarkable person, and the world will be forever different because he lived in it. He was fascinated by consciousness, and as he has passed on to a different level of consciousness, we wish him a journey as meaningful as the one it has been to have him in our lives. He is survived by his wife, two daughters, stepson, stepdaughter, two brothers, four sisters, and dog, Poppy.\n\nOne of the great heroes in not just Apple history, but computer history. If you want to cheer yourself up, go to Andy Hertzfeld’s Folklore.org site and (re-)read all the entries about Atkinson. Here’s just one, with Steve Jobs inspiring Atkinson to invent the roundrect . Here’s another (surely near and dear to my friend Brent Simmons’s heart ) with this kicker of a closing line : “I’m not sure how the managers reacted to that, but I do know that after a couple more weeks, they stopped asking Bill to fill out the form, and he gladly complied.”\n\nSome of his code and algorithms are among the most efficient and elegant ever devised. The original Macintosh team was chock full of geniuses, but Atkinson might have been the most essential to making the impossible possible under the extraordinary technical limitations of that hardware. Atkinson’s genius dithering algorithm was my inspiration for the name of Dithering , my podcast with Ben Thompson. I find that effect beautiful and love that it continues to prove useful, like on the Playdate and apps like BitCam .\n\nIn addition to his low-level contributions like QuickDraw, Atkinson was also the creator of MacPaint (which to this day stands as the model for bitmap image editors — Photoshop, I would argue, was conceptually derived directly from MacPaint) and HyperCard (“ inspired by a mind-expanding LSD journey in 1985 ”), the influence of which cannot be overstated.\n\nI say this with no hyperbole: Bill Atkinson may well have been the best computer programmer who ever lived. Without question, he’s on the short list. What a man, what a mind, what gifts to the world he left us.\n\n★ Saturday, 7 June 2025\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2473,
+    "paragraph_count": 8
+  },
+  "content_hash": "edc6c1bb988a54fa5d5fedfb3f0b3999af60e01a",
+  "fetched_at": "2026-02-11T23:45:05+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "a28f4a49588fc164",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 45062046,
+  "story_title": "An LLM is a lossy encyclopedia",
+  "story_date": "2025-08-29",
+  "story_timestamp": 1756446019,
+  "story_url": "https://simonwillison.net/2025/Aug/29/lossy-encyclopedia",
+  "final_url": "https://simonwillison.net/2025/Aug/29/lossy-encyclopedia/",
+  "hn_score": 512,
+  "hn_comments": 343,
+  "hn_item_url": "https://news.ycombinator.com/item?id=45062046",
+  "title": "Lossy encyclopedia",
+  "text": "Simon Willison’s Weblog\n\nSince I love collecting questionable analogies for LLMs, here's a new one I just came up with: an LLM is a lossy encyclopedia . They have a huge array of facts compressed into them but that compression is lossy (see also Ted Chiang ).\n\nThe key thing is to develop an intuition for questions it can usefully answer vs questions that are at a level of detail where the lossiness matters.\n\nThis thought sparked by a comment on Hacker News asking why an LLM couldn't \"Create a boilerplate Zephyr project skeleton, for Pi Pico with st7789 spi display drivers configured\". That's more of a lossless encyclopedia question!\n\nThe way to solve this particular problem is to make a correct example available to it. Don't expect it to just know extremely specific facts like that - instead, treat it as a tool that can act on facts presented to it.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1275,
+    "paragraph_count": 10
+  },
+  "content_hash": "c20af556cfaf3c52dc8b3a101f97b264e6eb407b",
+  "fetched_at": "2026-02-11T23:44:45+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

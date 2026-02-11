@@ -1,0 +1,6 @@
+{
+  "domain": "paulgraham.com",
+  "base_url": "https://paulgraham.com/",
+  "adapter": "paulgraham",
+  "notes": "Adjust include/exclude rules here when adding custom domain tuning."
+}

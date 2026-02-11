@@ -1,0 +1,30 @@
+{
+  "id": "8abdbad9f0a22162",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 46428574,
+  "story_title": "Slop Is Slop",
+  "story_date": "2025-12-29",
+  "story_timestamp": 1767041457,
+  "story_url": "https://daringfireball.net/2025/12/slop_is_slop",
+  "final_url": "https://daringfireball.net/2025/12/slop_is_slop",
+  "hn_score": 90,
+  "hn_comments": 65,
+  "hn_item_url": "https://news.ycombinator.com/item?id=46428574",
+  "title": "Slop Is Slop",
+  "text": "Some follow-up on the looks-like-AI-slop “painting” Tim Cook posted on Twitter/X on Christmas Eve to promote the Pluribus season finale. Slashdot contacted the credited artist , Keith Thomson, and quoted this interaction with him:\n\nSlashdot: I just wanted to confirm that that’s your work... If it is your work, can you say anything about what software you used when creating the image? Thomson: I’m unable to comment on specific client projects. In general, I always draw and paint by hand and sometimes incorporate standard digital tools.\n\nThat is a non-denial denial that he used generative AI to create the image.\n\nDwayne Cubbins at PiunikaWeb also contacted Keith Thomson and got this statement :\n\nThe artist, Keith Thomson, responded to my request for a comment, stating that they “always draw by hand and sometimes incorporate standard digital tools.”\n\nThat is the same non-denial denial, because “standard digital tools” might include generative AI.\n\nMG Siegler wonders if it’s a deliberate allegory to some of the themes from the show, writing:\n\nKeith Thomson using AI to produce art that’s like Keith Thomson’s art because it’s trained on Keith Thomson’s art. How’s that for a mindfuck? I’m sure I’m reading wayyyy too much into that tweet (and retweet), but given my previous post about Pluribus as an AI allegory , I think it’s sort of interesting to think about in that context.\n\nMG’s posts have some spoilers re: Pluribus , so follow those links at your own risk. Pluribus is best enjoyed if you start watching it knowing as little about it as possible. But without spoiling anything, I think MG didn’t put enough y ’s in the wayyyy in “I’m sure I’m reading wayyyy too much into that tweet”. There is no 3D chess being played here.\n\nI wrote just a few months ago that I firmly believe generative AI tools not only can be, but already are , used to create genuine art. My problem with AI slop isn’t the AI , it’s the slop . Whatever “standard digital tools” Keith Thomson used to create this , the result is a turd.\n\nPluribus , among numerous other merits, is a beautifully filmed show. Thomson’s published paintings are beautiful. The image Tim Cook posted on Twitter/X (and which the Apple TV account retweeted) is ugly and awkward. It either is AI-generated slop or it looks like AI-generated slop for no artistic or thematic reason whatsoever. Occam’s razor would suggest the conclusion that it simply is AI-generated slop, and Keith Thomson suckered Apple into paying for it.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2569,
+    "paragraph_count": 12
+  },
+  "content_hash": "ac85f315d2987bfa0534bd20192531ed95056806",
+  "fetched_at": "2026-02-11T23:45:11+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

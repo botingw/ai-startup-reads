@@ -1,0 +1,30 @@
+{
+  "id": "1747dcf46c9eee44",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 40855461,
+  "story_title": "Figma AI is a rip-off engine",
+  "story_date": "2024-07-02",
+  "story_timestamp": 1719904327,
+  "story_url": "https://daringfireball.net/linked/2024/07/01/figma-ai-ripoff-engine",
+  "final_url": "https://daringfireball.net/linked/2024/07/01/figma-ai-ripoff-engine",
+  "hn_score": 57,
+  "hn_comments": 3,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40855461",
+  "title": "Figma AI Is a Rip-Off Engine",
+  "text": "Figma AI looks rather heavily trained on existing apps. This is a “weather app” using the new Make Designs feature and the results are basically Apple’s Weather app (left). Tried three times, same results.\n\nThis is even more disgraceful than a human rip-off. Figma knows what they trained this thing on, and they know what it outputs. In the case of this utter, shameless, abject rip-off of Apple Weather, they’re even copying Weather’s semi-inscrutable ( semi-scrutable ?) daily temperature range bars .\n\n“AI” didn’t do this. Figma did this. And they’re handing this feature to designers who trust Figma and are the ones who are going to be on the hook when they present a design that, unbeknownst to them, is a blatant rip-off of some existing app.\n\nMaybe now that the Adobe deal fell through , Figma is looking to sell itself to Samsung?\n\n★ Monday, 1 July 2024\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 939,
+    "paragraph_count": 6
+  },
+  "content_hash": "b3bf89f0f907bf21eea0c6ee6ec5370dad727977",
+  "fetched_at": "2026-02-11T23:45:12+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

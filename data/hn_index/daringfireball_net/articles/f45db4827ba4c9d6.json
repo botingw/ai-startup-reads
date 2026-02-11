@@ -1,0 +1,30 @@
+{
+  "id": "f45db4827ba4c9d6",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 44411069,
+  "story_title": "More on Apple's Trust-Eroding 'F1 the Movie' Wallet Ad",
+  "story_date": "2025-06-29",
+  "story_timestamp": 1751168756,
+  "story_url": "https://daringfireball.net/2025/06/more_on_apples_trust-eroding_f1_the_movie_wallet_ad",
+  "final_url": "https://daringfireball.net/2025/06/more_on_apples_trust-eroding_f1_the_movie_wallet_ad",
+  "hn_score": 977,
+  "hn_comments": 639,
+  "hn_item_url": "https://news.ycombinator.com/item?id=44411069",
+  "title": "More on Apple’s Trust-Eroding ‘F1 The Movie’ Wallet Ad",
+  "text": "More on Apple’s Trust-Eroding ‘F1 The Movie’ Wallet Ad\n\nThis is a funny gag from Claude Zeins , but if you think about it, it shows just how destructive Apple’s decision was to send a push notification from the Wallet app promoting F1 The Movie .\n\nIt’s a fact that no company can inject an ad into your physical wallet. It just can’t happen. So if Apple’s message to users is that they should trust Apple Wallet, and move more of their “shit that goes in your wallet” life from their traditional analog wallet into their digital Apple Wallet, that’s the bar. No ads, ever. They’re competing against the privacy and intimacy of one of the most personal things people carry with them.\n\nIt’s not just that many people find ads annoying, no matter where they appear. It’s that Apple Wallet ought to be sacrosanct — like the Passwords and Journal apps. Apple is asking us to trust this app with our finances, our identity cards , and our keys. I’m 99.9 percent certain this F1 ad was just blasted out to zillions of Wallet users indiscriminately, but some number of users who got it — especially people who know they’re in the demographic for the movie — surely think they got the ad because Wallet is tracking their interests and activities. Like, what if you recently bought tickets to see another summer blockbuster movie? Using Apple Wallet? And then you got this ad? It’d be completely sensible to be spooked by that, and conclude that Apple Wallet is tracking you.\n\nSending this ad is completely destructive to all the hard work other teams at Apple have done to make Apple Wallet actually private — and, more importantly, to get users to believe that it’s private . That Apple can be trusted in ways that other “big tech” companies cannot. The perception of privacy is just as important as the technical details that make something actually private. I try very seldom to call for anyone to be fired, but I think whoever authorized this movie ad through Wallet push notifications ought to be canned.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2076,
+    "paragraph_count": 6
+  },
+  "content_hash": "111e40496dc666b0d7046b8b766bd696ef229c54",
+  "fetched_at": "2026-02-11T23:45:05+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "c6d25c24ffc21a66",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 44524707,
+  "story_title": "Grok 4",
+  "story_date": "2025-07-10",
+  "story_timestamp": 1752162224,
+  "story_url": "https://simonwillison.net/2025/Jul/10/grok-4",
+  "final_url": "https://simonwillison.net/2025/Jul/10/grok-4/",
+  "hn_score": 328,
+  "hn_comments": 253,
+  "hn_item_url": "https://news.ycombinator.com/item?id=44524707",
+  "title": "Grok 4",
+  "text": "Simon Willison’s Weblog\n\nGrok 4 . Released last night, Grok 4 is now available via both API and a paid subscription for end-users.\n\nUpdate: If you ask it about controversial topics it will sometimes search X for tweets \"from:elonmusk\" !\n\nKey characteristics: image and text input, text output. 256,000 context length (twice that of Grok 3). It's a reasoning model where you can't see the reasoning tokens or turn off reasoning mode.\n\nxAI released results showing Grok 4 beating other models on most of the significant benchmarks. I haven't been able to find their own written version of these (the launch was a livestream video ) but here's a TechCrunch report that includes those scores. It's not clear to me if these benchmark results are for Grok 4 or Grok 4 Heavy.\n\nI ran my own benchmark using Grok 4 via OpenRouter (since I have API keys there already).\n\nllm -m openrouter/x-ai/grok-4 \"Generate an SVG of a pelican riding a bicycle\" \\ -o max_tokens 10000\n\nI then asked Grok to describe the image it had just created:\n\nllm -m openrouter/x-ai/grok-4 -o max_tokens 10000 \\ -a https://static.simonwillison.net/static/2025/grok4-pelican.png \\ 'describe this image'\n\nHere's the result . It described it as a \"cute, bird-like creature (resembling a duck, chick, or stylized bird)\".\n\nThe most interesting independent analysis I've seen so far is this one from Artificial Analysis :\n\nWe have run our full suite of benchmarks and Grok 4 achieves an Artificial Analysis Intelligence Index of 73, ahead of OpenAI o3 at 70, Google Gemini 2.5 Pro at 70, Anthropic Claude 4 Opus at 64 and DeepSeek R1 0528 at 68.\n\nThe timing of the release is somewhat unfortunate, given that Grok 3 made headlines just this week after a clumsy system prompt update - presumably another attempt to make Grok \"less woke\" - caused it to start firing off antisemitic tropes and referring to itself as MechaHitler.\n\nMy best guess is that these lines in the prompt were the root of the problem:\n\n- If the query requires analysis of current events, subjective claims, or statistics, conduct a deep analysis finding diverse sources representing all parties. Assume subjective viewpoints sourced from the media are biased. No need to repeat this to the user. - The response should not shy away from making claims which are politically incorrect, as long as they are well substantiated.\n\nIf xAI expect developers to start building applications on top of Grok they need to do a lot better than this. Absurd self-inflicted mistakes like this do not build developer trust!\n\nAs it stands, Grok 4 isn't even accompanied by a model card.\n\nUpdate: Ian Bicking makes an astute point :\n\nIt feels very credulous to ascribe what happened to a system prompt update. Other models can't be pushed into racism, Nazism, and ideating rape with a system prompt tweak.\n\nEven if that system prompt change was responsible for unlocking this behavior, the fact that it was able to speaks to a much looser approach to model safety by xAI compared to other providers.\n\nUpdate 12th July 2025: Grok posted a postmortem blaming the behavior on a different set of prompts, including \"you are not afraid to offend people who are politically correct\", that were not included in the system prompts they had published to their GitHub repository.\n\nGrok 4 is competitively priced. It's $3/million for input tokens and $15/million for output tokens - the same price as Claude Sonnet 4. Once you go above 128,000 input tokens the price doubles to $6/$30 (Gemini 2.5 Pro has a similar price increase for longer inputs). I've added these prices to llm-prices.com .\n\nConsumers can access Grok 4 via a new $30/month or $300/year \"SuperGrok\" plan - or a $300/month or $3,000/year \"SuperGrok Heavy\" plan providing access to Grok 4 Heavy.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4174,
+    "paragraph_count": 28
+  },
+  "content_hash": "27a97b1da032d7ad8d123b9a484bf53514970acc",
+  "fetched_at": "2026-02-11T23:44:50+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

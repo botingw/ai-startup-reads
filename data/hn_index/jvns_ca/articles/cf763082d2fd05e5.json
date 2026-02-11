@@ -1,0 +1,30 @@
+{
+  "id": "cf763082d2fd05e5",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 30406201,
+  "story_title": "Things that used to be hard and are now easy",
+  "story_date": "2022-02-20",
+  "story_timestamp": 1645351301,
+  "story_url": "https://jvns.ca/blog/2022/02/20/things-that-used-to-be-hard-and-are-now-easy",
+  "final_url": "https://jvns.ca/blog/2022/02/20/things-that-used-to-be-hard-and-are-now-easy/",
+  "hn_score": 371,
+  "hn_comments": 305,
+  "hn_item_url": "https://news.ycombinator.com/item?id=30406201",
+  "title": "Things that used to be hard and are now easy",
+  "text": "Things that used to be hard and are now easy\n\nHello! I was talking to some friends the other day about the types of conference talks we enjoyed.\n\nOne category we came up with was “you know this thing that used to be super hard? Turns out now it’s WAY EASIER and maybe you can do it now!”.\n\nSo I asked on Twitter about programming things that used to be hard and are now easy\n\nHere are some of the answers I got. Not all of them are equally “easy”, but I found reading the list really fun and it gave me some ideas for things to learn. Maybe it’ll give you some ideas too.\n\nSSL certificates, with Let’s Encrypt\n\nConcurrency, with async/await (in several languages)\n\nCentering in CSS, with flexbox/grid\n\nBuilding fast programs, with Go\n\nImage recognition, with transfer learning (someone pointed out that the joke in this XKCD doesn’t make sense anymore)\n\nBuilding cross-platform GUIs, with Electron\n\nVPNs, with Wireguard\n\nRunning your own code inside the Linux kernel, with eBPF\n\nCross-compilation (Go and Rust ship with cross-compilation support out of the box)\n\nConfiguring cloud infrastructure, with Terraform\n\nSetting up a dev environment, with Docker\n\nSharing memory safely with threads, with Rust\n\nThings that involve hosted services:\n\nCI/CD, with GitHub Actions/CircleCI/GitLab etc\n\nMaking useful websites by only writing frontend code, with a variety of “serverless” backend services\n\nTraining neural networks, with Colab\n\nDeploying a website to a server, with Netlify/Heroku etc\n\nRunning a database, with hosted services like RDS\n\nRealtime web applications, with Firebase\n\nImage recognition, with hosted ML services like Teachable Machine\n\nThings that I haven’t done myself but that sound cool:\n\nCryptography, with opinionated crypto primitives like libsodium\n\nLive updates to web pages pushed by the web server, with LiveView/Hotwire\n\nEmbedded programming, with MicroPython\n\nBuilding videogames, with Roblox / Unity\n\nWriting code that runs on GPU in the browser (maybe with Unity?)\n\nBuilding IDE tooling with LSP (the language server protocol)\n\nInteractive theorem provers (not sure with what)\n\nNLP, with HuggingFace\n\nParsing, with PEG or parser combinator libraries\n\nESP microcontrollers\n\nBatch data processing, with Spark\n\nLanguage specific things people mentioned:\n\nRust, with non-lexical lifetimes\n\nIE support for CSS/JS\n\nI’d love more examples of things that have become easier over the years.\n\nThe multiple meanings of \"nameserver\" and \"DNS resolver\" Some things about getaddrinfo that surprised me",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2513,
+    "paragraph_count": 42
+  },
+  "content_hash": "869803aee555f3c12911b253d6ab98c6a4898338",
+  "fetched_at": "2026-02-11T23:45:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

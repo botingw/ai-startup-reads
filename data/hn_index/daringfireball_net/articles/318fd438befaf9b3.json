@@ -1,0 +1,30 @@
+{
+  "id": "318fd438befaf9b3",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 23346620,
+  "story_title": "Translation from VC-Backed PR Jargon to English of Magic Leap CEO Statement",
+  "story_date": "2020-05-29",
+  "story_timestamp": 1590716593,
+  "story_url": "https://daringfireball.net/2020/05/abovitz_magic_leap_translation",
+  "final_url": "https://daringfireball.net/2020/05/abovitz_magic_leap_translation",
+  "hn_score": 239,
+  "hn_comments": 78,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23346620",
+  "title": "Translation From VC-Backed PR Jargon to English of Magic Leap CEO Rony Abovitz’s Statement That He’s ‘Stepping Down’",
+  "text": "Translation From VC-Backed PR Jargon to English of Magic Leap CEO Rony Abovitz’s Statement That He’s ‘Stepping Down’\n\nFrom a company-wide memo sent by Magic Leap founder Rony Abovitz Thursday :\n\nAs we’ve shared over the last several weeks, in order to set Magic Leap on a course for success, we have pivoted to focus on delivering a spatial computing platform for enterprise.\n\nAs nearly everyone has finally realized, our actual technology is nothing at all like what we promised, lied about for years , and sold gullible deep-pocketed investors on . Our con is falling apart at the seams , so we’ll milk the last few dollars out of the only investors dumb enough to give us even more money, by repeating the word “enterprise” and doing that thing with our fingers like Obi-Wan Kenobi.\n\nWe have closed significant new funding and have very positive momentum towards closing key strategic enterprise partnerships.\n\nYou’re not going to believe this but we somehow raised another $350 million . I know, right?\n\nAs the board and I planned the changes we made and what Magic Leap needs for this next focused phase, it became clear to us that a change in my role was a natural next step.\n\nEveryone agrees the jig is up.\n\nI discussed this with the board and we have agreed that now is the time to bring in a new CEO who can help us to commercialize our focused plan for spatial computing in enterprise. We have been actively recruiting candidates for this role and I look forward to sharing more soon.\n\nOur Craigslist ad: “Florida company seeks Bernie Madoff type.”\n\nI have been leading Magic Leap since 2011 (starting in my garage). We have created a new field. A new medium. And together we have defined the future of computing.\n\nNo one will remember us or anything we’ve done — unless Netflix makes one of those documentaries like the Fyre Festival one. I love that movie. Which makes me think maybe we should change our Craigslist ad to “Billy McFarland type”. Actually, when does he get out of prison?\n\nI am amazed at everything we have built and look forward to everything Magic Leap will create in the decades to come.\n\nI am amazed that we raised $2.4 billion and have managed to stretch this con out for 7 years and counting. We even convinced Google to invest. Google! Those guys are smart!\n\nI will remain our CEO through the transition and am in discussions with the board with regards to how I will continue to provide strategy and vision from a board level. I remain super excited about Magic Leap’s future and believe deeply in our team and all of their incredible talent and capabilities.\n\nI guess I should be ashamed of myself but I’m not.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2723,
+    "paragraph_count": 17
+  },
+  "content_hash": "87cd5eb980d8db4bef433bcaf735976d28eacb49",
+  "fetched_at": "2026-02-11T23:45:08+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

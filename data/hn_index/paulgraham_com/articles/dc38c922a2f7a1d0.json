@@ -1,0 +1,30 @@
+{
+  "id": "dc38c922a2f7a1d0",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 21613357,
+  "story_title": "The Bus Ticket Theory of Genius",
+  "story_date": "2019-11-23",
+  "story_timestamp": 1574485593,
+  "story_url": "http://paulgraham.com/genius.html",
+  "final_url": "https://paulgraham.com/genius.html",
+  "hn_score": 1164,
+  "hn_comments": 477,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21613357",
+  "title": "The Bus Ticket Theory of Genius",
+  "text": "It is amusing to watch how a passion will grow upon a man. During those two years it was the ambition of my life to cover the country with rural letter-carriers.\n\nI am ashamed to tell you to how many figures I carried these computations, having no other business at the time.\n\nOne Ramanujan scholar, B. M. Wilson, later told how Ramanujan's research into number theory was often \"preceded by a table of numerical results, carried usually to a length from which most of us would shrink.\"",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.4,
+    "char_count": 486,
+    "paragraph_count": 3
+  },
+  "content_hash": "ce5deb196a4943a0e1f2928085e0cc0eed7c016b",
+  "fetched_at": "2026-02-11T23:42:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

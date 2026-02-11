@@ -1,0 +1,30 @@
+{
+  "id": "f3c372558cd14b19",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 36142285,
+  "story_title": "Reddit API Pricing Would Cost Apollo Developer $20M per Year",
+  "story_date": "2023-05-31",
+  "story_timestamp": 1685544479,
+  "story_url": "https://daringfireball.net/linked/2023/05/31/reddit-apollo-api-pricing",
+  "final_url": "https://daringfireball.net/linked/2023/05/31/reddit-apollo-api-pricing",
+  "hn_score": 344,
+  "hn_comments": 20,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36142285",
+  "title": "Reddit API Pricing Would Cost Apollo Developer $20 Million Per Year",
+  "text": "Christian Selig, developer of the splendid Reddit client Apollo :\n\nI’ll cut to the chase: 50 million requests costs $12,000, a figure far more than I ever could have imagined. Apollo made 7 billion requests last month, which would put it at about 1.7 million dollars per month, or 20 million US dollars per year. Even if I only kept subscription users, the average Apollo user uses 344 requests per day, which would cost $2.50 per month, which is over double what the subscription currently costs, so I’d be in the red every month. I’m deeply disappointed in this price. Reddit iterated that the price would be A) reasonable and based in reality, and B) they would not operate like Twitter. Twitter’s pricing was publicly ridiculed for its obscene price of $42,000 for 50 million tweets. Reddit’s is still $12,000. For reference, I pay Imgur, a site similar to Reddit in userbase and media, $166 for the same 50 million API calls.\n\nSelig does some ballpark math and estimates that Reddit currently generates about $0.12 in revenue per month per active user. The average Apollo user would cost $2.50 per month in API fees — 20× higher.\n\nRight now Apollo is free to use, but offers a Pro tier with a slew of additional features and fun stuff for a one-time payment of $5, and an Ultra tier with even more for a $13/year subscription. If Reddit goes through with this API pricing, Apollo’s free and Pro tiers would be unsustainable, and the Ultra subscription would have to cost at least $50 or $60 per year.\n\n★ Wednesday, 31 May 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1607,
+    "paragraph_count": 6
+  },
+  "content_hash": "4d6d80f7334472721542ce9f17e4c0ea9d9faf07",
+  "fetched_at": "2026-02-11T23:45:07+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ad791e1aa925d79c",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 21593071,
+  "story_title": "Tim Cook Appears Alongside Trump in Re-Election Campaign Ad Shot",
+  "story_date": "2019-11-21",
+  "story_timestamp": 1574316965,
+  "story_url": "https://daringfireball.net/2019/11/cook_trump_campaign_ad",
+  "final_url": "https://daringfireball.net/2019/11/cook_trump_campaign_ad",
+  "hn_score": 73,
+  "hn_comments": 45,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21593071",
+  "title": "Tim Cook Appears Alongside Trump in Re-Election Campaign Ad Shot in Mac Pro Plant in Austin",
+  "text": "Tim Cook Appears Alongside Trump in Re-Election Campaign Ad Shot in Mac Pro Plant in Austin\n\nDonald Trump, tweeting a re-election video shot during his tour of Apple’s Mac Pro assembly plant today :\n\nToday I opened a major Apple Manufacturing [ sic ] plant in Texas that will bring high paying jobs back to America. Today Nancy Pelosi closed Congress because she doesn’t care about American Workers! [ sic ]\n\nI’ve been on board with Cook’s stance on engaging Trump. Participating in Trump’s technology council does not imply support for Trump. Engaging Trump personally, in private phone calls and dinners , does not imply support. But appearing alongside Trump at an Apple facility in a staged photo-op is implicit support for Trump and his re-election.\n\nThis wasn’t a promotion for the Mac Pro or its assembly plant. It was a promotion for Trump. This video makes it look like Trump’s trade policies have been good for Apple and that Tim Cook supports Trump. Both of those things are false. Even Trump’s predictable claim that this is a new facility is false — Apple, in what at the time was a high-profile shift , has been manufacturing Mac Pros at the same facility since 2013. Apple isn’t bringing Mac Pro assembly back to the U.S. because of Trump’s trade policies; Apple is keeping Mac Pro production here solely because Trump granted Apple an exemption to his tariffs — tariffs that he himself clearly does not understand .\n\nBut Cook went into this knowing that this is how Trump would play it — a big pile of nonsensical horseshit all the way down.\n\nThis is how Apple chose to unveil the packaging for the Mac Pro — in a poorly-shot overexposed propaganda video by the White House, scored with bombastic music that sounds like it came from an SNL parody of a Michael Bay film. Think about how it feels to work on that team at Apple.\n\nJack Nicas, in an acerbic news analysis piece at The New York Times :\n\nOn Wednesday, Mr. Trump called Mr. Cook a “very special person” because of his ability to create jobs. He turned to Mr. Cook and said, “What would you say about our economy compared to everybody else?” Mr. Cook replied, “I think we have the strongest economy in the world.” “Strongest in the world,” Mr. Trump said. The president then took questions on the impeachment inquiry and launched into a tirade against “the fake press.” Mr. Cook stood silently nearby.\n\n“Mr. Cook stood silently nearby.”\n\nA low moment in Apple’s proud history, and a sadly iconic moment for Tim Cook. I hope avoiding those tariffs is worth it.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2609,
+    "paragraph_count": 12
+  },
+  "content_hash": "9dc9e7e98761233b3baea880e0593f8704371b9e",
+  "fetched_at": "2026-02-11T23:45:11+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

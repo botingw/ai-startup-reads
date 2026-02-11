@@ -1,0 +1,30 @@
+{
+  "id": "406355a6a31bd207",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 23698305,
+  "story_title": "Entr: Rerun your build when files change",
+  "story_date": "2020-07-01",
+  "story_timestamp": 1593569649,
+  "story_url": "https://jvns.ca/blog/2020/06/28/entr",
+  "final_url": "https://jvns.ca/blog/2020/06/28/entr/",
+  "hn_score": 202,
+  "hn_comments": 81,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23698305",
+  "title": "entr: rerun your build when files change",
+  "text": "entr: rerun your build when files change\n\nThis is going to be a pretty quick post – I found out about entr relatively recently and I felt like WHY DID NOBODY TELL ME ABOUT THIS BEFORE?!?! So I’m telling you about it in case you’re in the same boat as I was.\n\nThere’s a great explanation of the tool with lots of examples on entr’s website .\n\nThe summary is in the headline: entr is a command line tool that lets you run an arbitrary command every time you change any of a set of specified files. You pass it the list of files to watch on stdin, like this:\n\ngit ls-files | entr bash my-build-script.sh\n\nfind . -name *.rs | entr cargo test\n\nor whatever you want really.\n\nquick feedback is amazing\n\nLike possibly every single programmer in the universe, I find it Very Annoying to have to manually rerun my build / tests every time I make a change to my code.\n\nA lot of tools (like hugo and flask) have a built in system to automatically rebuild when you change your files, which is great!\n\nBut often I have some hacked together custom build process that I wrote myself (like bash build.sh ), and entr lets me have a magical build experience where I get instant feedback on whether my change fixed the weird bug with just one line of bash. Hooray!\n\nrestart a server ( entr -r )\n\nOkay, but what if you’re running a server, and the server needs to be restarted every time you change a file? entr’s got you – if you pass -r , then\n\ngit ls-files | entr -r python my-server.py\n\nclear the screen ( entr -c )\n\nAnother neat flag is -c , which lets you clear the screen before rerunning the command, so that you don’t get distracted/confused by the previous build’s output.\n\nuse it with git ls-files\n\nUsually the set of files I want to track is about the same list of files I have in git, so git ls-files is a natural thing to pipe to entr .\n\nI have a project right now where sometimes I have files that I’ve just created that aren’t in git just yet. So what if you want to include untracked files? These git command line arguments will do it (I got them from an email from a reader, thank you!):\n\ngit ls-files -cdmo --exclude-standard | entr your-build-script\n\nSomeone emailed me and said they have a git-entr command that runs\n\ngit ls-files -cdmo --exclude-standard | entr -d \"$@\"\n\nwhich I think is a great idea.\n\nrestart every time a new file is added: entr -d\n\nThe other problem with this git ls-files thing is that sometimes I add a new file, and of course it’s not in git yet. entr has a nice feature for this – if you pass -d , then if you add a new file in any of the directories entr is tracking, then it’ll exit.\n\nI’m using this paired with a little while loop that will restart entr to include the new files, like this:\n\nwhile true do { git ls-files; git ls-files . --exclude-standard --others; } | entr -d your-build-script done\n\nhow entr works on Linux: inotify\n\nOn Linux, entr works using inotify (a system for tracking filesystem events like file changes) – if you strace it, you’ll see an inotify_add_watch system call for each file you ask it to watch, like this:\n\ninotify_add_watch(3, \"static/stylesheets/screen.css\", IN_ATTRIB|IN_CLOSE_WRITE|IN_CREATE|IN_DELETE_SELF|IN_MOVE_SELF) = 1152\n\nI hope this helps a few people learn about entr !\n\nA little bit of plain Javascript can do a lot Tell candidates what to expect from your job interviews",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3348,
+    "paragraph_count": 32
+  },
+  "content_hash": "d7211058a764304ff409aab76ebda252a5d49ae4",
+  "fetched_at": "2026-02-11T23:45:40+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

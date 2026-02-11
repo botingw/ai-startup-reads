@@ -1,0 +1,30 @@
+{
+  "id": "e02912b4c31e0dc9",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41325889,
+  "story_title": "Claude's API now supports CORS requests, enabling client-side applications",
+  "story_date": "2024-08-22",
+  "story_timestamp": 1724367933,
+  "story_url": "https://simonwillison.net/2024/Aug/23/anthropic-dangerous-direct-browser-access",
+  "final_url": "https://simonwillison.net/2024/Aug/23/anthropic-dangerous-direct-browser-access/",
+  "hn_score": 349,
+  "hn_comments": 163,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41325889",
+  "title": "Claude’s API now supports CORS requests, enabling client-side applications",
+  "text": "Simon Willison’s Weblog\n\nClaude’s API now supports CORS requests, enabling client-side applications\n\nAnthropic have enabled CORS support for their JSON APIs, which means it’s now possible to call the Claude LLMs directly from a user’s browser.\n\nThis massively significant new feature is tucked away in this pull request: anthropic-sdk-typescript: add support for browser usage , via this issue .\n\nThis change to the Anthropic TypeScript SDK reveals the new JSON API feature, which I found by digging through the code .\n\nYou can now add the following HTTP request header to enable CORS support for the Anthropic API, which means you can make calls to Anthropic’s models directly from a browser:\n\nanthropic-dangerous-direct-browser-access: true\n\nAnthropic had been resistant to adding this feature because it can encourage a nasty anti-pattern: if you embed your API key in your client code, anyone with access to that site can steal your API key and use it to make requests on your behalf.\n\nDespite that, there are legitimate use cases for this feature. It’s fine for internal tools exposed to trusted users, or you can implement a “bring your own API key” pattern where users supply their own key to use with your client-side app.\n\nAs it happens, I’ve built one of those apps myself! My Haiku page is a simple client-side app that requests access to your webcam, asks for an Anthropic API key (which it stores in the browser’s localStorage ), and then lets you take a photo and turns it into a Haiku using their fast and inexpensive Haiku model .\n\nPreviously I had to run my own proxy on Vercel adding CORS support to the Anthropic API just to get my Haiku app to work.\n\nThis evening I upgraded the app to send that new header, and now it can talk to Anthropic directly without needing my proxy.\n\nI actually got Claude to modify the code for me (Claude built the Haiku app in the first place). Amusingly Claude first argued against it:\n\nI must strongly advise against making direct API calls from a browser, as it exposes your API key and violates best practices for API security.\n\nI told it “No, I have a new recommendation from Anthropic that says it’s OK to do this for my private internal tools” and it made the modifications for me!\n\nThe full source code can be seen here . Here’s a simplified JavaScript snippet illustrating how to call their API from the browser using the new header:\n\nfetch ( \"https://api.anthropic.com/v1/messages\" , { method : \"POST\" , headers : { \"x-api-key\" : apiKey , \"anthropic-version\" : \"2023-06-01\" , \"content-type\" : \"application/json\" , \"anthropic-dangerous-direct-browser-access\" : \"true\" , } , body : JSON . stringify ( { model : \"claude-3-haiku-20240307\" , max_tokens : 1024 , messages : [ { role : \"user\" , content : [ { type : \"text\" , text : \"Return a haiku about how great pelicans are\" } , ] , } , ] , } ) , } ) . then ( ( response ) => response . json ( ) ) . then ( ( data ) => { const haiku = data . content [ 0 ] . text ; alert ( haiku ) ; } ) ;\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is Claude’s API now supports CORS requests, enabling client-side applications by Simon Willison, posted on 23rd August 2024 .\n\nNext: Building a tool showing how Gemini Pro can return bounding boxes for objects in images\n\nPrevious: Optimizing Datasette (and other weeknotes)\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3709,
+    "paragraph_count": 26
+  },
+  "content_hash": "45c7d7f7b60ab11339040ee9e3b69a3a218df3bc",
+  "fetched_at": "2026-02-11T23:44:49+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

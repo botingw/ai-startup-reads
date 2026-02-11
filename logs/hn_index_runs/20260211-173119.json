@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-02-11T23:31:07+00:00",
+  "ended_at": "2026-02-11T23:31:19+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "output_root": "data/hn_index",
+    "max_domains": 3,
+    "domain": "",
+    "max_stories_per_domain": 20,
+    "max_comment_lookups": 60,
+    "skip_comments": false
+  },
+  "domain_results": [
+    {
+      "domain": "paulgraham.com",
+      "rank": 1,
+      "stories_total": 20,
+      "stories_written": 20,
+      "comments_cached": 0,
+      "comments_fetched": 20,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    },
+    {
+      "domain": "krebsonsecurity.com",
+      "rank": 2,
+      "stories_total": 20,
+      "stories_written": 20,
+      "comments_cached": 0,
+      "comments_fetched": 20,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    },
+    {
+      "domain": "simonwillison.net",
+      "rank": 3,
+      "stories_total": 20,
+      "stories_written": 20,
+      "comments_cached": 0,
+      "comments_fetched": 20,
+      "comment_fetch_errors": 0,
+      "fetch_error": ""
+    }
+  ],
+  "totals": {
+    "domains": 3,
+    "stories_written": 60,
+    "comments_cached": 0,
+    "comments_fetched": 60,
+    "comment_fetch_errors": 0
+  }
+}

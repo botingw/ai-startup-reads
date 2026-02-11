@@ -1,0 +1,30 @@
+{
+  "id": "147118606fac51c2",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 41254936,
+  "story_title": "Markdown is meant to be shown (2021)",
+  "story_date": "2024-08-15",
+  "story_timestamp": 1723708427,
+  "story_url": "https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors",
+  "final_url": "https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors",
+  "hn_score": 204,
+  "hn_comments": 165,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41254936",
+  "title": "Jason Snell on iOS Markdown Editors",
+  "text": "Jason Snell, writing at Six Colors:\n\nThe App Store is littered with Markdown text editors, but not all Markdown implementations are created equal. I expect my Markdown editor to show me every single keystroke I enter, which means any attempt to hide hyperlinks will be met with immediate rejection. (Sorry, Ulysses and Craft .) I do appreciate syntax coloring and styling where appropriate — so that bolded text is bolded, and headings are prominent… so long as the app doesn’t swallow the markup that makes them so.\n\nMaybe I don’t know much about Markdown, but my understanding is that the whole point of it is to provide a syntax where the most common HTML tags for prose can be replaced by simple punctuation characters that are meant to be visible to the writer. I want to see the characters so I know I’ll get exactly the HTML output I think I’m going to get, but those punctuation characters shouldn’t distract from the readability of the prose. I created Markdown to use in BBEdit without any syntax coloring at all, and to this day, I do most of my Markdown editing in MarsEdit , which doesn’t color or style Markdown syntax at all. (It should though! Markdown is even better with some syntax coloring and styling.)\n\nI have no idea why there are now apps that use Markdown as their back end storage format but only show styled text without the Markdown source code visible. Hey World , for example, gets this right: they just do simple WYSIWYG editing where bold is bold, italic is italic, and links look like links and the linked URL is edited in a popup. If you want WYSIWYG, do WYSIWYG. If you want Markdown, show the Markdown. Trust me, it’s meant to be shown.\n\n★ Friday, 5 March 2021\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1772,
+    "paragraph_count": 6
+  },
+  "content_hash": "5f751a048df73e0999a5a2ba73ad86c7314da25a",
+  "fetched_at": "2026-02-11T23:45:08+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}
