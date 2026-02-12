@@ -1,0 +1,30 @@
+{
+  "id": "2462e2f2b64b80f9",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 43451579,
+  "story_title": "Ollama Models Atom Feed",
+  "story_date": "2025-03-23",
+  "story_timestamp": 1742704360,
+  "story_url": "https://simonwillison.net/2025/Mar/22/ollama-models-atom-feed",
+  "final_url": "https://simonwillison.net/2025/Mar/22/ollama-models-atom-feed/",
+  "hn_score": 50,
+  "hn_comments": 12,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43451579",
+  "title": "simonw/ollama-models-atom-feed",
+  "text": "Simon Willison’s Weblog\n\nsimonw/ollama-models-atom-feed . I setup a GitHub Actions + GitHub Pages Atom feed of scraped recent models data from the Ollama latest models page - Ollama remains one of the easiest ways to run models on a laptop so a new model release from them is worth hearing about.\n\nI built the scraper by pasting example HTML into Claude and asking for a Python script to convert it to Atom - here's the script we wrote together.\n\nUpdate 25th March 2025 : The first version of this included all 160+ models in a single feed. I've upgraded the script to output two feeds - the original atom.xml one and a new atom-recent-20.xml feed containing just the most recent 20 items.\n\nI modified the script using Google's new Gemini 2.5 Pro model, like this:\n\ncat to_atom.py | llm -m gemini-2.5-pro-exp-03-25 \\ -s 'rewrite this script so that instead of outputting Atom to stdout it saves two files, one called atom.xml with everything and another called atom-recent-20.xml with just the most recent 20 items - remove the output option entirely'\n\nHere's the full transcript .\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1495,
+    "paragraph_count": 12
+  },
+  "content_hash": "26b16d965f670ab3f3fe79066925b5c028d3d45f",
+  "fetched_at": "2026-02-12T03:18:22+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

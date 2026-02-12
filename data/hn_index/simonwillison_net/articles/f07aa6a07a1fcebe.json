@@ -1,0 +1,30 @@
+{
+  "id": "f07aa6a07a1fcebe",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42235796,
+  "story_title": "Ask questions of SQLite databases and CSV/JSON files in your terminal",
+  "story_date": "2024-11-25",
+  "story_timestamp": 1732520527,
+  "story_url": "https://simonwillison.net/2024/Nov/25/ask-questions-of-sqlite",
+  "final_url": "https://simonwillison.net/2024/Nov/25/ask-questions-of-sqlite/",
+  "hn_score": 118,
+  "hn_comments": 49,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42235796",
+  "title": "Ask questions of SQLite databases and CSV/JSON files in your terminal",
+  "text": "Simon Willison’s Weblog\n\nAsk questions of SQLite databases and CSV/JSON files in your terminal\n\nI built a new plugin for my sqlite-utils CLI tool that lets you ask human-language questions directly of SQLite databases and CSV/JSON files on your computer.\n\nIt’s called sqlite-utils-ask . Here’s how you install it:\n\nsqlite-utils install sqlite-utils-ask\n\nIt picks up API keys from an OPENAI_API_KEY environment variable, or you can install LLM and use llm keys set openai to store a key in a configuration file.\n\nThen you can use it like this:\n\ncurl -O https://datasette.io/content.db sqlite-utils ask content.db \" how many sqlite-utils pypi downloads in 2024? \"\n\nThis command will extract the SQL schema for the provided database file, send that through an LLM along with your question, get back a SQL query and attempt to run it to derive a result.\n\nIf all goes well it spits out an answer something like this:\n\nSELECT SUM(downloads) FROM stats WHERE package = 'sqlite-utils' AND date >= '2024-01-01' AND date < '2025-01-01'; [ { \"SUM(downloads)\": 4300221 } ]\n\nIf the SQL query fails to execute (due to a syntax error of some kind) it passes that error back to the model for corrections and retries up to three times before giving up.\n\nAdd -v/--verbose to see the exact prompt it’s using:\n\nSystem prompt: You will be given a SQLite schema followed by a question. Generate a single SQL query to answer that question. Return that query in a ```sql ... ``` fenced code block. Example: How many repos are there? Answer: ```sql select count(*) from repos ``` Prompt: ... CREATE TABLE [stats] ( [package] TEXT, [date] TEXT, [downloads] INTEGER, PRIMARY KEY ([package], [date]) ); ... how many sqlite-utils pypi downloads in 2024?\n\nI’ve truncated the above to just the relevant table—it actually includes the full schema of every table in that database.\n\nBy default, the tool sends just that database schema and your question to the LLM. If you add the -e/--examples option it will also include five common values for each of the text columns in that schema with an average length less than 32 characters. This can sometimes help get a better result, for example sending values “CA” and “FL” and “TX” for a state column can tip the model of that it should use state abbreviations rather than full names in its queries.\n\nAsking questions of CSV and JSON data\n\nThe core sqlite-utils CLI usually works against SQLite files directly, but three years ago I added the ability to run SQL queries against CSV and JSON files directly with the sqlite-utils memory command. This works by loading that data into an in-memory SQLite database before executing a SQL query.\n\nI decided to reuse that mechanism to enable LLM prompts against CSV and JSON data directly as well.\n\nThe sqlite-utils ask-files command looks like this:\n\nsqlite-utils ask-files transactions.csv \" total sales by year \"\n\nThis command accepts one or more files, and you can provide a mix of CSV, TSV and JSON. Each provided file will be imported into a different table, allowing the model to construct join queries where necessary.\n\nImplementation notes\n\nThe core of the plugin is implemented as around 250 lines of Python , using the sqlite-utils register_commands() plugin hook to add the ask and ask-files commands.\n\nIt adds LLM as a dependency, and takes advantage of LLM’s Python API to abstract over the details of talking to the models. This means sqlite-utils-ask can use any of the models supported by LLM or its plugins—if you want to run your prompt through Claude 3.5 Sonnet you can do this:\n\nsqlite-utils install llm-claude-3 sqlite-utils ask content.db \" count rows in news table \" -m claude-3.5-sonnet\n\nThe plugin defaults to gpt-4o-mini initially to take advantage of that model’s automatic prompt caching: if you run multiple questions against the same schema you’ll end up sending the same lengthy prompt prefix multiple times, and OpenAI’s prompt caching should automatically kick in and provide a 50% discount on those input tokens.\n\nThen I ran the actual numbers and found that gpt-4o-mini is cheap enough that even without caching a 4,000 token prompt (that’s a pretty large SQL schema) should cost less than a tenth of a cent. So those caching savings aren’t worth anything at all!\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is Ask questions of SQLite databases and CSV/JSON files in your terminal by Simon Willison, posted on 25th November 2024 .\n\nNext: Storing times for human events\n\nPrevious: Weeknotes: asynchronous LLMs, synchronous embeddings, and I kind of started a podcast\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4955,
+    "paragraph_count": 37
+  },
+  "content_hash": "0a5648aaf7e8b1b590a8c266077fda5306dfa149",
+  "fetched_at": "2026-02-12T03:18:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

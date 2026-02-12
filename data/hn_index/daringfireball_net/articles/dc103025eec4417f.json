@@ -1,0 +1,30 @@
+{
+  "id": "dc103025eec4417f",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 29487873,
+  "story_title": "Twitter Acquires Quill; Will Shut Down Service at the End of the Week",
+  "story_date": "2021-12-08",
+  "story_timestamp": 1638967474,
+  "story_url": "https://daringfireball.net/linked/2021/12/08/twitter-quill-shutdown",
+  "final_url": "https://daringfireball.net/linked/2021/12/08/twitter-quill-shutdown",
+  "hn_score": 26,
+  "hn_comments": 4,
+  "hn_item_url": "https://news.ycombinator.com/item?id=29487873",
+  "title": "Twitter Acquires Quill; Will Shut Down Service at the End of the Week",
+  "text": "Together with Twitter, we will continue to pursue our original goal — to make online communication more thoughtful, and more effective, for everyone. Quill will be shutting down, but its spirit and ideas will continue on. You’ll be able to export your team message history until 1pm PST, Saturday, December 11th 2021, when we will be turning off our servers and deleting all data. For all active teams, we’re issuing full refunds.\n\nMost new endeavors don’t succeed. Trust me, I get it . The end is never pretty. But four days’ notice is almost bizarrely hostile — especially given that Quill was acquired, and didn’t simply run out of money. This is a service that they asked teams to trust. To say it’s disruptive to give people half a week to export their data and find a new collaboration platform is an understatement. What if someone is on vacation? What if it’s crunch week for a team facing a deadline?\n\nSebastiaan de With :\n\nQuill was a great product. We rely on it at @luxdotcamera . I’m happy for the very talented team. However, this is a total service shutdown with a 4 day notice. What an abysmal way to treat your users. Angry and disappointed. 👎\n\nTwitter, where exciting new products go to be shut down.\n\n★ Wednesday, 8 December 2021\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1324,
+    "paragraph_count": 7
+  },
+  "content_hash": "60aae7900cd7dff269dc97821d53af16d0ef3ba0",
+  "fetched_at": "2026-02-12T03:27:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

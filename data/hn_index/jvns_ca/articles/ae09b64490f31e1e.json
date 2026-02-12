@@ -1,0 +1,30 @@
+{
+  "id": "ae09b64490f31e1e",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 42116800,
+  "story_title": "New Microblog with TILs",
+  "story_date": "2024-11-12",
+  "story_timestamp": 1731410149,
+  "story_url": "https://jvns.ca/blog/2024/11/09/new-microblog",
+  "final_url": "https://jvns.ca/blog/2024/11/09/new-microblog/",
+  "hn_score": 36,
+  "hn_comments": 7,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42116800",
+  "title": "New microblog with TILs",
+  "text": "New microblog with TILs\n\nI added a new section to this site a couple weeks ago called TIL (“today I learned”).\n\nthe goal: save interesting tools & facts I posted on social media\n\nOne kind of thing I like to post on Mastodon/Bluesky is “hey, here’s a cool thing”, like the great SQLite repl litecli , or the fact that cross compiling in Go Just Works and it’s amazing, or cryptographic right answers , or this great diff tool . Usually I don’t want to write a whole blog post about those things because I really don’t have much more to say than “hey this is useful!”\n\nIt started to bother me that I didn’t have anywhere to put those things: for example recently I wanted to use diffdiff and I just could not remember what it was called.\n\nthe solution: make a new section of this blog\n\nSo I quickly made a new folder called /til/ , added some custom styling (I wanted to style the posts to look a little bit like a tweet), made a little Rake task to help me create new posts quickly ( rake new_til ), and set up a separate RSS Feed for it.\n\nI think this new section of the blog might be more for myself than anything, now when I forget the link to Cryptographic Right Answers I can hopefully look it up on the TIL page. (you might think “julia, why not use bookmarks??” but I have been failing to use bookmarks for my whole life and I don’t see that changing ever, putting things in public is for whatever reason much easier for me)\n\nSo far it’s been working, often I can actually just make a quick post in 2 minutes which was the goal.\n\ninspired by Simon Willison’s TIL blog\n\nMy page is inspired by Simon Willison’s great TIL blog , though my TIL posts are a lot shorter.\n\nI don’t necessarily want everything to be archived\n\nThis came about because I spent a lot of time on Twitter, so I’ve been thinking about what I want to do about all of my tweets.\n\nI keep reading the advice to “POSSE” (“post on your own site, syndicate elsewhere”), and while I find the idea appealing in principle, for me part of the appeal of social media is that it’s a little bit ephemeral. I can post polls or questions or observations or jokes and then they can just kind of fade away as they become less relevant.\n\nI find it a lot easier to identify specific categories of things that I actually want to have on a Real Website That I Own:\n\ncomics at https://wizardzines.com/comics/ !\n\nnow TILs at https://jvns.ca/til/ )\n\nand then let everything else be kind of ephemeral.\n\nI really believe in the advice to make email lists though – the first two (blog posts & comics) both have email lists and RSS feeds that people can subscribe to if they want. I might add a quick summary of any TIL posts from that week to the “blog posts from this week” mailing list.\n\nASCII control characters in my terminal Importing a frontend Javascript library without a build system",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2839,
+    "paragraph_count": 20
+  },
+  "content_hash": "842cc4db39d1369d71126dba63bd6dd05dcde524",
+  "fetched_at": "2026-02-12T03:21:34+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

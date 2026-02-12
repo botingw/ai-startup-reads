@@ -1,0 +1,30 @@
+{
+  "id": "74af3a07a8fb00a1",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 46261998,
+  "story_title": "Willison on Merchant's \"Copywriters reveal how AI has decimated their industry\"",
+  "story_date": "2025-12-14",
+  "story_timestamp": 1765688485,
+  "story_url": "https://simonwillison.net/2025/Dec/14/copywriters-reveal-how-ai-has-decimated-their-industry",
+  "final_url": "https://simonwillison.net/2025/Dec/14/copywriters-reveal-how-ai-has-decimated-their-industry/",
+  "hn_score": 80,
+  "hn_comments": 92,
+  "hn_item_url": "https://news.ycombinator.com/item?id=46261998",
+  "title": "Copywriters reveal how AI has decimated their industry",
+  "text": "Simon Willison’s Weblog\n\nCopywriters reveal how AI has decimated their industry . Brian Merchant has been collecting personal stories for his series AI Killed My Job - previously covering tech workers , translators , and artists - and this latest piece includes anecdotes from 12 professional copywriters all of whom have had their careers devastated by the rise of AI-generated copywriting tools.\n\nIt's a tough read. Freelance copywriting does not look like a great place to be right now.\n\nAI is really dehumanizing, and I am still working through issues of self-worth as a result of this experience. When you go from knowing you are valuable and valued, with all the hope in the world of a full career and the ability to provide other people with jobs... To being relegated to someone who edits AI drafts of copy at a steep discount because “most of the work is already done” ...\n\nThe big question for me is if a new AI-infested economy creates new jobs that are a great fit for people affected by this. I would hope that clear written communication skills are made even more valuable, but the people interviewed here don't appear to be finding that to be the case.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1581,
+    "paragraph_count": 10
+  },
+  "content_hash": "6bde0f56ff69b7483fa5b5ee1f5f2a6b13f2f8ce",
+  "fetched_at": "2026-02-12T03:18:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

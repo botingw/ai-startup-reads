@@ -1,0 +1,30 @@
+{
+  "id": "30cd33f9fb6a6aa6",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42198256,
+  "story_title": "/usr/bin/env -S uv run",
+  "story_date": "2024-11-20",
+  "story_timestamp": 1732119756,
+  "story_url": "https://simonwillison.net/2024/Aug/21/usrbinenv-uv-run",
+  "final_url": "https://simonwillison.net/2024/Aug/21/usrbinenv-uv-run/",
+  "hn_score": 125,
+  "hn_comments": 40,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42198256",
+  "title": "#!/usr/bin/env -S uv run",
+  "text": "Simon Willison’s Weblog\n\n#!/usr/bin/env -S uv run ( via ) This is a really neat pattern. Start your Python script like this:\n\n#!/usr/bin/env -S uv run # /// script # requires-python = \">=3.12\" # dependencies = [ # \"flask==3.*\", # ] # /// import flask # ...\n\nAnd now if you chmod 755 it you can run it on any machine with the uv binary installed like this: ./app.py - and it will automatically create its own isolated environment and run itself with the correct installed dependencies and even the correctly installed Python version.\n\nAll of that from putting uv run in the shebang line!\n\nCode from this PR by David Laban.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1035,
+    "paragraph_count": 11
+  },
+  "content_hash": "ea882130d5708c5764abc37268bba3e2551d68f7",
+  "fetched_at": "2026-02-12T03:18:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "f78b7f928f0132d4",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 43837014,
+  "story_title": "A cheat sheet for why using ChatGPT is not bad for the environment",
+  "story_date": "2025-04-29",
+  "story_timestamp": 1745940843,
+  "story_url": "https://simonwillison.net/2025/Apr/29/chatgpt-is-not-bad-for-the-environment",
+  "final_url": "https://simonwillison.net/2025/Apr/29/chatgpt-is-not-bad-for-the-environment/",
+  "hn_score": 50,
+  "hn_comments": 50,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43837014",
+  "title": "A cheat sheet for why using ChatGPT is not bad for the environment",
+  "text": "Simon Willison’s Weblog\n\nA cheat sheet for why using ChatGPT is not bad for the environment . The idea that personal LLM use is environmentally irresponsible shows up a lot in many of the online spaces I frequent. I've touched on my doubts around this in the past but I've never felt confident enough in my own understanding of environmental issues to invest more effort pushing back.\n\nAndy Masley has pulled together by far the most convincing rebuttal of this idea that I've seen anywhere.\n\nYou can use ChatGPT as much as you like without worrying that you’re doing any harm to the planet. Worrying about your personal use of ChatGPT is wasted time that you could spend on the serious problems of climate change instead. [...] If you want to prompt ChatGPT 40 times, you can just stop your shower 1 second early. [...] If I choose not to take a flight to Europe, I save 3,500,000 ChatGPT searches. this is like stopping more than 7 people from searching ChatGPT for their entire lives.\n\nNotably, Andy's calculations here are all based on the widely circulated higher-end estimate that each ChatGPT prompt uses 3 Wh of energy. That estimate is from a 2023 GPT-3 era paper . A more recent estimate from February 2025 drops that to 0.3 Wh, which would make the hypothetical scenarios described by Andy 10x less costly again.\n\nUpdate 10th June 2025 : Sam Altman confirmed today that a ChatGPT prompt uses \"about 0.34 watt-hours\".\n\nAt this point, one could argue that trying to shame people into avoiding ChatGPT on environmental grounds is itself an unethical act. There are much more credible things to warn people about with respect to careless LLM usage, and plenty of environmental measures that deserve their attention a whole lot more.\n\n(Some people will inevitably argue that LLMs are so harmful that it's morally OK to mislead people about their environmental impact in service of the greater goal of discouraging their use.)\n\nPreventing ChatGPT searches is a hopelessly useless lever for the climate movement to try to pull. We have so many tools at our disposal to make the climate better. Why make everyone feel guilt over something that won’t have any impact? [...] When was the last time you heard a climate scientist say we should avoid using Google for the environment? This would sound strange. It would sound strange if I said “Ugh, my friend did over 100 Google searches today. She clearly doesn’t care about the climate.”\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2852,
+    "paragraph_count": 14
+  },
+  "content_hash": "99c54637f0b650c94e9be1c4b90e00ab7b6d0cdf",
+  "fetched_at": "2026-02-12T03:18:22+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

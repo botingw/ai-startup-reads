@@ -1,0 +1,18 @@
+{
+  "domain": "jvns.ca",
+  "rank": 5,
+  "stories_available": 150,
+  "saved_articles_new": 61,
+  "saved_articles_total": 140,
+  "saved_articles": 61,
+  "fetch_failures": 0,
+  "extract_failures": 0,
+  "skipped_existing": 89,
+  "skipped_duplicate_content": 0,
+  "total_unstored": 89,
+  "reason_counts": {
+    "skipped_existing_url": 89
+  },
+  "fetch_error_counts": {},
+  "updated_at": "2026-02-12T03:21:37+00:00"
+}

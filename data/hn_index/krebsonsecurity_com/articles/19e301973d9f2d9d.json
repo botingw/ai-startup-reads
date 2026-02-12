@@ -1,0 +1,30 @@
+{
+  "id": "19e301973d9f2d9d",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 36984302,
+  "story_title": "Malicious Android Apps Slip into Disguise",
+  "story_date": "2023-08-03",
+  "story_timestamp": 1691047870,
+  "story_url": "https://krebsonsecurity.com/2023/08/how-malicious-android-apps-slip-into-disguise",
+  "final_url": "https://krebsonsecurity.com/2023/08/how-malicious-android-apps-slip-into-disguise/",
+  "hn_score": 80,
+  "hn_comments": 59,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36984302",
+  "title": "How Malicious Android Apps Slip Into Disguise",
+  "text": "Researchers say mobile malware purveyors have been abusing a bug in the Google Android platform that lets them sneak malicious code into mobile apps and evade security scanning tools. Google says it has updated its app malware detection mechanisms in response to the new research.\n\nAt issue is a mobile malware obfuscation method identified by researchers at ThreatFabric , a security firm based in Amsterdam. Aleksandr Eremin , a senior malware analyst at the company, told KrebsOnSecurity they recently encountered a number of mobile banking trojans abusing a bug present in all Android OS versions that involves corrupting components of an app so that its new evil bits will be ignored as invalid by popular mobile security scanning tools, while the app as a whole gets accepted as valid by Android OS and successfully installed.\n\n“There is malware that is patching the .apk file [the app installation file], so that the platform is still treating it as valid and runs all the malicious actions it’s designed to do, while at the same time a lot of tools designed to unpack and decompile these apps fail to process the code,” Eremin explained.\n\nEremin said ThreatFabric has seen this malware obfuscation method used a few times in the past, but in April 2023 it started finding many more variants of known mobile malware families leveraging it for stealth. The company has since attributed this increase to a semi-automated malware-as-a-service offering in the cybercrime underground that will obfuscate or “crypt” malicious mobile apps for a fee.\n\nEremin said Google flagged their initial May 9, 2023 report as “high” severity. More recently, Google awarded them a $5,000 bug bounty, even though it did not technically classify their finding as a security vulnerability.\n\n“This was a unique situation in which the reported issue was not classified as a vulnerability and did not impact the Android Open Source Project (AOSP), but did result in an update to our malware detection mechanisms for apps that might try to abuse this issue,” Google said in a written statement.\n\nGoogle also acknowledged that some of the tools it makes available to developers — including APK Analyzer — currently fail to parse such malicious applications and treat them as invalid, while still allowing them to be installed on user devices.\n\n“We are investigating possible fixes for developer tools and plan to update our documentation accordingly,” Google’s statement continued.\n\nImage: ThreatFabric.\n\nAccording to ThreatFabric, there are a few telltale signs that app analyzers can look for that may indicate a malicious app is abusing the weakness to masquerade as benign. For starters, they found that apps modified in this way have Android Manifest files that contain newer timestamps than the rest of the files in the software package.\n\nMore critically, the Manifest file itself will be changed so that the number of “strings” — plain text in the code, such as comments — specified as present in the app does match the actual number of strings in the software.\n\nOne of the mobile malware families known to be abusing this obfuscation method has been dubbed Anatsa , which is a sophisticated Android-based banking trojan that typically is disguised as a harmless application for managing files. Last month, ThreatFabric detailed how the crooks behind Anatsa will purchase older, abandoned file managing apps, or create their own and let the apps build up a considerable user base before updating them with malicious components.\n\nThreatFabric says Anatsa poses as PDF viewers and other file managing applications because these types of apps already have advanced permissions to remove or modify other files on the host device. The company estimates the people behind Anatsa have delivered more than 30,000 installations of their banking trojan via ongoing Google Play Store malware campaigns.\n\nGoogle has come under fire in recent months for failing to more proactively police its Play Store for malicious apps, or for once-legitimate applications that later go rogue. This May 2023 story from Ars Technica about a formerly benign screen recording app that turned malicious after garnering 50,000 users notes that Google doesn’t comment when malware is discovered on its platform, beyond thanking the outside researchers who found it and saying the company removes malware as soon as it learns of it.\n\n“The company has never explained what causes its own researchers and automated scanning process to miss malicious apps discovered by outsiders,” Ars’ Dan Goodin wrote. “Google has also been reluctant to actively notify Play users once it learns they were infected by apps promoted and made available by its own service.”\n\nThe Ars story mentions one potentially positive change by Google of late: A preventive measure available in Android versions 11 and higher that implements “app hibernation,” which puts apps that have been dormant into a hibernation state that removes their previously granted runtime permissions.\n\nThis entry was posted on Thursday 3rd of August 2023 07:22 AM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 5068,
+    "paragraph_count": 17
+  },
+  "content_hash": "f3f49b9fbfe644adc912639f969268b23beda6a7",
+  "fetched_at": "2026-02-12T03:18:52+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

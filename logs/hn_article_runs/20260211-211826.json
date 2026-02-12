@@ -1,0 +1,40 @@
+{
+  "started_at": "2026-02-12T03:18:18+00:00",
+  "ended_at": "2026-02-12T03:18:26+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "index_root": "data/hn_index",
+    "max_domains": 100,
+    "domain": "simonwillison.net",
+    "max_articles_per_domain": 200,
+    "min_article_chars": 200,
+    "refresh_existing": false
+  },
+  "domain_results": [
+    {
+      "domain": "simonwillison.net",
+      "rank": 3,
+      "stories_available": 150,
+      "saved_articles": 69,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 81,
+      "skipped_duplicate_content": 0,
+      "unstored_total": 81,
+      "unstored_reason_counts": {
+        "skipped_existing_url": 81
+      },
+      "fetch_error_counts": {}
+    }
+  ],
+  "totals": {
+    "domains": 1,
+    "stories_available": 150,
+    "saved_articles": 69,
+    "fetch_failures": 0,
+    "extract_failures": 0,
+    "skipped_existing": 81,
+    "skipped_duplicate_content": 0,
+    "unstored_total": 81
+  }
+}

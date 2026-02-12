@@ -1,0 +1,30 @@
+{
+  "id": "0f3a828de05deba2",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 36467810,
+  "story_title": "Why has Mastodon adoption stalled?",
+  "story_date": "2023-06-25",
+  "story_timestamp": 1687683953,
+  "story_url": "https://daringfireball.net/linked/2023/06/23/bloonface-twitter-migration",
+  "final_url": "https://daringfireball.net/linked/2023/06/23/bloonface-twitter-migration",
+  "hn_score": 41,
+  "hn_comments": 43,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36467810",
+  "title": "Why Has Mastodon Adoption Stalled?",
+  "text": "Bloonface, in a thoughtful post regarding the stagnation in growth in the Fediverse:\n\nMastodon is at risk of falling into the trap that a lot of free/open source software does, where the idea of the software being “free as in speech” is expected to outweigh or explain away deficiencies in its usefulness. However, this ignores three salient facts: Most people don’t give a thruppenny fuck about their freedom to view and edit the source code of the software they use, which they would not know how to do even if they cared; Most people are not ideologically opposed to the notion of proprietary software, and cannot be convinced to be because it is simply not important to them and cannot be explained in terms that are important to them; and When given the choice between a tool which is immediately useful for achieving some sort of goal but conflicts with some kind of ideological standpoint, and a tool which is not as useful but they agree with ideologically, they will probably choose the former.\n\nAfter Elon Musk took the helm at Twitter there was an initial burst of new users and increased usage on Mastodon (and the rest of the Fediverse, but mostly this is about Mastodon as an alternative to Twitter). And then it flattened, and perhaps has even declined.\n\nI would like to see Mastodon thrive. But the platform’s ideological zealotry is obviously holding it back and seemingly isn’t going to change. That’s why I’m much more optimistic about Bluesky’s long-term prospects. Six weeks later and I feel stronger than ever about this quip I posted in early May :\n\nBluesky: “If you liked Twitter, you’ll love Bluesky.” Mastodon: “If you hated Twitter, you’ll like Mastodon.” Hundreds of millions of people liked what Twitter once was, and what it aspired to be. Bluesky might be that.\n\n★ Friday, 23 June 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1892,
+    "paragraph_count": 7
+  },
+  "content_hash": "934ee2f335fc57f64168f2d8fd5091bbfc9b91e2",
+  "fetched_at": "2026-02-12T03:27:18+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

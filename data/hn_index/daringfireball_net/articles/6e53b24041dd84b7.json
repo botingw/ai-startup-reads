@@ -1,0 +1,30 @@
+{
+  "id": "6e53b24041dd84b7",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 28273447,
+  "story_title": "Online Publisher Dependent Upon Facebook Shuts Down, Blaming Algorithm Change (2018)",
+  "story_date": "2021-08-23",
+  "story_timestamp": 1629692668,
+  "story_url": "https://daringfireball.net/linked/2018/02/28/littlethings",
+  "final_url": "https://daringfireball.net/linked/2018/02/28/littlethings",
+  "hn_score": 46,
+  "hn_comments": 30,
+  "hn_item_url": "https://news.ycombinator.com/item?id=28273447",
+  "title": "Online Publisher Dependent Upon Facebook Shuts Down, Blaming Algorithm Change",
+  "text": "Mike Shields, reporting for Business Insider:\n\nThe media industry’s worst fears about Facebook’s huge algorithm tweak are coming true. The women-focused publisher LittleThings is shutting its doors, in large part because of Facebook’s recent move, the company’s CEO, Joe Speiser, told Business Insider. […] Since launching in 2014, LittleThings had amassed over 12 million Facebook followers, and its videos regularly generated thousands, if not millions, of views. But Speiser said the recent algorithm shift, which Facebook has said was designed to tamp down content that is consumed passively — and would instead emphasize posts from people’s friends and family — took out roughly 75% of LittleThings’ organic traffic while hammering its profit margins.\n\nHere’s how utterly clueless Speiser was about getting into bed with Facebook. In June 2016, he told The Wall Street Journal there was no reason for publishers to be nervous about Facebook :\n\nMedia companies are increasingly nervous about Facebook. While many now rely heavily on the social network to drive traffic to their content and to help generate revenue from their audiences, some media executives still question Facebook’s long-term commitment to helping their businesses. But according to Joe Speiser, chief executive of “feel-good” content publisher LittleThings, those concerns are unfounded. Facebook wants to control the experience users have on its platform, he said, but Facebook needs publishers just as much as publishers need Facebook. “I think we need each other. We need them for the traffic; they need us for the content,” Mr. Speiser said on this week’s WSJ Media Mix podcast. “I think [Facebook] cares very much. I think without the content all these media companies are providing there’d be that much less reason to go on to the news feed.”\n\n18 months later exactly the thing Speiser said he wasn’t concerned about — Facebook fucking him over — forced him to shut down his company. The only platform publishers can count on is the open web. Facebook is the biggest threat there has ever been to the open web . Any publisher that is dependent on Facebook, or that trusts Facebook, is out of their goddamn mind.\n\n★ Wednesday, 28 February 2018\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2298,
+    "paragraph_count": 7
+  },
+  "content_hash": "d426801a66ff3b1b31d473d968f120315009d549",
+  "fetched_at": "2026-02-12T03:27:17+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

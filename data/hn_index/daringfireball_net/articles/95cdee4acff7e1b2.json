@@ -1,0 +1,30 @@
+{
+  "id": "95cdee4acff7e1b2",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 36858189,
+  "story_title": "Using AirPods as a hearing aid",
+  "story_date": "2023-07-25",
+  "story_timestamp": 1690247558,
+  "story_url": "https://daringfireball.net/linked/2023/07/24/airpods-as-hear-aids",
+  "final_url": "https://daringfireball.net/linked/2023/07/24/airpods-as-hear-aids",
+  "hn_score": 27,
+  "hn_comments": 14,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36858189",
+  "title": "Using AirPods as a Hearing Aid",
+  "text": "I spent a lot of time some years ago working with very loud sound while producing music with pro level headphones. Subsequently my ability to hear sounds at 1,000 Hz and above was greatly reduced. Amongst other things this meant that it was difficult to hear consonants in speech, effectively making me partially deaf. I got a pair of AirPod Pro earbuds and set them up for my personal hearing needs. Later that day I went for a walk in my local woods and literally gasped out loud at hearing the birds I’d been missing for some years! The way you set them up is buried deep in the Settings, so it’s not surprising that not many people know about it. Here’s where you need to go.\n\nApple can’t bill them as hearing aids for regulatory reasons, but I keep seeing reports from people who are hard of hearing who find AirPods Pro to be remarkable as audio accessibility devices. ( Via Kottke .)\n\n★ Monday, 24 July 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 990,
+    "paragraph_count": 4
+  },
+  "content_hash": "db5ef45d7d349871854b34f604f2cfb98b2b0dae",
+  "fetched_at": "2026-02-12T03:27:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

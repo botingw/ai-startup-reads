@@ -1,0 +1,30 @@
+{
+  "id": "da696300e4fe7fc6",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 33915696,
+  "story_title": "A Debugging Manifesto",
+  "story_date": "2022-12-08",
+  "story_timestamp": 1670526768,
+  "story_url": "https://jvns.ca/blog/2022/12/08/a-debugging-manifesto",
+  "final_url": "https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/",
+  "hn_score": 31,
+  "hn_comments": 2,
+  "hn_item_url": "https://news.ycombinator.com/item?id=33915696",
+  "title": "A debugging manifesto",
+  "text": "A debugging manifesto\n\nHello! I’ve been working on a zine about debugging for the last 6 months with my friend Marie , and one of the problems we ran into was figuring out how to explain the right attitude to take when debugging.\n\nWe ended up writing a short debugging manifesto to start the zine with, and I’m pretty happy with how it came out. Here it is as an image, and as text (with some extra explanations)\n\n1. Inspect, don’t squash\n\nWhen you run into a bug, the natural instinct is to try to fix it as fast as possible. And of course, sometimes that’s what you have to do – if the bug is causing a huge production incident, you have to mitigate it quickly before diving into figuring out the root cause.\n\nBut in my day to day debugging, I find that it’s generally more effective (and faster!) to leave the bug in place , figure out exactly what’s gone wrong, and then fix it after I’ve understood what happened.\n\nTrying to fix it or add workarounds without fully understanding what happened usually ends up just leaving me more confused.\n\n2. Being stuck is temporary\n\nSometimes I get really demoralized when debugging and it feels like I’ll NEVER make progress.\n\nI have to remind myself that I’ve fixed a lot of bugs before, and I’ll probably fix this one too :)\n\n3. Trust nobody and nothing\n\nSometimes bugs come from surprising sources! For example, in I think I found a Mac kernel bug? I describe how, the first time I tried to write a program for Mac OS, I had a bug in my program that was caused by a Mac OS kernel bug.\n\nThis was really surprising (usually the operating system is not at fault!!), but sometimes even normally-trustworthy sources are wrong. Even it’s a popular library, your operating system, the official documentation, or an extremely smart and competent coworker!\n\n4. It’s probably your code\n\nThat said, almost all of the time the problem is not “there’s a bug in Mac OS”. I can only speak for myself, but 95% of the time something is going wrong with my program, it’s because I did something silly.\n\nSo it’s important to look for the problem in your own code first before trying to blame some external source.\n\n5. Don’t go it alone\n\nI’ve learned SO much by asking coworkers or friends for help with debugging. I think it’s one of the most fun ways to collaborate because you have a specific goal, and there are tons of opportunities to share information like:\n\nhow to use a specific debugging tool (“here’s how to use GDB to inspect the memory here….”)\n\nhow a computer thing works (“hey, can you explain CORS?”)\n\nsimilar past bugs (“I’ve seen this break in X way in the past, maybe it’s that?”)\n\n6. There’s always a reason\n\nThis one kind of speaks for itself: sometimes it feels like things are just randomly breaking for no reason, but that’s never true.\n\nEven if something truly weird is happening (like a hardware problem), that’s still a reason.\n\n7. Build your toolkit\n\nI’ve written a LOT about my love for debugging tools like tcpdump, strace, and more on this blog.\n\nTo fix bugs you need information about what your program is doing, and to get that information sometimes you need to learn a new tool.\n\nAlso, sometimes you need to build your own better tools, like by improving your test suite, pretty printing, etc.\n\n8. It can be an adventure\n\nAs you probably know if you’re a regular reader of this blog, I love debugging and I’ve learned a lot from doing it. You get to learn something new! Sometimes you get a great war story to tell! What could be more fun?\n\nI really think of debugging as an investment in my future knowledge – if something is breaking, it’s often because there’s something wrong in my mental model, and that’s an opportunity to learn and make sure that I know it for next time.\n\nOf course, not all bugs are adventures (that off-by-one error I was debugging today certainly did not feel like a fun adventure). But I think it’s important to (as much as you can) reflect on your bugs and see what you can learn from them.\n\nTips for analyzing logs New zine: The Pocket Guide to Debugging",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4044,
+    "paragraph_count": 33
+  },
+  "content_hash": "10c50c2b54453eca1fdd8717a700146e38a5429d",
+  "fetched_at": "2026-02-12T03:21:36+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

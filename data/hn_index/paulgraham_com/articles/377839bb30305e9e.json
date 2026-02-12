@@ -1,0 +1,30 @@
+{
+  "id": "377839bb30305e9e",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 22062799,
+  "story_title": "The Roots of Lisp (2001)",
+  "story_date": "2020-01-16",
+  "story_timestamp": 1579147328,
+  "story_url": "http://www.paulgraham.com/rootsoflisp.html",
+  "final_url": "https://paulgraham.com/rootsoflisp.html",
+  "hn_score": 124,
+  "hn_comments": 90,
+  "hn_item_url": "https://news.ycombinator.com/item?id=22062799",
+  "title": "The Roots of Lisp",
+  "text": "The Roots of Lisp --> May 2001 (I wrote this article to help myself understand exactly what McCarthy discovered. You don't need to know this stuff to program in Lisp, but it should be helpful to anyone who wants to understand the essence of Lisp � both in the sense of its origins and its semantic core. The fact that it has such a core is one of Lisp's distinguishing features, and the reason why, unlike other languages, Lisp has dialects.) In 1960, John McCarthy published a remarkable paper in which he did for programming something like what Euclid did for geometry. He showed how, given a handful of simple operators and a notation for functions, you can build a whole programming language. He called this language Lisp, for \"List Processing,\" because one of his key ideas was to use a simple data structure called a list for both code and data. It's worth understanding what McCarthy discovered, not just as a landmark in the history of computers, but as a model for what programming is tending to become in our own time. It seems to me that there have been two really clean, consistent models of programming so far: the C model and the Lisp model. These two seem points of high ground, with swampy lowlands between them. As computers have grown more powerful, the new languages being developed have been moving steadily toward the Lisp model. A popular recipe for new programming languages in the past 20 years has been to take the C model of computing and add to it, piecemeal, parts taken from the Lisp model, like runtime typing and garbage collection. In this article I'm going to try to explain in the simplest possible terms what McCarthy discovered. The point is not just to learn about an interesting theoretical result someone figured out forty years ago, but to show where languages are heading. The unusual thing about Lisp � in fact, the defining quality of Lisp � is that it can be written in itself. To understand what McCarthy meant by this, we're going to retrace his steps, with his mathematical notation translated into running Common Lisp code. Complete Article (Postscript) What Made Lisp Different The Code Chinese Translation Japanese Translation Portuguese Translation Korean Translation",
+  "parser": "minimal_fallback",
+  "quality": {
+    "score": 0.7,
+    "char_count": 2218,
+    "paragraph_count": 1
+  },
+  "content_hash": "c9154e9ecc6018c975923e5d85de71edd1b4853b",
+  "fetched_at": "2026-02-12T00:34:38+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

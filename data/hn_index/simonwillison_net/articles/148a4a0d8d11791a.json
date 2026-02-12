@@ -1,0 +1,30 @@
+{
+  "id": "148a4a0d8d11791a",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41459472,
+  "story_title": "Uvtrick",
+  "story_date": "2024-09-05",
+  "story_timestamp": 1725548102,
+  "story_url": "https://simonwillison.net/2024/Sep/1/uvtrick",
+  "final_url": "https://simonwillison.net/2024/Sep/1/uvtrick/",
+  "hn_score": 47,
+  "hn_comments": 15,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41459472",
+  "title": "uvtrick",
+  "text": "Simon Willison’s Weblog\n\nuvtrick ( via ) This \"fun party trick\" by Vincent D. Warmerdam is absolutely brilliant and a little horrifying. The following code:\n\nfrom uvtrick import Env def uses_rich (): from rich import print print ( \"hi :vampire:\" ) Env ( \"rich\" , python = \"3.12\" ). run ( uses_rich )\n\nExecutes that uses_rich() function in a fresh virtual environment managed by uv , running the specified Python version (3.12) and ensuring the rich package is available - even if it's not installed in the current environment.\n\nIt's taking advantage of the fact that uv is so fast that the overhead of getting this to work is low enough for it to be worth at least playing with the idea.\n\nThe real magic is in how uvtrick works. It's only 127 lines of code with some truly devious trickery going on.\n\nThat Env.run() method:\n\nCreates a temporary directory\n\nPickles the args and kwargs and saves them to pickled_inputs.pickle\n\nUses inspect.getsource() to retrieve the source code of the function passed to run()\n\nWrites that to a pytemp.py file, along with a generated if __name__ == \"__main__\": block that calls the function with the pickled inputs and saves its output to another pickle file called tmp.pickle\n\nHaving created the temporary Python file it executes the program using a command something like this:\n\nuv run --with rich --python 3.12 --quiet pytemp.py\n\nIt reads the output from tmp.pickle and returns it to the caller!\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1845,
+    "paragraph_count": 19
+  },
+  "content_hash": "c614e54593d80821c19c13f0b99c7d71bb7a7df4",
+  "fetched_at": "2026-02-12T03:18:23+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

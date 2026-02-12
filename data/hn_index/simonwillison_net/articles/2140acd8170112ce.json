@@ -1,0 +1,30 @@
+{
+  "id": "2140acd8170112ce",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 40183125,
+  "story_title": "Everything Google's Python team were responsible for",
+  "story_date": "2024-04-27",
+  "story_timestamp": 1714234905,
+  "story_url": "https://simonwillison.net/2024/Apr/27/everything-googles-python-team-were-responsible-for",
+  "final_url": "https://simonwillison.net/2024/Apr/27/everything-googles-python-team-were-responsible-for/",
+  "hn_score": 57,
+  "hn_comments": 15,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40183125",
+  "title": "Everything Google’s Python team were responsible for",
+  "text": "Simon Willison’s Weblog\n\nEverything Google's Python team were responsible for . In a questionable strategic move, Google laid off the majority of their internal Python team a few days ago . Someone on Hacker News asked what the team had been responsible for, and team member zem relied with this fascinating comment providing detailed insight into how the team worked and indirectly how Python is used within Google.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 830,
+    "paragraph_count": 7
+  },
+  "content_hash": "c61db8c0a1a6884b6248e059a3b842cfab7422fb",
+  "fetched_at": "2026-02-12T03:18:22+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

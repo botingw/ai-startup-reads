@@ -1,0 +1,30 @@
+{
+  "id": "2648ce2a40219212",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 23383251,
+  "story_title": "Facebook Employees Begin to Revolt",
+  "story_date": "2020-06-01",
+  "story_timestamp": 1591028244,
+  "story_url": "https://daringfireball.net/linked/2020/06/01/facebook-revolt",
+  "final_url": "https://daringfireball.net/linked/2020/06/01/facebook-revolt",
+  "hn_score": 43,
+  "hn_comments": 27,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23383251",
+  "title": "Facebook Employees Begin to Revolt",
+  "text": "Sheera Frenkel, Mike Isaac, and Cecilia Kang, reporting for The New York Times:\n\nMr. Zuckerberg’s post last week explaining his decision on Mr. Trump’s tweets frustrated many inside the company. More than a dozen Facebook employees tweeted that they disagreed with Mr. Zuckerberg’s decision, including the head of design of Facebook’s portal product, Andrew Crow. An engineer for the platform, Lauren Tan, posted about the situation on Friday. “Facebook’s inaction in taking down Trump’s post inciting violence makes me ashamed to work here,” Ms. Tan wrote in a tweet . “Silence is complicity.” Two senior Facebook employees told The New York Times that they had informed their managers that they would resign if Mr. Zuckerberg did not reverse his decision. Another person, who was supposed to start work at the company next month, told Facebook they were no longer willing to accept a position at the company because of Mr. Zuckerberg’s decision.\n\nI don’t know why the Times linked to Tan’s tweet but not Crow’s :\n\nCensoring information that might help people see the complete picture is wrong. But giving a platform to incite violence and spread disinformation is unacceptable, regardless who you are or if it’s newsworthy. I disagree with Mark’s position and will work to make change happen.\n\nI’ve seen some people making hay over this Times story, based on the framing of it as a “virtual walkout”. Forget about the “walkout”. What’s important here are Facebook employees speaking out, unequivocally. Interesting too that they’re using Twitter to express their dissent.\n\nFacebook’s real risk here, as I see it, is getting branded as the social network for racists. Talent retention is the top challenge for every tech company. We’re going through history, right now, and Facebook is on the wrong side of it. No one wants that on their resume.\n\n★ Monday, 1 June 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1945,
+    "paragraph_count": 8
+  },
+  "content_hash": "7295217a84b3cc70652ac7c76f551cade7cd0cba",
+  "fetched_at": "2026-02-12T03:27:18+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

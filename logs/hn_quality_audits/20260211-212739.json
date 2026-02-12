@@ -1,0 +1,166 @@
+{
+  "generated_at": "2026-02-12T03:27:39+00:00",
+  "index_root": "data/hn_index",
+  "totals": {
+    "domains": 5,
+    "stories_total": 750,
+    "unique_story_urls": 709,
+    "saved_article_urls": 692,
+    "saved_article_files": 692,
+    "flagged_domains": 1
+  },
+  "domain_results": [
+    {
+      "domain_slug": "paulgraham_com",
+      "domain": "paulgraham.com",
+      "rank": 1,
+      "stories_total": 150,
+      "unique_story_urls": 131,
+      "saved_article_urls": 114,
+      "saved_article_files": 114,
+      "coverage_ratio_vs_unique_story_urls": 0.87,
+      "parser_counts": {
+        "minimal_fallback": 86,
+        "minimal_fallback_short_blocks": 19,
+        "generic_blocks": 9
+      },
+      "parser_minimal_ratio": 0.921,
+      "text_char_stats": {
+        "min": 458,
+        "p25": 2843,
+        "median": 7177,
+        "p75": 14273,
+        "max": 60000
+      },
+      "short_text_counts": {
+        "lt_200": 0,
+        "lt_500": 2
+      },
+      "latest_failure_reason_counts": {
+        "skipped_existing_url": 127,
+        "fetch_failed": 23
+      },
+      "flags": [
+        "high_minimal_parser_ratio",
+        "high_fetch_failed_count"
+      ]
+    },
+    {
+      "domain_slug": "krebsonsecurity_com",
+      "domain": "krebsonsecurity.com",
+      "rank": 2,
+      "stories_total": 150,
+      "unique_story_urls": 143,
+      "saved_article_urls": 143,
+      "saved_article_files": 143,
+      "coverage_ratio_vs_unique_story_urls": 1.0,
+      "parser_counts": {
+        "generic_blocks": 143
+      },
+      "parser_minimal_ratio": 0.0,
+      "text_char_stats": {
+        "min": 734,
+        "p25": 5415,
+        "median": 7119,
+        "p75": 10454,
+        "max": 30234
+      },
+      "short_text_counts": {
+        "lt_200": 0,
+        "lt_500": 0
+      },
+      "latest_failure_reason_counts": {
+        "skipped_existing_url": 150
+      },
+      "flags": []
+    },
+    {
+      "domain_slug": "simonwillison_net",
+      "domain": "simonwillison.net",
+      "rank": 3,
+      "stories_total": 150,
+      "unique_story_urls": 149,
+      "saved_article_urls": 149,
+      "saved_article_files": 149,
+      "coverage_ratio_vs_unique_story_urls": 1.0,
+      "parser_counts": {
+        "generic_blocks": 149
+      },
+      "parser_minimal_ratio": 0.0,
+      "text_char_stats": {
+        "min": 765,
+        "p25": 2852,
+        "median": 6643,
+        "p75": 12113,
+        "max": 78084
+      },
+      "short_text_counts": {
+        "lt_200": 0,
+        "lt_500": 0
+      },
+      "latest_failure_reason_counts": {
+        "skipped_existing_url": 150
+      },
+      "flags": []
+    },
+    {
+      "domain_slug": "daringfireball_net",
+      "domain": "daringfireball.net",
+      "rank": 4,
+      "stories_total": 150,
+      "unique_story_urls": 146,
+      "saved_article_urls": 146,
+      "saved_article_files": 146,
+      "coverage_ratio_vs_unique_story_urls": 1.0,
+      "parser_counts": {
+        "generic_blocks": 145,
+        "minimal_fallback_short_blocks": 1
+      },
+      "parser_minimal_ratio": 0.007,
+      "text_char_stats": {
+        "min": 436,
+        "p25": 2061,
+        "median": 3674,
+        "p75": 8780,
+        "max": 40583
+      },
+      "short_text_counts": {
+        "lt_200": 0,
+        "lt_500": 1
+      },
+      "latest_failure_reason_counts": {
+        "skipped_existing_url": 84
+      },
+      "flags": []
+    },
+    {
+      "domain_slug": "jvns_ca",
+      "domain": "jvns.ca",
+      "rank": 5,
+      "stories_total": 150,
+      "unique_story_urls": 140,
+      "saved_article_urls": 140,
+      "saved_article_files": 140,
+      "coverage_ratio_vs_unique_story_urls": 1.0,
+      "parser_counts": {
+        "generic_blocks": 140
+      },
+      "parser_minimal_ratio": 0.0,
+      "text_char_stats": {
+        "min": 941,
+        "p25": 6025,
+        "median": 9402,
+        "p75": 12012,
+        "max": 32518
+      },
+      "short_text_counts": {
+        "lt_200": 0,
+        "lt_500": 0
+      },
+      "latest_failure_reason_counts": {
+        "skipped_existing_url": 89
+      },
+      "flags": []
+    }
+  ]
+}

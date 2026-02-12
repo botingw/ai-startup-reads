@@ -1,0 +1,30 @@
+{
+  "id": "961a6fe94d4a1a23",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 43393613,
+  "story_title": "How to Infect Your PC in Three Easy Steps",
+  "story_date": "2025-03-17",
+  "story_timestamp": 1742237911,
+  "story_url": "https://krebsonsecurity.com/2025/03/clickfix-how-to-infect-your-pc-in-three-easy-steps",
+  "final_url": "https://krebsonsecurity.com/2025/03/clickfix-how-to-infect-your-pc-in-three-easy-steps/",
+  "hn_score": 54,
+  "hn_comments": 21,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43393613",
+  "title": "ClickFix: How to Infect Your PC in Three Easy Steps",
+  "text": "A clever malware deployment scheme first spotted in targeted attacks last year has now gone mainstream. In this scam, dubbed “ ClickFix ,” the visitor to a hacked or malicious website is asked to distinguish themselves from bots by pressing a combination of keyboard keys that causes Microsoft Windows to download password-stealing malware.\n\nClickFix attacks mimic the “Verify You are a Human” tests that many websites use to separate real visitors from content-scraping bots. This particular scam usually starts with a website popup that looks something like this:\n\nThis malware attack pretends to be a CAPTCHA intended to separate humans from bots.\n\nClicking the “I’m not a robot” button generates a pop-up message asking the user to take three sequential steps to prove their humanity.\n\nExecuting this series of keypresses prompts Windows to download password-stealing malware.\n\nStep 1 involves simultaneously pressing the keyboard key with the Windows icon and the letter “R,” which opens a Windows “Run” prompt that will execute any specified program that is already installed on the system.\n\nStep 2 asks the user to press the “CTRL” key and the letter “V” at the same time, which pastes malicious code from the site’s virtual clipboard.\n\nStep 3 — pressing the “Enter” key — causes Windows to download and launch malicious code through “ mshta.exe ,” a Windows program designed to run Microsoft HTML application files.\n\n“This campaign delivers multiple families of commodity malware, including XWorm, Lumma stealer, VenomRAT, AsyncRAT, Danabot, and NetSupport RAT,” Microsoft wrote in a blog post on Thursday. “Depending on the specific payload, the specific code launched through mshta.exe varies. Some samples have downloaded PowerShell, JavaScript, and portable executable (PE) content.”\n\nAccording to Microsoft, hospitality workers are being tricked into downloading credential-stealing malware by cybercriminals impersonating Booking.com . The company said attackers have been sending malicious emails impersonating Booking.com, often referencing negative guest reviews, requests from prospective guests, or online promotion opportunities — all in a bid to convince people to step through one of these ClickFix attacks.\n\nIn November 2024, KrebsOnSecurity reported that hundreds of hotels that use booking.com had been subject to targeted phishing attacks. Some of those lures worked, and allowed thieves to gain control over booking.com accounts . From there, they sent out phishing messages asking for financial information from people who’d just booked travel through the company’s app.\n\nEarlier this month, the security firm Arctic Wolf warned about ClickFix attacks targeting people working in the healthcare sector. The company said those attacks leveraged malicious code stitched into the widely used physical therapy video site HEP2go that redirected visitors to a ClickFix prompt.\n\nAn alert (PDF) released in October 2024 by the U.S. Department of Health and Human Services warned that the ClickFix attack can take many forms, including fake Google Chrome error pages and popups that spoof Facebook .\n\nClickFix tactic used by malicious websites impersonating Google Chrome, Facebook, PDFSimpli, and reCAPTCHA. Source: Sekoia.\n\nThe ClickFix attack — and its reliance on mshta.exe — is reminiscent of phishing techniques employed for years that hid exploits inside Microsoft Office macros . Malicious macros became such a common malware threat that Microsoft was forced to start blocking macros by default in Office documents that try to download content from the web.\n\nAlas, the email security vendor Proofpoint has documented plenty of ClickFix attacks via phishing emails that include HTML attachments spoofing Microsoft Office files. When opened, the attachment displays an image of Microsoft Word document with a pop-up error message directing users to click the “Solution” or “How to Fix” button.\n\nHTML files containing ClickFix instructions. Examples for attachments named “Report_” (on the left) and “scan_doc_” (on the right). Image: Proofpoint.\n\nOrganizations that wish to do so can take advantage of Microsoft Group Policy restrictions to prevent Windows from executing the “run” command when users hit the Windows key and the “R” key simultaneously.\n\nThis entry was posted on Friday 14th of March 2025 06:15 PM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4338,
+    "paragraph_count": 19
+  },
+  "content_hash": "8d52773e802a6054b9c9380b956196e8e7890cb6",
+  "fetched_at": "2026-02-12T03:19:04+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

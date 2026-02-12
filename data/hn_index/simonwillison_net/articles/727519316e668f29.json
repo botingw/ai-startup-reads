@@ -1,0 +1,30 @@
+{
+  "id": "727519316e668f29",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42215932,
+  "story_title": "Private School Labeler on Bluesky",
+  "story_date": "2024-11-22",
+  "story_timestamp": 1732280151,
+  "story_url": "https://simonwillison.net/2024/Nov/22/private-school-labeler-on-bluesky",
+  "final_url": "https://simonwillison.net/2024/Nov/22/private-school-labeler-on-bluesky/",
+  "hn_score": 40,
+  "hn_comments": 13,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42215932",
+  "title": "Private School Labeler on Bluesky",
+  "text": "Simon Willison’s Weblog\n\nPrivate School Labeler on Bluesky . I am utterly delighted by this subversive use of Bluesky's labels feature , which allows you to subscribe to a custom application that then adds visible labels to profiles.\n\nThe feature was designed for moderation, but this labeler subverts it by displaying labels on accounts belonging to British public figures showing which expensive private school they went to and what the current fees are for that school.\n\nHere's what it looks like on an account - tapping the label brings up the information about the fees:\n\nThese labels are only visible to users who have deliberately subscribed to the labeler. Unsurprisingly, some of those labeled aren't too happy about it!\n\nIn response to a comment about attending on a scholarship, the label creator said :\n\nI'm explicit with the labeller that scholarship pupils, grant pupils, etc, are still included - because it's the later effects that are useful context - students from these schools get a leg up and a degree of privilege, which contributes eg to the overrepresentation in British media/politics\n\nOn the one hand, there are clearly opportunities for abuse here. But given the opt-in nature of the labelers, this doesn't feel hugely different to someone creating a separate webpage full of information about Bluesky profiles.\n\nI'm intrigued by the possibilities of labelers. There's a list of others on bluesky-labelers.io , including another brilliant hack: Bookmarks , which lets you \"report\" a post to the labeler and then displays those reported posts in a custom feed - providing a private bookmarks feature that Bluesky itself currently lacks.\n\nUpdate: @us-gov-funding.bsky.social is the inevitable labeler for US politicians showing which companies and industries are their top donors, built by Andrew Lisowski ( source code here ) using data sourced from OpenScrets . Here's what it looks like on this post :\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2343,
+    "paragraph_count": 15
+  },
+  "content_hash": "720391e8e7cfb767c85c7e0a75bdefd74313e5b6",
+  "fetched_at": "2026-02-12T03:18:23+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

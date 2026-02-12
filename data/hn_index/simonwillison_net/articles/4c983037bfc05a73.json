@@ -1,0 +1,30 @@
+{
+  "id": "4c983037bfc05a73",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 39355041,
+  "story_title": "Running Ethernet over existing coaxial cable",
+  "story_date": "2024-02-13",
+  "story_timestamp": 1707786946,
+  "story_url": "https://til.simonwillison.net/networking/ethernet-over-coaxial-cable",
+  "final_url": "https://til.simonwillison.net/networking/ethernet-over-coaxial-cable",
+  "hn_score": 45,
+  "hn_comments": 63,
+  "hn_item_url": "https://news.ycombinator.com/item?id=39355041",
+  "title": "Running Ethernet over existing coaxial cable",
+  "text": "Simon Willison's TILs My blog\n\nRunning Ethernet over existing coaxial cable\n\nI recently noticed that the router in our garage was providing around 900 Mbps if I plugged my laptop directly into it via an Ethernet cable, but that speed fell to around 80Mbps (less than 1/10th that speed) elsewhere in our house.\n\nOur house came pre-wired with Ethernet, and we run a Netgear Orbi mesh network where the main router lives in the garage and the other two satellite routers are connected to it via that in-the-wall Ethernet.\n\nThose numbers would seem to indicate that the Ethernet that is built into the walls is Cat5, which maxes out at about 100Mbps. If we had Cat5e or Cat6 those cables would likely go up to 1000Mbps instead.\n\nAfter some poking around I convinced myself that this was the problem - that the cables in the walls were Cat5.\n\nI didn't particularly want to run new cables through our walls, so I poked around with ChatGPT to see if there were any alternatives.\n\nIt lead me to an option called MoCA - for Multimedia over Coax Alliance.\n\nMoCA lets you run Ethernet over existing coaxial cables. And our house has coaxial cables running from the garage to several different rooms.\n\nCrucially, MoCA 2.5 can run at up to 2.5Gbps, easily enough to handle the 900Mbps we're getting in the garage.\n\nI ordered a ScreenBeam MoCA 2.5 Network Adapter kit from Amazon ($129.99 at time of purchase) to see if I could hook one of our Orbi satellites up to the garage router via the coaxial cables.\n\n... and it seems to work!\n\nToday I installed the MoCA adapters. There are two of them - one for each end of the in-wall coaxial cable. They each included a power adapter, a Cat5e Ethernet cable and a coaxial cable, plus a \"splitter\" in case I wanted to also run a TV off the same cable (I didn't use the splitters).\n\nI wired one in the garage directly into our main router, and the other in a room the other end of the house into the Orbi satellite.\n\nAfter \"forget network\" and then reconnecting (to try and trick my device into connecting to the new satellite) I managed to get 800Mbps on https://fast.com/ on WiFi in the room with the satellite. Previously I'd been lucky to get 80Mbps.\n\nHere's everything that came in the MoCA box. I'm pretty happy about this - I may even buy another one to further extend the network to another room.\n\nmacos Local wildcard DNS on macOS with dnsmasq - 2023-06-30\n\nmacos Driving an external display from a Mac laptop - 2022-09-10\n\nnetworking Making HTTP calls using IPv6 - 2022-06-08\n\nfly How to scp files to and from Fly - 2022-09-02\n\ngooglecloud Reading thermometer temperatures over time from a video - 2023-04-02\n\nmacos Trick Apple Photos into letting you access your video files - 2022-04-12\n\ngithub Setting up a custom subdomain for a GitHub Pages site - 2022-05-04\n\nhttp Testing the Access-Control-Max-Age CORS header - 2023-05-25\n\ncaddy Pausing traffic and retrying in Caddy - 2021-11-24\n\nmacos Editing an iPhone home screen using macOS - 2023-12-11\n\nCreated 2024-02-12T18:18:47-08:00, updated 2024-02-12T19:35:09-08:00 · History · Edit",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3075,
+    "paragraph_count": 27
+  },
+  "content_hash": "e223ee5382ae249ace41bc258490efeaf8d128f0",
+  "fetched_at": "2026-02-12T03:18:23+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

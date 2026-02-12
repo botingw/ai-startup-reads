@@ -1,0 +1,30 @@
+{
+  "id": "4ebb05ec4c10af32",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 46783024,
+  "story_title": "One Human and One Agent = One Browser from Scratch",
+  "story_date": "2026-01-27",
+  "story_timestamp": 1769516300,
+  "story_url": "https://simonwillison.net/2026/Jan/27/one-human-one-agent-one-browser",
+  "final_url": "https://simonwillison.net/2026/Jan/27/one-human-one-agent-one-browser/",
+  "hn_score": 35,
+  "hn_comments": 7,
+  "hn_item_url": "https://news.ycombinator.com/item?id=46783024",
+  "title": "One Human + One Agent = One Browser From Scratch",
+  "text": "Simon Willison’s Weblog\n\nOne Human + One Agent = One Browser From Scratch ( via ) embedding-shapes was so infuriated by the hype around Cursor's FastRender browser project - thousands of parallel agents producing ~1.6 million lines of Rust - that they were inspired to take a go at building a web browser using coding agents themselves.\n\nThe result is one-agent-one-browser and it's really impressive. Over three days they drove a single Codex CLI agent to build 20,000 lines of Rust that successfully renders HTML+CSS with no Rust crate dependencies at all - though it does (reasonably) use Windows, macOS and Linux system frameworks for image and text rendering.\n\nI installed the 1MB macOS binary release and ran it against my blog:\n\nchmod 755 ~/Downloads/one-agent-one-browser-macOS-ARM64 ~/Downloads/one-agent-one-browser-macOS-ARM64 https://simonwillison.net/\n\nIt even rendered my SVG feed subscription icon! A PNG image is missing from the page, which looks like an intermittent bug (there's code to render PNGs).\n\nThe code is pretty readable too - here's the flexbox implementation .\n\nI had thought that \"build a web browser\" was the ideal prompt to really stretch the capabilities of coding agents - and that it would take sophisticated multi-agent harnesses (as seen in the Cursor project) and millions of lines of code to achieve.\n\nTurns out one agent driven by a talented engineer, three days and 20,000 lines of Rust is enough to get a very solid basic renderer working!\n\nI'm going to upgrade my prediction for 2029 : I think we're going to get a production-grade web browser built by a small team using AI assistance by then.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2052,
+    "paragraph_count": 15
+  },
+  "content_hash": "4d8a04c114a072e53ab3e879ddfd6ff115f2dbbf",
+  "fetched_at": "2026-02-12T03:18:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

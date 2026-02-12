@@ -1,0 +1,30 @@
+{
+  "id": "aecced96db315a9e",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 33750005,
+  "story_title": "John Gruber: “Meanwhile, in 'free speech' Twitter utopia ”",
+  "story_date": "2022-11-25",
+  "story_timestamp": 1669419341,
+  "story_url": "https://daringfireball.net/linked/2022/11/23/lex-friedman-twitter-suspension",
+  "final_url": "https://daringfireball.net/linked/2022/11/23/lex-friedman-twitter-suspension",
+  "hn_score": 47,
+  "hn_comments": 2,
+  "hn_item_url": "https://news.ycombinator.com/item?id=33750005",
+  "title": "Meanwhile, in ‘Free Speech’ Twitter Utopia",
+  "text": "Dan Moren, on our mutual friend Lex Friedman having his Twitter account suspended:\n\nMy pal @lexfri quit Twitter a few days ago. His account has now been suspended — I can only imagine that’s a result of his parting tweet, which contained some choice words about Elon Musk and Donald Trump. So I guess we see exactly how much Elon cares about free speech.\n\nFriedman’s tweet that prompted the suspension, in its entirety:\n\nMy final tweet is: Fuck @elonmusk and fuck @realDonaldTrump.\n\nThat’s it. That’s the tweet. No additional drama or backstory. And as I type this, Friedman’s account remains suspended.\n\nMeanwhile, Musk is running another yes/no Twitter poll :\n\nShould Twitter offer a general amnesty to suspended accounts, provided that they have not broken the law or engaged in egregious spam?\n\nYou couldn’t make up this clown show if you tried.\n\nUpdate: Friedman posits a credible theory how this happened .\n\n★ Wednesday, 23 November 2022\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1019,
+    "paragraph_count": 11
+  },
+  "content_hash": "d93283036d4e5bfc39261f51807a05d5349dc943",
+  "fetched_at": "2026-02-12T03:27:17+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

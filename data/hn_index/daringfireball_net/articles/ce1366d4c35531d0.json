@@ -1,0 +1,30 @@
+{
+  "id": "ce1366d4c35531d0",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 42089883,
+  "story_title": "I wonder how much Cook dithered over that cheerful-looking exclamation mark",
+  "story_date": "2024-11-08",
+  "story_timestamp": 1731077077,
+  "story_url": "https://daringfireball.net/2024/11/i_wonder",
+  "final_url": "https://daringfireball.net/2024/11/i_wonder",
+  "hn_score": 31,
+  "hn_comments": 31,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42089883",
+  "title": "I Wonder",
+  "text": "Jeff Bezos, yesterday at 10:29am on X :\n\nBig congratulations to our 45th and now 47th President on an extraordinary political comeback and decisive victory. No nation has bigger opportunities. Wishing @realDonaldTrump all success in leading and uniting the America we all love.\n\nMark Zuckerberg, yesterday on Threads (natch) at 11:50am :\n\nCongratulations to President Trump on a decisive victory. We have great opportunities ahead of us as a country. Looking forward to working with you and your administration.\n\nSundar Pichai, yesterday on X at 12:02pm :\n\nCongratulations to President @realDonaldTrump on his decisive victory. We are in a golden age of American innovation and are committed to working with his administration to help bring the benefits to everyone.\n\nSatya Nadella, yesterday on X at 12:36pm :\n\nCongratulations President Trump, we’re looking forward to engaging with you and your administration to drive innovation forward that creates new growth and opportunity for the United States and the world.\n\nTim Cook, yesterday on X at 1:14pm :\n\nCongratulations President Trump on your victory! We look forward to engaging with you and your administration to help make sure the United States continues to lead with and be fueled by ingenuity, innovation, and creativity.\n\nI wonder how much Cook dithered over that cheerful-looking exclamation mark. I hope he regrets it. I wonder whether the latter four knowingly made the error of addressing former president and president-elect Trump as “President Trump”. Our nation only has one president at a time, and that president remains Joe Biden. I wonder how much it stings to be reminded that all the money in the world cannot buy dignity. I wonder too, what taste Cheetos-dusted 78-year-old testicles leave in one’s mouth. Whatever the flavor, I hope it lingers.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1895,
+    "paragraph_count": 12
+  },
+  "content_hash": "e48799e6909807fb1ecab5e2cdfa6a59606272e0",
+  "fetched_at": "2026-02-12T03:27:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

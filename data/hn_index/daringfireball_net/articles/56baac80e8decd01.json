@@ -1,0 +1,30 @@
+{
+  "id": "56baac80e8decd01",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 26970702,
+  "story_title": "The Twitter Hate Machine",
+  "story_date": "2021-04-28",
+  "story_timestamp": 1619610382,
+  "story_url": "https://daringfireball.net/linked/2021/04/28/twitter-hate-machine",
+  "final_url": "https://daringfireball.net/linked/2021/04/28/twitter-hate-machine",
+  "hn_score": 38,
+  "hn_comments": 13,
+  "hn_item_url": "https://news.ycombinator.com/item?id=26970702",
+  "title": "The Twitter Hate Machine",
+  "text": "Daring Fireball: The Twitter Hate Machine The Twitter Hate Machine “Maple Cocaine”, in a now famous tweet over two years ago: Each day on twitter there is one main character. The goal is to never be it. Twitter is a machine for directing self-righteous anger, and it fires all day, every day, whether the targets are deserving or not. ★ Wednesday, 28 April 2021 Display Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "minimal_fallback_short_blocks",
+  "quality": {
+    "score": 0.4,
+    "char_count": 436,
+    "paragraph_count": 1
+  },
+  "content_hash": "b31fda9e6bb1833644c84c49fb5ed9ff97bc8dcf",
+  "fetched_at": "2026-02-12T03:27:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

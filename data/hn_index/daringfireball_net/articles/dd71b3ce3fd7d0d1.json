@@ -1,0 +1,30 @@
+{
+  "id": "dd71b3ce3fd7d0d1",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 38593803,
+  "story_title": "You Can Select Multiple Tabs in Safari, Chrome, Firefox",
+  "story_date": "2023-12-10",
+  "story_timestamp": 1702216278,
+  "story_url": "https://daringfireball.net/linked/2023/12/07/safari-chrome-firebox-multiple-tab-selection",
+  "final_url": "https://daringfireball.net/linked/2023/12/07/safari-chrome-firebox-multiple-tab-selection",
+  "hn_score": 47,
+  "hn_comments": 27,
+  "hn_item_url": "https://news.ycombinator.com/item?id=38593803",
+  "title": "Tip of the Day: You Can Select Multiple Tabs, Then Drag Them, in Safari, Chrome, and Firefox",
+  "text": "I just recently discovered that you can select and drag multiple Safari tabs by holding Shift or Command, just as you would to select and drag multiple items in Finder.\n\nI had no idea you could do this with tabs. Just like making multiple selections in a list view, Shift-click will select an entire range at once, and Command-clicking lets you select (and deselect) noncontiguous tabs. If I’d known you could do this, I probably never would have written the AppleScript I posted the other day — but if I hadn’t written and posted that script, I don’t think I would have learned this trick. Once you have multiple tabs selected, you can drag them together to create a new window, or do things like close them all at once.\n\nThis same trick works in Firefox and Chrome (and Chrome-derived browsers like Brave), too. This trick does not work in Safari on iPadOS, because iPads are baby computers where you can’t select more than one thing at a time.\n\nUpdate: In a reply on Threads, Jay Robinson points out (and includes a nice screencast) that you can select multiple Safari tabs on iPad with multitouch. Drag one tab out of the tab bar, then, while keeping the drag active with one finger, use another finger to tap additional tabs to add them to the collection of tabs being dragged. But: all you can seemingly do with such a collection of dragged tabs is move them to another area in the current Safari window, or drop them as URLs into another app, like a message in Mail or Apple Notes. You can drag a single tab in iPad Safari to the edge of the screen to move it to a new split screen window, but if you have more than one tab in the drag collection, you can’t do that. Nor can you take group actions on the collection of tabs, like closing them all at once, or closing all tabs in the window other than the selected ones, like you can with the multiple-tab-selection feature in the big-boy Safari on MacOS. You can drag a collection of tabs on iPadOS into a tab group, if you have the sidebar open. That’s useful in combination with tab search, to filter the list of visible tabs — search, select the tabs that match the search term, and drag them together to a new or existing tab group. (You can create a drag collection of multiple tabs in iPhone Safari the same way.)\n\n★ Thursday, 7 December 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2381,
+    "paragraph_count": 6
+  },
+  "content_hash": "2ec65266532f0793baa9e5d7feca01ba76fe782d",
+  "fetched_at": "2026-02-12T03:27:17+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

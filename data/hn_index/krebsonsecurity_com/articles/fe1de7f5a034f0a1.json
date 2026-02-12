@@ -1,0 +1,30 @@
+{
+  "id": "fe1de7f5a034f0a1",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 32112058,
+  "story_title": "Why 8kun Went Offline During the January 6 Hearings",
+  "story_date": "2022-07-15",
+  "story_timestamp": 1657900233,
+  "story_url": "https://krebsonsecurity.com/2022/07/why-8kun-went-offline-during-the-january-6-hearings",
+  "final_url": "https://krebsonsecurity.com/2022/07/why-8kun-went-offline-during-the-january-6-hearings/",
+  "hn_score": 32,
+  "hn_comments": 53,
+  "hn_item_url": "https://news.ycombinator.com/item?id=32112058",
+  "title": "Why 8kun Went Offline During the January 6 Hearings",
+  "text": "The latest Jan. 6 committee hearing on Tuesday examined the role of conspiracy theory communities like 8kun[.]top and TheDonald[.]win in helping to organize and galvanize supporters who responded to former President Trump’s invitation to “be wild” in Washington, D.C. on that chaotic day. At the same time the committee was hearing video testimony from 8kun founder Jim Watkins , 8kun and a slew of similar websites were suddenly yanked offline. Watkins suggested the outage was somehow related to the work of the committee, but the truth is KrebsOnSecurity was responsible and the timing was pure coincidence.\n\nIn a follow-up video address to his followers , Watkins said the outage happened shortly after the Jan. 6 committee aired his brief video testimony.\n\n“Then everything that I have anything to do with seemed to crash, so that there was no way for me to go out and talk to anybody,” Watkins said. “The whole network seemed to go offline at the same time, and that affected a lot of people.”\n\n8kun and many other sites that continue to push the false narrative that the 2020 election was stolen from the 45th president have long been connected to the Internet via VanwaTech , a hosting firm based in Vancouver, Wash. In late October 2020, a phone call to VanwaTech’s sole provider of connectivity to the Internet resulted in a similar outage for 8kun .\n\nJim Waktins (top right), in a video address to his followers on Tuesday after 8kun was taken offline.\n\nFollowing that 2020 outage, 8kun and a large number of QAnon conspiracy sites found refuge in a Russian hosting provider. But when the anonymous “Q” leader of QAnon suddenly began posting on 8kun again earlier this month , KrebsOnSecurity received a tip that 8kun was once again connected to the larger Internet via a single upstream provider based in the United States.\n\nOn Sunday, July 10, KrebsOnSecurity contacted Psychz Networks , a hosting provider in Los Angeles, to see if they were aware that they were the sole Internet lifeline for 8kun et. al. Psychz confirmed that in response to a report from KrebsOnSecurity, VanwaTech was removed from its network around the time of the Jan. 6 hearing on Tuesday.\n\n8kun and its archipelago of conspiracy theory communities have once again drifted back into the arms of a Russian hosting provider ( AS207651 ), which is connected to the larger Internet via two providers. Those include AS31500 — which appears to be owned by Russians but is making a fair pretense at being located in the Caribbean; and AS28917 , in Vilnius, Lithuania.\n\n8kun’s newfound Russian connections will likely hold, but Lithuania may be a different story. Late last month, pro-Russian hackers claimed responsibility for an extensive distributed denial-of-service (DDoS) attack against Lithuanian state and private websites, which reportedly was in response to Vilnius’s decision to cease the transit of some goods under European Union sanctions to Russia’s Kaliningrad exclave.\n\nMany have speculated that Jim Watkins and/or his son Ron are in fact “Q,” the anonymous persona behind the QAnon conspiracy theory , which held that Former President Trump was secretly working to save the world from a satanic cult of pedophiles and cannibals.\n\n8chan/8kun has been linked to white supremacism, neo-Nazism, antisemitism, multiple mass shootings, and is known for hosting child pornography. After three mass shootings in 2019 revealed the perpetrators had spread their manifestos on 8chan and even streamed their killings live there, 8chan was ostracized by one Internet provider after another.\n\nIn 2019, the FBI identified QAnon as a potential domestic terror threat , noting that some of its followers have been linked to violent incidents motivated by fringe beliefs.\n\nThe Jan. 6 hearing referenced in this story is available via CSPAN .\n\nThis entry was posted on Friday 15th of July 2022 03:43 PM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3881,
+    "paragraph_count": 14
+  },
+  "content_hash": "a1b9dd749f364214a55123240405599e131bcd26",
+  "fetched_at": "2026-02-12T03:19:13+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

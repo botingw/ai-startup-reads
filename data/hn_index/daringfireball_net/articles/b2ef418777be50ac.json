@@ -1,0 +1,30 @@
+{
+  "id": "b2ef418777be50ac",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 24634601,
+  "story_title": "Epic Games Is an Unreliable Narrator",
+  "story_date": "2020-09-29",
+  "story_timestamp": 1601411016,
+  "story_url": "https://daringfireball.net/linked/2020/09/29/epic-games-unreliable-narrator",
+  "final_url": "https://daringfireball.net/linked/2020/09/29/epic-games-unreliable-narrator",
+  "hn_score": 41,
+  "hn_comments": 14,
+  "hn_item_url": "https://news.ycombinator.com/item?id=24634601",
+  "title": "Epic Games Is an Unreliable Narrator",
+  "text": "Epic Games, in a support document published back on September 9:\n\nApple will no longer allow users to sign into Epic Games accounts using “Sign In with Apple” as soon as September 11, 2020. If you have previously used “Sign In with Apple”, please update your Epic Games account email address and password immediately so that you can still login after September 11, 2020.\n\nAnd on Twitter, from their Fortnite Status account :\n\nApple will no longer allow users to sign into Fortnite using “Sign In with Apple” as soon as September 11, 2020. If you used “Sign In with Apple”, please make sure your email and password are up to date. https://fn.gg/SIwA\n\n(And a nearly identical tweet from the Unreal Engine account .)\n\nThis smelled funny to me from the start, as it made no sense from Apple’s perspective. Shutting Epic off from Sign In With Apple wouldn’t penalize or punish Epic — it would only punish players who used (and trusted) Sign In With Apple (SIWA herewith) to create their accounts. It would punish only Fortnite players , and cause reputational harm among developers as to the dependability of SIWA. (“ Piss Apple off and they might spitefully shut off your SIWA users. ”)\n\nWorth noting: Apple publicly stated that it was not doing anything to stop SIWA from working for Epic. Epic wound up changing their help document to the following:\n\nApple previously stated they would terminate “Sign In With Apple” support for Epic Games accounts after September 11, 2020, but today provided an indefinite extension.\n\nI haven’t written about this until now, but I was reminded of it by Judge Yvonne Gonzalez Rogers’s disparagement of Epic Games’s honesty during yesterday’s hearing. I spent a few hours back on September 9 digging into this SIWA story, and multiple sources at Apple told me Epic’s claims were simply false. There was never a September 11 deadline for their SIWA support to stop working, and in fact, Apple’s SIWA team performed work to make sure SIWA continued working for Fortnite users despite the fact that Epic Games’s developer account had been revoked. There was no “extension” because Apple was never going to revoke Epic’s SIWA access.\n\nAt this point, Epic has passed the “Fool me once, shame on you …” point of the proverb.\n\n★ Tuesday, 29 September 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2355,
+    "paragraph_count": 12
+  },
+  "content_hash": "9b8aaa165337ca018b1355167ed3e15fe77bcc18",
+  "fetched_at": "2026-02-12T03:27:18+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

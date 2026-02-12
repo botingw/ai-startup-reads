@@ -1,0 +1,30 @@
+{
+  "id": "9553eff860eaa065",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 29335694,
+  "story_title": "Wirecutter Union Is Striking",
+  "story_date": "2021-11-24",
+  "story_timestamp": 1637773329,
+  "story_url": "https://daringfireball.net/linked/2021/11/24/wirecutter-union",
+  "final_url": "https://daringfireball.net/linked/2021/11/24/wirecutter-union",
+  "hn_score": 25,
+  "hn_comments": 5,
+  "hn_item_url": "https://news.ycombinator.com/item?id=29335694",
+  "title": "Wirecutter Union Is Striking",
+  "text": "During two years of bargaining, The New York Times company has slow-walked contract negotiations with unfair labor practices and insignificant wage offers that severely underpay our staff. We, members of the Wirecutter Union, are fed up. To win the fair contract we deserve, we’re prepared to walk out during the Black Friday shopping week. Wirecutter continues to bring in record revenue for the Times, which is sitting on over $1 billion in cash. Yet our members have seen next to no financial benefit from their vital contributions to this success. Times management has offered paltry guaranteed wage increases of only 0.5%, despite soaring inflation and cash flows.\n\nChoire Sicha, writing at New York Magazine, has the headline of the day, “ Here’s the Best Strike for Most People ”:\n\nMany Wirecutter staff realized early on that their Times colleagues weren’t as excited about their arrival, even as the then-CEO extolled at sale time that Wirecutter “embodies the same standards and values that are the pillars of our own newsroom.” But Wirecutter was always treated as a second-class citizen, isolated in its own Slack, its own offices, and its own reporting structure under Perpich. It never joined the newsroom, and its work was openly sneered at by some longtime staffers. Many Times staffers don’t believe their work is journalism at all. The pay scale, as well, is substantially different from Times salaries. Even Times fellows, which are yearlong full-time jobs in the newsroom designed to train emerging journalists, receive a significantly higher salary than the starting rate for Wirecutter writers.\n\nThe Times will take the money Wirecutter generates — remember, they now charge a subscription fee, on top of their original (and successful) monetization strategy of earning revenue through affiliate links for recommended products — but they do not treat Wirecutter staff as peers.\n\nFuck ’em, I say. Stay away from Wirecutter this weekend, and tell everyone in your family tomorrow to do the same. There are a zillion other places to find links to Black Friday deals.\n\n★ Wednesday, 24 November 2021\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2192,
+    "paragraph_count": 7
+  },
+  "content_hash": "cb5c166b09b6184fe3a8d220d5e625383abc05b2",
+  "fetched_at": "2026-02-12T03:27:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

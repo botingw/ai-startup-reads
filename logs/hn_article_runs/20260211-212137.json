@@ -1,0 +1,42 @@
+{
+  "started_at": "2026-02-12T03:21:12+00:00",
+  "ended_at": "2026-02-12T03:21:37+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "index_root": "data/hn_index",
+    "max_domains": 100,
+    "domain": "jvns.ca",
+    "max_articles_per_domain": 200,
+    "min_article_chars": 200,
+    "refresh_existing": false
+  },
+  "domain_results": [
+    {
+      "domain": "jvns.ca",
+      "rank": 5,
+      "stories_available": 150,
+      "saved_articles_new": 61,
+      "saved_articles_total": 140,
+      "saved_articles": 61,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 89,
+      "skipped_duplicate_content": 0,
+      "unstored_total": 89,
+      "unstored_reason_counts": {
+        "skipped_existing_url": 89
+      },
+      "fetch_error_counts": {}
+    }
+  ],
+  "totals": {
+    "domains": 1,
+    "stories_available": 150,
+    "saved_articles": 61,
+    "fetch_failures": 0,
+    "extract_failures": 0,
+    "skipped_existing": 89,
+    "skipped_duplicate_content": 0,
+    "unstored_total": 89
+  }
+}

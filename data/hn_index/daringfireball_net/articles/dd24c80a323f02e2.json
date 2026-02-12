@@ -1,0 +1,30 @@
+{
+  "id": "dd24c80a323f02e2",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 38324946,
+  "story_title": "More on Sam Altman's Ouster from OpenAI",
+  "story_date": "2023-11-18",
+  "story_timestamp": 1700326412,
+  "story_url": "https://daringfireball.net/2023/11/more_altman_openai",
+  "final_url": "https://daringfireball.net/2023/11/more_altman_openai",
+  "hn_score": 51,
+  "hn_comments": 7,
+  "hn_item_url": "https://news.ycombinator.com/item?id=38324946",
+  "title": "More on Sam Altman’s Ouster From OpenAI",
+  "text": "More on Sam Altman’s Ouster From OpenAI\n\nKevin Roose, reporting for The New York Times :\n\nAn all-hands meeting for OpenAI employees on Friday afternoon didn’t reveal much more. Ilya Sutskever, the company’s chief scientist and a member of its board, defended the ouster, according to a person briefed on his remarks. He dismissed employees’ suggestions that pushing Mr. Altman out amounted to a “hostile takeover” and claimed it was necessary to protect OpenAI’s mission of making artificial intelligence beneficial to humanity, the person said. Mr. Altman appears to have been blindsided, too. He recorded an interview for the podcast I co-host, “Hard Fork,” on Wednesday, two days before his firing. During our chat, he betrayed no hint that anything was amiss, and he talked at length about the success of ChatGPT, his plans for OpenAI and his views on A.I.’s future. Mr. Altman stayed mum about the precise circumstances of his departure on Friday. But Greg Brockman — OpenAI’s co-founder and president, who quit on Friday in solidarity with Mr. Altman — released a statement saying that both of them were “shocked and saddened by what the board did today.” Mr. Altman was asked to join a video meeting with the board at noon on Friday and was immediately fired, Mr. Brockman said.\n\nKara Swisher was all over the story last night, writing on Twitter/X :\n\nSources tell me that the profit direction of the company under Altman and the speed of development, which could be seen as too risky, and the nonprofit side dedicated to more safety and caution were at odds. One person on the Sam side called it a “coup,” while another said it was the the right move. [...] More: The board members who voted against Altman felt he was manipulative and headstrong and wanted to do what he wanted to do. That sounds like a typical SV CEO to me, but this might not be a typical SV company. They certainly have a lot of explaining to do.\n\nAccording to Brockman — who until he quit in protest of Altman’s firing was chairman of the OpenAI board — he didn’t find out until just 5 minutes before Altman was sacked. I’ve never once heard of a corporate board firing the company’s CEO behind the back of the chairman of the board.\n\nIt really does look more and more like a deep philosophical fissure inside OpenAI, between those led by Sutskever (and, obviously, a majority of the board) advocating a cautious slow and genuinely non-profit-driven approach, and Altman/Brockman’s “let’s move fast, change the world, and make a lot of money” side. Sutskever and the OpenAI board seemingly see Altman/Brockman as reckless swashbucklers; Altman and Brockman, I suspect, see Sutskever and his side as a bunch of ninnies.\n\nA simple way to look at it is to read OpenAI’s charter , “the principles we use to execute on OpenAI’s mission”. It’s a mere 423 words, and very plainly written. It doesn’t sound anything at all like the company Altman has been running. The board, it appears, believes in the charter. How in the world it took them until now to realize Altman was leading OpenAI in directions completely contrary to their charter is beyond me.\n\nIt’s like the police chief in Casablanca being “shocked — shocked!” to find out that gambling was taking place in a casino where he played .\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3344,
+    "paragraph_count": 10
+  },
+  "content_hash": "55cdf5b0d60a4bc657e83108c60c8112594f8d8b",
+  "fetched_at": "2026-02-12T03:27:17+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

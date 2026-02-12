@@ -1,0 +1,30 @@
+{
+  "id": "65c5f12db413d175",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 21195594,
+  "story_title": "Correction: Regarding an Erroneous Allegation in ‘Richard Stallman’s Disgrace’",
+  "story_date": "2019-10-08",
+  "story_timestamp": 1570545734,
+  "story_url": "https://daringfireball.net/2019/10/correction_regarding_an_erroneous_allegation",
+  "final_url": "https://daringfireball.net/2019/10/correction_regarding_an_erroneous_allegation",
+  "hn_score": 36,
+  "hn_comments": 6,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21195594",
+  "title": "Correction: Regarding an Erroneous Allegation in ‘Richard Stallman’s Disgrace’",
+  "text": "Correction: Regarding an Erroneous Allegation in ‘Richard Stallman’s Disgrace’\n\nWhen I wrote “ Richard Stallman’s Disgrace ”, I included the following anecdote from a 2011 email from a DF reader:\n\nI worked 10 years ago at VA Linux which had Richard Stallman on its board of directors. You might have heard that Stallman applied his open source ideas to his publicly open marriage as well. The problem was that he was more than open. He made overt sexual advances to women at work. One young woman who worked next to me was so upset from his multiple advances that she took it to senior management. She was able to deal with the problem without taking the issue outside the company. I don’t know the details, but she was given advanced warning anytime Stallman was headed over so that she could leave. He was a creep and women at the company knew to stay away. And he smelled horrible.\n\nZed Shaw, among several people on Twitter, realized this rang untrue in several regards :\n\nThis sexual harassment report about Richard Stallman is actually about Eric S. Raymond: Stallman never worked for VA Linux, ESR did. Stallman has never been married, ESR was. Stallman would not run an “open source” marriage, ESR did famously. I believe what happened is people constantly refer to the two men with acronyms “RMS” and “ESR”. The reporter then misidentified one “TLA Old Nerd” for another “TLA Old Nerd” and for nearly a decade has been telling people Stallman harassed her when it was Eric S. Raymond.\n\nAs soon as I read this, I was nearly certain my email correspondent had made exactly this mistake, conflating Stallman with Raymond, and that I had passed the error along. I sincerely and deeply regret the error. I should have known Stallman would never have worked with VA Linux (he’d have insisted upon it being named “VA GNU/Linux”, and likely would have had no interest in what was a very commercial enterprise no matter what its name) and also should have remembered that Stallman was never married.\n\nI conferred with my source for the anecdote, and he confirmed it, sending the following by email:\n\nOMG, I was referring to the guy on our board, so it must have been Eric Raymond. I’m so sorry. I did conflate them. I guess I assumed there were not two creepy guys talking about free and open software. I’m positive it was Eric Raymond. In retrospect, I don’t know for sure if he smelled or if the woman I worked with and who was propositioned by him merely found him disgusting.\n\nTo be clear, my source is a man, and it was he who conflated Raymond (“ESR”) with Stallman (“RMS”). His former colleague at VA Linux, the woman who was propositioned by Raymond, surely remembers it clearly.\n\nI have updated the original article to remove the anecdote quoted above, and to point to this correction. My source for the anecdote made an honest error — as Shaw suggests conflating two well-known “TLA Old Nerds”. It was my fault and mine alone for publishing it. Again, I regret the mistake, and apologize for it.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3081,
+    "paragraph_count": 11
+  },
+  "content_hash": "c372c558ad23428de1c66141eac83b4b8c586592",
+  "fetched_at": "2026-02-12T03:27:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

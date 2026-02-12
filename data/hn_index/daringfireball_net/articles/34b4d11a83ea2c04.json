@@ -1,0 +1,30 @@
+{
+  "id": "34b4d11a83ea2c04",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 31404773,
+  "story_title": "‘Cryptocurrency Should “Die in a Fire”",
+  "story_date": "2022-05-16",
+  "story_timestamp": 1652734347,
+  "story_url": "https://daringfireball.net/linked/2022/05/16/weaver-crypto-should-die-in-a-fire",
+  "final_url": "https://daringfireball.net/linked/2022/05/16/weaver-crypto-should-die-in-a-fire",
+  "hn_score": 40,
+  "hn_comments": 18,
+  "hn_item_url": "https://news.ycombinator.com/item?id=31404773",
+  "title": "Nicholas Weaver: ‘Cryptocurrency Should “Die in a Fire”’",
+  "text": "Despite being hyped in expensive Super Bowl ads , cryptocurrency is now having a difficult moment. As the New York Times reports , “the crypto world went into a full meltdown this week in a sell-off that graphically illustrated the risks of the experimental and unregulated digital currencies.” One of cryptocurrency’s most vocal skeptics is Nicholas Weaver , senior staff researcher at the International Computer Science Institute and lecturer in the computer science department at UC Berkeley. Weaver has studied cryptocurrencies for years. Speaking with Current Affairs editor-in-chief Nathan J. Robinson, Prof. Weaver explains why he views the much-hyped technology with such antipathy. He argues that cryptocurrency is useless and destructive, and should “die in a fire.”\n\nI can’t say I learned anything particularly novel from this interview, but Weaver’s cogent arguments and descriptions of how cryptocurrency works gave me confidence that I wasn’t missing anything. There just isn’t any there there other than burning an unconscionable amount of electricity.\n\nSo the stock market and the bond market are a positive-sum game. There are more winners than losers. Cryptocurrency starts with zero-sum. So it starts with a world where there can be no more winning than losing. We have systems like this. It’s called the horse track. It’s called the casino. Cryptocurrency investing is really provably gambling in an economic sense. And then there’s designs where those power bills have to get paid somewhere. So instead of zero-sum, it becomes deeply negative-sum . Effectively, then, the economic analogies are gambling and a Ponzi scheme. Because the profits that are given to the early investors are literally taken from the later investors. This is why I call the space overall, a “self-assembled” Ponzi scheme. There’s been no intent to make a Ponzi scheme. But due to its nature, that is the only thing it can be.\n\nWeaver also makes a strong case that ransomware is only feasible as an industry because of cryptocurrency.\n\n★ Monday, 16 May 2022\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2130,
+    "paragraph_count": 6
+  },
+  "content_hash": "146459e5b5ff492bba3c3b5c543697646727f304",
+  "fetched_at": "2026-02-12T03:27:18+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

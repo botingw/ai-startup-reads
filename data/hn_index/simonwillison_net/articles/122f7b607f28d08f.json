@@ -1,0 +1,30 @@
+{
+  "id": "122f7b607f28d08f",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 43276038,
+  "story_title": "Aider: Using Uv as an Installer",
+  "story_date": "2025-03-05",
+  "story_timestamp": 1741213086,
+  "story_url": "https://simonwillison.net/2025/Mar/6/aider-using-uv-as-an-installer",
+  "final_url": "https://simonwillison.net/2025/Mar/6/aider-using-uv-as-an-installer/",
+  "hn_score": 39,
+  "hn_comments": 14,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43276038",
+  "title": "Aider: Using uv as an installer",
+  "text": "Simon Willison’s Weblog\n\nAider: Using uv as an installer . Paul Gauthier has an innovative solution for the challenge of helping end users get a copy of his Aider CLI Python utility installed in an isolated virtual environment without first needing to teach them what an \"isolated virtual environment\" is.\n\nProvided you already have a Python install of version 3.8 or higher you can run this:\n\npip install aider-install && aider-install\n\nThe aider-install package itself depends on uv . When you run aider-install it executes the following Python code :\n\ndef install_aider (): try : uv_bin = uv . find_uv_bin () subprocess . check_call ([ uv_bin , \"tool\" , \"install\" , \"--force\" , \"--python\" , \"python3.12\" , \"aider-chat@latest\" ]) subprocess . check_call ([ uv_bin , \"tool\" , \"update-shell\" ]) except subprocess . CalledProcessError as e : print ( f\"Failed to install aider: { e } \" ) sys . exit ( 1 )\n\nThis first figures out the location of the uv Rust binary, then uses it to install his aider-chat package by running the equivalent of this command:\n\nuv tool install --force --python python3.12 aider-chat@latest\n\nThis will in turn install a brand new standalone copy of Python 3.12 and tuck it away in uv's own managed directory structure where it shouldn't hurt anything else.\n\nThe aider-chat script defaults to being dropped in the XDG standard directory, which is probably ~/.local/bin - see uv's documentation . The --force flag ensures that uv will overwrite any previous attempts at installing aider-chat in that location with the new one.\n\nFinally, running uv tool update-shell ensures that bin directory is on the user's PATH .\n\nI think I like this. There is a LOT of stuff going on here, and experienced users may well opt for an alternative installation mechanism .\n\nBut for non-expert Python users who just want to start using Aider, I think this pattern represents quite a tasteful way of getting everything working with minimal risk of breaking the user's system.\n\nUpdate : Paul adds :\n\nOffering this install method dramatically reduced the number of GitHub issues from users with conflicted/broken python environments. I also really like the \"curl | sh\" aider installer based on uv. Even users who don't have python installed can use it.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2669,
+    "paragraph_count": 20
+  },
+  "content_hash": "ddf3443732e5cd04dcdd1afe8f77ba7ef07e664a",
+  "fetched_at": "2026-02-12T03:18:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

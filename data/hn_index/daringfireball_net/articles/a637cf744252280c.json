@@ -1,0 +1,30 @@
+{
+  "id": "a637cf744252280c",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 36451025,
+  "story_title": "WebKit on VisionOS Will Support Open WebXR Content",
+  "story_date": "2023-06-23",
+  "story_timestamp": 1687533202,
+  "story_url": "https://daringfireball.net/linked/2023/06/23/webkit-visionos-webxr",
+  "final_url": "https://daringfireball.net/linked/2023/06/23/webkit-visionos-webxr",
+  "hn_score": 25,
+  "hn_comments": 4,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36451025",
+  "title": "WebKit on VisionOS Will Support Open WebXR Content",
+  "text": "Ben Lang, writing for Road to VR:\n\nIn a somewhat surprising move, Apple confirmed that Safari on Vision Pro will support WebXR. Prior to the reveal of the headset, it was an open question whether the company would entertain the idea of XR experiences through the browser, and even more so if the company would adopt the relatively new WebXR standard . But now Apple has confirmed that Safari on Vision Pro will indeed support WebXR. The company confirmed as much in its WWDC 2023 developer talk titled Meet Safari for Spatial Computing , in which Apple explained the version of Safari running on Vision Pro “truly is Safari with the same WebKit engine underneath, plus some thoughtful additions for [Vision Pro].” Thanks to Safari on visionOS being a fully-featured version of the browser, existing websites should work exactly as expected, the company says. But to go beyond flat web pages, Safari on visionOS includes support for WebXR for immersive experiences and the new <model> tag for 3D models.\n\nI don’t find this surprising at all. Apple has always embraced open content and the web, to the extent that it makes sense in the overall platform experience. Web browsing on mobile phones was practically non-existent before the iPhone. (Steve Jobs aptly described the circa 2007 mobile web as “the baby Internet” during the iPhone introduction .)\n\nPerhaps most tellingly regarding VisionOS, Apple hired Ada Rose Cannon a year ago — she’s co-chair of the W3C Immersive Web Working Group and a preeminent figure in the WebXR community.\n\n★ Friday, 23 June 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1638,
+    "paragraph_count": 6
+  },
+  "content_hash": "e80db1a066cabc0df4c0b66d4a5856721a8e5875",
+  "fetched_at": "2026-02-12T03:27:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

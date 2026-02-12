@@ -1,0 +1,30 @@
+{
+  "id": "c0e3278f6ab6bf35",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 40301490,
+  "story_title": "Slop is the new name for unwanted AI-generated content",
+  "story_date": "2024-05-08",
+  "story_timestamp": 1715179043,
+  "story_url": "https://simonwillison.net/2024/May/8/slop",
+  "final_url": "https://simonwillison.net/2024/May/8/slop/",
+  "hn_score": 92,
+  "hn_comments": 34,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40301490",
+  "title": "Slop is the new name for unwanted AI-generated content",
+  "text": "Simon Willison’s Weblog\n\nSlop is the new name for unwanted AI-generated content\n\nI saw this tweet yesterday from @deepfates , and I am very on board with this:\n\nWatching in real time as “slop” becomes a term of art. the way that “spam” became the term for unwanted emails, “slop” is going in the dictionary as the term for unwanted AI generated content\n\nI’m a big proponent of LLMs as tools for personal productivity , and as software platforms for building interesting applications that can interact with human language.\n\nBut I’m increasingly of the opinion that sharing unreviewed content that has been artificially generated with other people is rude .\n\nSlop is the ideal name for this anti-pattern.\n\nNot all promotional content is spam, and not all AI-generated content is slop. But if it’s mindlessly generated and thrust upon someone who didn’t ask for it, slop is the perfect term for it.\n\nRemember that time Microsoft listed the Ottawa Food Bank on an AI-generated “Here’s what you shoudn’t miss!” travel guide? Perfect example of slop.\n\nOne of the things I love about this is that it’s helpful for defining my own position on AI ethics. I’m happy to use LLMs for all sorts of purposes, but I’m not going to use them to produce slop. I attach my name and stake my credibility on the things that I publish.\n\nPersonal AI ethics remains a complicated set of decisions. I think don’t publish slop is a useful baseline.\n\nUpdate 9th May : Joseph Thacker asked what a good name would be for the equivalent subset of spam—spam that was generated with AI tools.\n\nMore recent articles\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nThis is Slop is the new name for unwanted AI-generated content by Simon Willison, posted on 8th May 2024 .\n\nNext: ChatGPT in \"4o\" mode is not running the new features yet\n\nPrevious: Weeknotes: more datasette-secrets, plus a mystery video project\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2243,
+    "paragraph_count": 21
+  },
+  "content_hash": "1d736ac12cc7812892542d0ed6f151a12d602351",
+  "fetched_at": "2026-02-12T03:18:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

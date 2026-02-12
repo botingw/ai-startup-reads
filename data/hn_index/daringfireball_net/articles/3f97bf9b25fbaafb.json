@@ -1,0 +1,30 @@
+{
+  "id": "3f97bf9b25fbaafb",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 36398370,
+  "story_title": "Not that kind of “open”: The anti-Meta fedi pact",
+  "story_date": "2023-06-19",
+  "story_timestamp": 1687207826,
+  "story_url": "https://daringfireball.net/linked/2023/06/19/not-that-kind-of-open",
+  "final_url": "https://daringfireball.net/linked/2023/06/19/not-that-kind-of-open",
+  "hn_score": 25,
+  "hn_comments": 13,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36398370",
+  "title": "Not That Kind of ‘Open’",
+  "text": "The Anti-Meta Fedi Pact:\n\n“i am an instance admin/mod on the fediverse. by signing this pact, i hereby agree to block any instances owned by meta should they pop up on the fediverse. project92 is a real and serious threat to the health and longevity of fedi and must be fought back against at every possible opportunity”\n\nYours truly, on Bluesky a month ago (which, ironically, is not yet open itself, so here’s an open preview ):\n\nMasto zealots: We’re open, federate with us! Instagram: Great, we’re building a new thing to join you. Masto zealots: Not that kind of open!\n\nIt should go without saying that I’m no fan of Meta/Facebook . But the idea that administrators of Mastodon/Fediverse instances should pledge to preemptively block Facebook’s imminent Twitter-like ActivityPub service ( purportedly named Threads ) strikes me as petty and deliberately insular. I don’t like Facebook, the company, and I’ve never seen the appeal of Facebook, the product (a.k.a. “the blue app”). But there are literally billions of good people who use their services. Why cut them off from the open ActivityPub social world? Large swaths of Mastodon seem to relish the fact that it’s confusing how to get started, and that this confusion is keeping Mastodon small.\n\nThe whole point of ActivityPub as an open protocol is to turn Twitter/Instagram-like social networking into something more akin to email: truly open. If Facebook were on the cusp of launching a Gmail-like email service, would you preemptively declare that your email server would block them? To me that’s what this “Anti-Meta Fedi Pact” is arguing for .\n\nMaybe I’m wrong! I certainly don’t think the “ let’s pledge to block Facebook before their Fediverse thing even starts ” people are nuts. But to me this feels like convicting Facebook of a pre-crime . Is the goal of the Fediverse to be anti-corporate/anti-commercial, or to be pro-openness? I think openness is the answer. Others clearly disagree.\n\n★ Monday, 19 June 2023\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2056,
+    "paragraph_count": 9
+  },
+  "content_hash": "dd24d05622fe22c0b86e1985f5aeb2d278c82959",
+  "fetched_at": "2026-02-12T03:27:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

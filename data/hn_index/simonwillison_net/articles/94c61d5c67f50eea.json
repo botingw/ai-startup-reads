@@ -1,0 +1,30 @@
+{
+  "id": "94c61d5c67f50eea",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41792803,
+  "story_title": "Upgrading Homebrew and avoiding the \"failed to verify attestation\" error",
+  "story_date": "2024-10-09",
+  "story_timestamp": 1728494571,
+  "story_url": "https://til.simonwillison.net/homebrew/no-verify-attestations",
+  "final_url": "https://til.simonwillison.net/homebrew/no-verify-attestations",
+  "hn_score": 50,
+  "hn_comments": 41,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41792803",
+  "title": "Upgrading Homebrew and avoiding the failed to verify attestation error",
+  "text": "Simon Willison's TILs My blog\n\nUpgrading Homebrew and avoiding the failed to verify attestation error\n\nI managed to get my Homebrew installation back into shape today. The first problem I was having is that it complained that macOS Sequoia was unsupported:\n\nWarning: You are using macOS 15. We do not provide support for this pre-release version.\n\nIt turns out I was on an older Homebrew version. Sequoia support was added in Homebrew 4.4.0 released on October 1st 2024.\n\nFor some reason brew update wasn't fetching that new version. I ended up using this recipe from StackOverflow :\n\ncd \" $( brew --repo ) \" && git fetch && git reset --hard origin/master && brew update\n\nAfter publishing this I got this tip from Homebrew team member @yossarian :\n\nyou’re getting attestations by default probably because you have developer mode enabled; those kind of rate limiting issues are why it isn’t in GA yet\n\nI must have turned developer mode on years ago and forgot about it! Here's the documentation , which also explains why my brew update command didn't work as expected:\n\nWhen developer mode is enabled, brew update will update Homebrew to the latest commit on the master branch instead of the latest stable version along with some other behaviour changes\n\nTo check the mode run:\n\nDeveloper mode is enabled.\n\nDeveloper mode is disabled.\n\nI believe the challenges I had in this TIL can be explained by developer mode.\n\nFailed to verify attestation\n\nHomebrew added a feature recently that checks cryptographical \"attestations\" on downloaded packages. This is implemented via the GitHub gh command.\n\nMy first problem was that I got this error:\n\nunknown command \"attestation\" for \"gh\"\n\nThe solution ( thanks again, StackOverflow ) was to manually upgrade the gh package first to get the new command:\n\nThen I ran brew upgrade to upgrade everything... which didn't quite work, because I kept running into warnings like this one:\n\n==> Verifying attestation for ca-certificates Warning: Failed to verify attestation. Retrying in 1... Warning: Failed to verify attestation. Retrying in 3... Warning: Failed to verify attestation. Retrying in 9... Warning: Failed to verify attestation. Retrying in 27...\n\nI frequently have rate limiting problems with my GitHub account, so my hunch is that these were causing the command to fail.\n\nThe fix was to run this instead, using the HOMEBREW_NO_VERIFY_ATTESTATIONS environment variable to disable attestation checking entirely:\n\nHOMEBREW_NO_VERIFY_ATTESTATIONS=1 brew upgrade\n\nCreated 2024-10-09T08:09:34-07:00, updated 2024-10-09T09:58:33-07:00 · History · Edit",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2591,
+    "paragraph_count": 26
+  },
+  "content_hash": "b09ad6f6df30731ca436dcf5c038b6ea7fb0f5fc",
+  "fetched_at": "2026-02-12T03:18:23+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

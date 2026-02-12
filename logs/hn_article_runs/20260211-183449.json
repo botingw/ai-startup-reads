@@ -1,0 +1,40 @@
+{
+  "started_at": "2026-02-12T00:34:13+00:00",
+  "ended_at": "2026-02-12T00:34:49+00:00",
+  "args": {
+    "domains_file": "data/domains/top100.csv",
+    "index_root": "data/hn_index",
+    "max_domains": 100,
+    "domain": "paulgraham.com",
+    "max_articles_per_domain": 200,
+    "min_article_chars": 200,
+    "refresh_existing": false
+  },
+  "domain_results": [
+    {
+      "domain": "paulgraham.com",
+      "rank": 1,
+      "stories_available": 150,
+      "saved_articles": 114,
+      "fetch_failures": 0,
+      "extract_failures": 0,
+      "skipped_existing": 13,
+      "skipped_duplicate_content": 23,
+      "unstored_total": 36,
+      "unstored_reason_counts": {
+        "duplicate_content_hash": 23,
+        "skipped_existing_url": 13
+      }
+    }
+  ],
+  "totals": {
+    "domains": 1,
+    "stories_available": 150,
+    "saved_articles": 114,
+    "fetch_failures": 0,
+    "extract_failures": 0,
+    "skipped_existing": 13,
+    "skipped_duplicate_content": 23,
+    "unstored_total": 36
+  }
+}
