@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HN Article Browser</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f5f5f0;
+  color: #333;
+  line-height: 1.5;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 16px;
+  overflow-y: auto;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.sidebar h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.sidebar label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  padding: 3px 0;
+  cursor: pointer;
+}
+
+.sidebar label:hover { background: #f9f9f5; }
+
+.author-count {
+  color: #999;
+  font-size: 11px;
+  margin-left: auto;
+}
+
+.filter-group {
+  margin-bottom: 20px;
+}
+
+.filter-group label.block-label {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.filter-group input[type="number"] {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.btn-reset {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  background: #f0f0eb;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+.btn-reset:hover { background: #e5e5e0; }
+
+/* Main content */
+.main {
+  flex: 1;
+  padding: 24px 32px;
+  max-width: 960px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.header .stats {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #ddd;
+}
+
+.tab {
+  padding: 8px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: #666;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  font-weight: 500;
+}
+.tab:hover { color: #333; }
+.tab.active {
+  color: #ff6600;
+  border-bottom-color: #ff6600;
+}
+
+/* Article cards */
+.group-header {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 24px 0 12px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+.group-header .domain-link {
+  font-size: 12px;
+  font-weight: 400;
+  color: #999;
+  margin-left: 8px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e0db;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  transition: box-shadow 0.15s;
+}
+.card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+
+.card-title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.card-title a {
+  color: #333;
+  text-decoration: none;
+}
+.card-title a:hover { color: #ff6600; }
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: #888;
+  flex-wrap: wrap;
+}
+
+.badge-score {
+  background: #ff6600;
+  color: #fff;
+  padding: 2px 7px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.badge-comments {
+  color: #666;
+}
+
+.card-summary {
+  font-size: 13px;
+  color: #555;
+  margin-top: 8px;
+  line-height: 1.5;
+  max-height: 120px;
+  overflow: hidden;
+  position: relative;
+}
+.card-summary.expanded { max-height: none; }
+.card-summary h3, .card-summary h4 { font-size: 13px; font-weight: 600; margin: 6px 0 2px 0; color: #444; }
+.card-summary ul { margin: 2px 0 2px 16px; padding: 0; }
+.card-summary li { margin-bottom: 2px; }
+.card-summary strong { font-weight: 600; }
+.card-summary hr { border: none; border-top: 1px solid #eee; margin: 6px 0; }
+.card-summary p { margin: 4px 0; }
+
+.expand-btn {
+  background: none;
+  border: none;
+  color: #ff6600;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px 0 0 0;
+  display: block;
+}
+.expand-btn:hover { text-decoration: underline; }
+
+.card-links {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.card-links a {
+  color: #ff6600;
+  text-decoration: none;
+  margin-right: 16px;
+}
+.card-links a:hover { text-decoration: underline; }
+
+.read-btn {
+  background: none;
+  border: none;
+  color: #ff6600;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0;
+}
+.read-btn:hover { text-decoration: underline; }
+
+.no-results {
+  color: #999;
+  font-style: italic;
+  padding: 40px 0;
+  text-align: center;
+}
+
+/* Modal */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 100;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  overflow-y: auto;
+}
+.modal-overlay.open {
+  display: flex;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 8px;
+  max-width: 760px;
+  width: 100%;
+  padding: 32px;
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+  line-height: 1;
+}
+.modal-close:hover { color: #333; }
+
+.modal h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.modal-meta {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.modal-summary {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: #fafaf5;
+  border-radius: 6px;
+  border: 1px solid #e8e8e0;
+}
+.modal-summary h3, .modal-summary h4 { font-size: 14px; font-weight: 600; margin: 8px 0 4px 0; }
+.modal-summary ul { margin: 4px 0 4px 20px; padding: 0; }
+.modal-summary li { margin-bottom: 3px; }
+.modal-summary strong { font-weight: 600; }
+.modal-summary hr { border: none; border-top: 1px solid #ddd; margin: 8px 0; }
+.modal-summary p { margin: 4px 0; }
+
+.modal-text {
+  white-space: pre-wrap;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.modal-links {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+  font-size: 13px;
+}
+.modal-links a {
+  color: #ff6600;
+  text-decoration: none;
+  margin-right: 20px;
+}
+.modal-links a:hover { text-decoration: underline; }
+
+.loading {
+  color: #999;
+  font-style: italic;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="filter-group">
+      <h2>Authors</h2>
+      <div id="author-filters"></div>
+    </div>
+    <div class="filter-group">
+      <label class="block-label" for="min-score">Min HN Score</label>
+      <input type="number" id="min-score" min="0" value="0" placeholder="0">
+    </div>
+    <div class="filter-group">
+      <label class="block-label" for="top-n">Top N per Author</label>
+      <input type="number" id="top-n" min="0" value="" placeholder="All">
+    </div>
+    <button class="btn-reset" id="btn-reset">Reset Filters</button>
+  </aside>
+
+  <div class="main">
+    <div class="header">
+      <h1>HN Article Browser</h1>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-view="by-author">By Author</button>
+      <button class="tab" data-view="global-top">Global Top</button>
+    </div>
+    <div id="content"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" id="modal-close">&times;</button>
+    <h2 id="modal-title"></h2>
+    <div class="modal-meta" id="modal-meta"></div>
+    <div class="modal-summary" id="modal-summary"></div>
+    <div class="modal-text" id="modal-text"></div>
+    <div class="modal-links" id="modal-links"></div>
+  </div>
+</div>
+
+<script>
+(function() {
+  let DATA = null;
+  let currentView = "by-author";
+
+  // Load data
+  fetch("data/articles_meta.json")
+    .then(r => r.json())
+    .then(data => {
+      DATA = data;
+      initFilters();
+      render();
+    })
+    .catch(err => {
+      document.getElementById("content").innerHTML =
+        '<div class="no-results">Failed to load data. Run: python scripts/build_frontend_data.py</div>';
+    });
+
+  // Tab switching
+  document.querySelectorAll(".tab").forEach(tab => {
+    tab.addEventListener("click", () => {
+      document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+      tab.classList.add("active");
+      currentView = tab.dataset.view;
+      render();
+    });
+  });
+
+  // Filter inputs
+  document.getElementById("min-score").addEventListener("input", render);
+  document.getElementById("top-n").addEventListener("input", render);
+  document.getElementById("btn-reset").addEventListener("click", resetFilters);
+
+  // Modal
+  document.getElementById("modal-overlay").addEventListener("click", e => {
+    if (e.target === e.currentTarget) closeModal();
+  });
+  document.getElementById("modal-close").addEventListener("click", closeModal);
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") closeModal();
+  });
+
+  function initFilters() {
+    const container = document.getElementById("author-filters");
+    const domains = DATA.domains.slice().sort((a, b) => a.rank - b.rank);
+    container.innerHTML = domains.map(d => `
+      <label>
+        <input type="checkbox" checked data-slug="${d.slug}">
+        ${escHtml(d.author || d.domain)}
+        <span class="author-count">${d.article_count}</span>
+      </label>
+    `).join("");
+
+    container.querySelectorAll("input[type=checkbox]").forEach(cb => {
+      cb.addEventListener("change", render);
+    });
+  }
+
+  function resetFilters() {
+    document.querySelectorAll("#author-filters input[type=checkbox]").forEach(cb => {
+      cb.checked = true;
+    });
+    document.getElementById("min-score").value = "0";
+    document.getElementById("top-n").value = "";
+    render();
+  }
+
+  function getFilteredArticles() {
+    if (!DATA) return [];
+
+    const checkedSlugs = new Set();
+    document.querySelectorAll("#author-filters input:checked").forEach(cb => {
+      checkedSlugs.add(cb.dataset.slug);
+    });
+
+    const minScore = parseInt(document.getElementById("min-score").value) || 0;
+    const topN = parseInt(document.getElementById("top-n").value) || 0;
+
+    let articles = DATA.articles.filter(a =>
+      checkedSlugs.has(a.domain_slug) && a.hn_score >= minScore
+    );
+
+    if (topN > 0) {
+      const byAuthor = {};
+      // Sort by score desc first to pick top N
+      articles.sort((a, b) => b.hn_score - a.hn_score);
+      const filtered = [];
+      for (const a of articles) {
+        const key = a.domain_slug;
+        byAuthor[key] = (byAuthor[key] || 0) + 1;
+        if (byAuthor[key] <= topN) filtered.push(a);
+      }
+      articles = filtered;
+    }
+
+    return articles;
+  }
+
+  function render() {
+    if (!DATA) return;
+    const articles = getFilteredArticles();
+    const stats = document.getElementById("stats");
+    stats.textContent = `${articles.length} articles across ${DATA.domains.length} domains`;
+
+    const content = document.getElementById("content");
+
+    if (articles.length === 0) {
+      content.innerHTML = '<div class="no-results">No articles match the current filters.</div>';
+      return;
+    }
+
+    if (currentView === "global-top") {
+      renderGlobalTop(content, articles);
+    } else {
+      renderByAuthor(content, articles);
+    }
+  }
+
+  function renderByAuthor(container, articles) {
+    // Group by domain_slug
+    const groups = {};
+    for (const a of articles) {
+      if (!groups[a.domain_slug]) groups[a.domain_slug] = [];
+      groups[a.domain_slug].push(a);
+    }
+
+    // Sort groups by domain rank
+    const domainMap = {};
+    for (const d of DATA.domains) domainMap[d.slug] = d;
+
+    const slugs = Object.keys(groups).sort((a, b) =>
+      (domainMap[a]?.rank || 999) - (domainMap[b]?.rank || 999)
+    );
+
+    let html = "";
+    for (const slug of slugs) {
+      const domain = domainMap[slug] || {};
+      const group = groups[slug].sort((a, b) => b.hn_score - a.hn_score);
+      html += `<div class="group-header">${escHtml(domain.author || domain.domain || slug)}
+        <span class="domain-link">${escHtml(domain.domain || "")} &middot; ${group.length} articles</span>
+      </div>`;
+      html += group.map(renderCard).join("");
+    }
+    container.innerHTML = html;
+    attachCardListeners(container);
+  }
+
+  function renderGlobalTop(container, articles) {
+    const sorted = articles.slice().sort((a, b) => b.hn_score - a.hn_score);
+    container.innerHTML = sorted.map(renderCard).join("");
+    attachCardListeners(container);
+  }
+
+  function renderCard(a) {
+    const date = a.story_date || "";
+    let summaryHtml = "";
+    if (a.summary) {
+      const rendered = renderMarkdown(a.summary);
+      summaryHtml = `<div class="card-summary" id="summary-${escAttr(a.id)}">${rendered}</div>
+        <button class="expand-btn" data-target="summary-${escAttr(a.id)}">Show more</button>`;
+    }
+    return `
+      <div class="card">
+        <div class="card-title">
+          <a href="${escAttr(a.final_url)}" target="_blank" rel="noopener">${escHtml(a.title || "Untitled")}</a>
+        </div>
+        <div class="card-meta">
+          <span class="badge-score">${a.hn_score} pts</span>
+          <span class="badge-comments">${a.hn_comments} comments</span>
+          ${date ? `<span>${escHtml(date)}</span>` : ""}
+          <span>${escHtml(a.author)}</span>
+        </div>
+        ${summaryHtml}
+        <div class="card-links">
+          <a href="${escAttr(a.final_url)}" target="_blank" rel="noopener">Original</a>
+          <a href="${escAttr(a.hn_item_url)}" target="_blank" rel="noopener">HN Discussion</a>
+          <button class="read-btn" data-slug="${escAttr(a.domain_slug)}" data-id="${escAttr(a.id)}">Read Here</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function attachCardListeners(container) {
+    container.querySelectorAll(".read-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        openArticle(btn.dataset.slug, btn.dataset.id);
+      });
+    });
+    container.querySelectorAll(".expand-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.dataset.target);
+        if (!target) return;
+        const expanded = target.classList.toggle("expanded");
+        btn.textContent = expanded ? "Show less" : "Show more";
+      });
+    });
+  }
+
+  function openArticle(slug, id) {
+    const overlay = document.getElementById("modal-overlay");
+    document.getElementById("modal-title").textContent = "Loading...";
+    document.getElementById("modal-meta").innerHTML = "";
+    document.getElementById("modal-summary").innerHTML = "";
+    document.getElementById("modal-summary").style.display = "none";
+    document.getElementById("modal-text").textContent = "";
+    document.getElementById("modal-links").innerHTML = "";
+    overlay.classList.add("open");
+    document.body.style.overflow = "hidden";
+
+    fetch(`/api/article/${encodeURIComponent(slug)}/${encodeURIComponent(id)}`)
+      .then(r => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
+      .then(article => {
+        document.getElementById("modal-title").textContent = article.title || "Untitled";
+        document.getElementById("modal-meta").innerHTML = [
+          article.author ? escHtml(article.author) : "",
+          article.story_date || "",
+          `<span class="badge-score">${article.hn_score || 0} pts</span>`,
+          `${article.hn_comments || 0} comments`,
+        ].filter(Boolean).join(" &middot; ");
+
+        const summaryEl = document.getElementById("modal-summary");
+        if (article.summary) {
+          summaryEl.innerHTML = renderMarkdown(article.summary);
+          summaryEl.style.display = "block";
+        }
+
+        document.getElementById("modal-text").textContent = article.text || "(No text available)";
+        document.getElementById("modal-links").innerHTML = `
+          <a href="${escAttr(article.final_url || article.story_url || "")}" target="_blank" rel="noopener">Original Article</a>
+          <a href="${escAttr(article.hn_item_url || "")}" target="_blank" rel="noopener">HN Discussion</a>
+        `;
+      })
+      .catch(err => {
+        document.getElementById("modal-title").textContent = "Error";
+        document.getElementById("modal-text").textContent = `Failed to load article: ${err.message}`;
+      });
+  }
+
+  function closeModal() {
+    document.getElementById("modal-overlay").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  function escHtml(s) {
+    const d = document.createElement("div");
+    d.textContent = s;
+    return d.innerHTML;
+  }
+
+  function escAttr(s) {
+    return (s || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function renderMarkdown(raw) {
+    // Lightweight markdown -> HTML for summary content
+    const lines = raw.split("\n");
+    let html = "";
+    let inList = false;
+
+    for (let i = 0; i < lines.length; i++) {
+      let line = lines[i];
+
+      // Horizontal rules
+      if (/^---+\s*$/.test(line)) {
+        if (inList) { html += "</ul>"; inList = false; }
+        html += "<hr>";
+        continue;
+      }
+
+      // Headers: ### or ####
+      const hMatch = line.match(/^(#{1,4})\s+(.+)/);
+      if (hMatch) {
+        if (inList) { html += "</ul>"; inList = false; }
+        const level = Math.min(hMatch[1].length, 4);
+        const tag = level <= 3 ? "h3" : "h4";
+        html += `<${tag}>${inlineMd(hMatch[2])}</${tag}>`;
+        continue;
+      }
+
+      // Bullet points: * or -
+      const liMatch = line.match(/^\s*[\*\-]\s+(.+)/);
+      if (liMatch) {
+        if (!inList) { html += "<ul>"; inList = true; }
+        html += `<li>${inlineMd(liMatch[1])}</li>`;
+        continue;
+      }
+
+      // Numbered lists: 1. 2. etc
+      const olMatch = line.match(/^\s*\d+\.\s+(.+)/);
+      if (olMatch) {
+        if (!inList) { html += "<ul>"; inList = true; }
+        html += `<li>${inlineMd(olMatch[1])}</li>`;
+        continue;
+      }
+
+      // Empty line
+      if (!line.trim()) {
+        if (inList) { html += "</ul>"; inList = false; }
+        continue;
+      }
+
+      // Regular paragraph
+      if (inList) { html += "</ul>"; inList = false; }
+      html += `<p>${inlineMd(line)}</p>`;
+    }
+    if (inList) html += "</ul>";
+    return html;
+  }
+
+  function inlineMd(s) {
+    // Escape HTML first
+    s = s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    // Bold: **text** or __text__
+    s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    s = s.replace(/__(.+?)__/g, "<strong>$1</strong>");
+    // Italic: *text* or _text_ (but not inside words with underscores)
+    s = s.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    // Inline code: `text`
+    s = s.replace(/`([^`]+)`/g, '<code style="background:#f0f0eb;padding:1px 4px;border-radius:2px;font-size:12px">$1</code>');
+    return s;
+  }
+})();
+</script>
+</body>
+</html>

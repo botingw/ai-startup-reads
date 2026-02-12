@@ -170,3 +170,24 @@ Last updated: 2026-02-12
   - summary now includes:
     - `saved_articles_new`
     - `saved_articles_total`
+
+## Frontend: Article Browser (2026-02-11)
+- New scripts:
+  - `scripts/build_frontend_data.py` — aggregates article metadata into `frontend/data/articles_meta.json`
+  - `scripts/serve_frontend.py` — dev server (port 8080) with `/api/article/<slug>/<id>` endpoint
+  - `scripts/generate_summaries.py` — AI summary generation via gemini CLI (Prompt B: structured Core Thesis / Key Arguments / Takeaways)
+- New frontend:
+  - `frontend/index.html` — single-page app with author filters, score threshold, top-N, By Author/Global Top tabs, article modal reader
+  - Markdown rendering for AI summaries (headers, bold, bullets, code, horizontal rules)
+  - Collapsible summary cards with "Show more" / "Show less" toggle
+- Summary generation test:
+  - domain: `paulgraham_com`, 10 articles processed, 10 updated, 0 failed
+  - prompt template comparison: tested 3 variants (A=bullets, B=structured, C=paragraph) on 3 long articles
+  - selected Prompt B for best structure/density/reliability tradeoff
+  - timeout: default 120s with automatic retry at 2x on timeout (MAX_RETRIES=2)
+- Build result:
+  - `frontend/data/articles_meta.json`: 5 domains, 692 articles
+- New documentation:
+  - `docs/hn-frontend-architecture.md` — frontend architecture, data contracts, API, summary pipeline
+  - Updated `docs/hn-article-acquisition-plan.md` — added Phase 1D, updated next steps
+  - Updated `CLAUDE.md` — added frontend directory layout and commands
