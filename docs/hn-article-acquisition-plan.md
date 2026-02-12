@@ -190,6 +190,20 @@ Last updated: 2026-02-12
 - Capture notable incidents and mitigations in:
   - `docs/hn-ingestion-lessons.md`
 
+### Phase 1D: Article Browser Frontend
+- Browser-based article reader for browsing and filtering crawled articles.
+- Components:
+  - `scripts/build_frontend_data.py` — aggregates article metadata into `frontend/data/articles_meta.json`
+  - `frontend/index.html` — single-page app with author filters, score threshold, top-N, view tabs
+  - `scripts/serve_frontend.py` — dev server with `/api/article/<slug>/<id>` endpoint for full text
+  - `scripts/generate_summaries.py` — AI summary generation via gemini CLI
+- Workflow:
+  1. `python scripts/build_frontend_data.py` — rebuild metadata
+  2. `python scripts/serve_frontend.py` — serve at http://localhost:8080
+  3. `python scripts/generate_summaries.py --domain X --max-articles N` — add summaries
+  4. Re-run build script to include summaries in frontend data
+- Architecture details: `docs/hn-frontend-architecture.md`
+
 ### Phase 2: Hybrid Merge + Freshness
 - Use Method 2 index as the high-quality seed set.
 - Use Method 1 crawler for:
@@ -250,6 +264,8 @@ Last updated: 2026-02-12
    - index refresh first
    - article sync second
 6. Keep Method 1 as backfill/freshness stage for stories not represented in Method 2.
+7. Generate AI summaries for top articles and rebuild frontend data.
+8. Extend frontend with search and full-text filtering.
 
 ## Method 2 Run Commands
 - Sync HN domain indexes (top 100):
