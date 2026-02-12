@@ -1,0 +1,30 @@
+{
+  "id": "f853aa91e4d5171a",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 41911228,
+  "story_title": "Brazil Arrests 'USDoD' Hacker in FBI Infragard Breach",
+  "story_date": "2024-10-22",
+  "story_timestamp": 1729557205,
+  "story_url": "https://krebsonsecurity.com/2024/10/brazil-arrests-usdod-hacker-in-fbi-infragard-breach",
+  "final_url": "https://krebsonsecurity.com/2024/10/brazil-arrests-usdod-hacker-in-fbi-infragard-breach/",
+  "hn_score": 45,
+  "hn_comments": 10,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41911228",
+  "title": "Brazil Arrests ‘USDoD,’ Hacker in FBI Infragard Breach",
+  "text": "Brazilian authorities reportedly have arrested a 33-year-old man on suspicion of being “ USDoD ,” a prolific cybercriminal who rose to infamy in 2022 after infiltrating the FBI’s InfraGard program and leaking contact information for 80,000 members. More recently, USDoD was behind a breach at the consumer data broker National Public Data that led to the leak of Social Security numbers and other personal information for a significant portion of the U.S. population.\n\nUSDoD’s InfraGard sales thread on Breached.\n\nThe Brazilian news outlet TV Globo first reported the news of USDoD’s arrest, saying the Federal Police arrested a 33-year-old man from Belo Horizonte . According to TV Globo, USDoD is wanted domestically in connection with the theft of data on Brazilian Federal Police officers.\n\nUSDoD was known to use the hacker handles “ Equation Corp ” and “ NetSec ,” and according to the cyber intelligence platform Intel 471 NetSec posted a thread on the now-defunct cybercrime community RaidForums on Feb. 22, 2022, in which they offered the email address and password for 659 members of the Brazilian Federal Police.\n\nTV Globo didn’t name the man arrested, but the Portuguese tech news outlet Tecmundo published a report in August 2024 that named USDoD as 33-year-old Luan BG from Minas Gerais, Brazil. Techmundo said it learned the hacker’s real identity after being given a draft of a detailed, non-public report produced by the security firm CrowdStrike .\n\nCrowdStrike did not respond to a request for comment. But a week after Techmundo’s piece, the tech news publication hackread.com published a story in which USDoD reportedly admitted that CrowdStrike was accurate in identifying him. Hackread said USDoD shared a statement, which was partially addressed to CrowdStrike:\n\nA recent statement by USDoD, after he was successfully doxed by CrowdStrike and other security firms. Image: Hackread.com.\n\nIn August 2024, a cybercriminal began selling Social Security numbers and other personal information stolen from National Public Data, a private data broker in Florida that collected and sold SSNs and contact data for a significant slice of the American population.\n\nAdditional reporting revealed National Public Data had inadvertently published its own passwords on the Internet. The company is now the target of multiple class-action lawsuits, and recently declared bankruptcy . In an interview with KrebsOnSecurity, USDoD acknowledged stealing the NPD data earlier this year, but claimed he was not involved in leaking or selling it.\n\nIn December 2022, KrebsOnSecurity broke the news that USDoD had social-engineered his way into the FBI’s InfraGard program , an FBI initiative designed to build informal information sharing partnerships with vetted professionals in the private sector concerning cyber and physical threats to critical U.S. national infrastructure.\n\nUSDoD applied for InfraGard membership using the identity of the CEO of a major U.S. financial company. Even though USDoD listed the real mobile phone number of the CEO, the FBI apparently never reached the CEO to validate his application, because the request was granted just a few weeks later. After that, USDoD said he used a simple program to collect all of the contact information shared by more than 80,000 InfraGard members.\n\nThe FBI declined to comment on reports about USDoD’s arrest.\n\nIn a lengthy September 2023 interview with databreaches.net , USDoD told the publication he was a man in his mid-30s who was born in South America and who holds dual citizenship in Brazil and Portugal. Toward the end of that interview, USDoD said they were planning to launch a platform for acquiring military intelligence from the United States.\n\nDatabreaches.net told KrebsOnSecurity USDoD has been a regular correspondent since that 2023 interview, and that after being doxed USDoD made inquiries with a local attorney to learn if there were any open investigations or charges against him.\n\n“From what the lawyer found out from the federal police, they had no open cases or charges against him at that time,” Databreaches.net said. “From his writing to me and the conversations we had, my sense is he had absolutely no idea he was in imminent danger of being arrested.”\n\nWhen KrebsOnSecurity last communicated with USDoD via Telegram on Aug. 15, 2024, they claimed they were “planning to retire and move on from this,” referring to multiple media reports that blamed USDoD for leaking nearly three billion consumer records from National Public Data.\n\nLess than four days later, however, USDoD was back on his normal haunt at BreachForums , posting custom exploit code he claimed to have written to attack recently patched vulnerabilities in a popular theme made for WordPress websites.\n\nThis entry was posted on Friday 18th of October 2024 08:33 AM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4826,
+    "paragraph_count": 18
+  },
+  "content_hash": "70c59ac6ec843788dd6921217ec0f691b7e208c6",
+  "fetched_at": "2026-02-12T03:19:08+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

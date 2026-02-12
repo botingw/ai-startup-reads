@@ -1,0 +1,30 @@
+{
+  "id": "b9e46ce1851fba43",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 40539762,
+  "story_title": "Cheap Third-Party 'Lightning' Headphones Are Often Cheap Bluetooth Headphones",
+  "story_date": "2024-05-31",
+  "story_timestamp": 1717172346,
+  "story_url": "https://daringfireball.net/linked/2024/05/31/cheap-lightning-headphones",
+  "final_url": "https://daringfireball.net/linked/2024/05/31/cheap-lightning-headphones",
+  "hn_score": 27,
+  "hn_comments": 9,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40539762",
+  "title": "Cheap Third-Party ‘Lightning’ Headphones Are Often Cheap Bluetooth Headphones",
+  "text": "Wild story from Josh Whiton, who bought a cheap pair of wired Lightning-connector headphones in Chile, but couldn’t get them to work unless he enabled Bluetooth on his iPhone:\n\nA scourge of cheap “lightning” headphones and lightning accessories is flooding certain markets, unleashed by unscrupulous Chinese manufacturers who have discovered an unholy recipe: True Apple lightning devices are more expensive to make. So instead of conforming to the Apple standard, these companies have made headphones that receive audio via bluetooth — avoiding the Apple specification — while powering the bluetooth chip via a wired cable , thereby avoiding any need for a battery. They have even made lightning adapters using the same recipe: plug-in power a fake lightning dongle that uses bluetooth to transmit the audio signal literally 1.5 inches from the phone to the other end of the adapter.\n\nCommenters on the thread on X are blaming the supposedly high licensing fees Apple charges for Lightning peripherals, but I don’t think that’s it exactly. I wrote about this back in 2021 — there’s a baseline assumption that Apple kept the iPhone on Lightning as long as it did because (a) it made a lot of money selling its own Lightning cables; and (b) by requiring certified third-party Lightning products to pay a stiff licensing fee.\n\nBut go search for “Lightning cables” on Amazon . You can buy Lightning USB cables for $1 apiece in bulk. Temu sells them for under $1. These cheap cables probably aren’t up to spec or officially licensed. But they are cheap. It doesn’t really matter what the actual licensing fees from Apple are, because these knockoff cable makers wouldn’t pay them anyway.\n\nI think the problem these cheap manufacturers are solving isn’t that Lightning is expensive to license, but that it’s difficult to implement for audio. Actual Lightning headphones and headphone adapters have a tiny little digital-to-analog converter (DAC) inside the Lightning plug . It’s like a little computer. Doing it with Bluetooth and using the Lightning plug only for power is surely easier. It’s just lazy. But it’s kind of wild that the laziest, cheapest way to make unofficial “Lightning” headphones is with Bluetooth.\n\nThis makes me wonder though: do dirt-cheap USB-C headphones work the same way, or do they tend to include a DAC for actual wired playback?\n\n★ Friday, 31 May 2024\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2452,
+    "paragraph_count": 8
+  },
+  "content_hash": "e486e4d34efbc81cc13af4c9a4f12dba7de77e77",
+  "fetched_at": "2026-02-12T03:27:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

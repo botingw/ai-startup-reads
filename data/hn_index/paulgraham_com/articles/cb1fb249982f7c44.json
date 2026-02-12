@@ -1,0 +1,30 @@
+{
+  "id": "cb1fb249982f7c44",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 14999823,
+  "story_title": "What I Didn't Say (2013)",
+  "story_date": "2017-08-12",
+  "story_timestamp": 1502555679,
+  "story_url": "http://www.paulgraham.com/wids.html",
+  "final_url": "https://paulgraham.com/wids.html",
+  "hn_score": 96,
+  "hn_comments": 26,
+  "hn_item_url": "https://news.ycombinator.com/item?id=14999823",
+  "title": "What I Didn't Say",
+  "text": "We can't make women look at the world through hacker eyes and start Facebook because they haven't been hacking for the past 10 years.\n\nWe can't make these women look at the world through hacker eyes and start Facebook because they haven't been hacking for the past 10 years.\n\nEric: If there was just the pro-activity line of attack, if it was like, \"OK, yes, women aren't set up to be startup founders at the level we want.\" What would be lost if Y Combinator was more proactive about it? About lowering standards or something like that? Or recruiting women or something, like any of those options? Paul: No, the problem is these women are not by the time get to 23... Like Mark Zuckerberg starts programming, starts messing about with computers when he's like 10 or whatever. By the time he's starting Facebook he's a hacker, and so he looks at the world through hacker eyes. That's what causes him to start Facebook. We can't make these women look at the world through hacker eyes and start Facebook because they haven't been hacking for the past 10 years.\n\nIf someone was going to be really good at programming they would have found it on their own.\n\nIf you want to be really good at programming, you have to love it for itself.\n\nDate: Sat, 7 Dec 2013 17:47:32 -0800 Subject: female founder conf? From: Paul Graham To: Jessica Livingston I just talked to Science Exchange, who are doing great. It struck me that we now finally have a quorum of female founders who are doing well: Adora, Elizabeth, Kate, Elli, Ann, Vanessa. Should we organize a startup school like event for female founders with all YC speakers?",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1615,
+    "paragraph_count": 6
+  },
+  "content_hash": "882ef8dededb1c3c36dbd6a6f3d57d759c50e130",
+  "fetched_at": "2026-02-12T00:34:41+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

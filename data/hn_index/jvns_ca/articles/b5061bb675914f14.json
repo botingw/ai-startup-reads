@@ -1,0 +1,30 @@
+{
+  "id": "b5061bb675914f14",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 23802653,
+  "story_title": "Scanimage: Scan from the Command Line",
+  "story_date": "2020-07-11",
+  "story_timestamp": 1594465195,
+  "story_url": "https://jvns.ca/blog/2020/07/11/scanimage--scan-from-the-command-line",
+  "final_url": "https://jvns.ca/blog/2020/07/11/scanimage--scan-from-the-command-line/",
+  "hn_score": 42,
+  "hn_comments": 25,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23802653",
+  "title": "scanimage: scan from the command line!",
+  "text": "scanimage: scan from the command line!\n\nHere’s another quick post about a command line tool I was delighted by.\n\nLast night, I needed to scan some documents for some bureaucratic reasons. I’d never used a scanner on Linux before and I was worried it would take hours to figure out. I started by using gscan2pdf and had trouble figuring out the user interface – I wanted to scan both sides of the page at the same time (which I knew our scanner supported) but couldn’t get it to work.\n\nscanimage is a command line tool, in the sane-utils Debian package. I think all Linux scanning tools use the sane libraries (“scanner access now easy”) so my guess is that it has similar abilities to any other scanning software. I didn’t need OCR in this case so we’re not going to talk about OCR.\n\nget your scanner’s name with scanimage -L\n\nscanimage -L lists all scanning devices you have.\n\nAt first I couldn’t get this to work and I was a bit frustrated but it turned out that I’d connected the scanner to my computer, but not plugged it into the wall. Oops.\n\nOnce everything was plugged in it worked right away. Apparently our scanner is called fujitsu:ScanSnap S1500:2314 . Hooray!\n\nlist options for your scanner with --help\n\nApparently each scanner has different options (makes sense!) so I ran this command to get the options for my scanner:\n\nscanimage --help -d 'fujitsu:ScanSnap S1500:2314'\n\nI found out that my scanner supported a --source option (which I could use to enable duplex scanning) and a --resolution option (which I changed to 150 to decrease the file sizes and make scanning faster).\n\nscanimage doesn’t output PDFs (but you can write a tiny script)\n\nThe only downside was – I wanted a PDF of my scanned document, and scanimage doesn’t seem to support PDF output.\n\nSo I wrote this 5-line shell script to scan a bunch of PNGs into a temp directory and convert the resulting PNGs to a PDF.\n\n#!/bin/bash set -e DIR=`mktemp -d` CUR=$PWD cd $DIR scanimage -b --format png -d 'fujitsu:ScanSnap S1500:2314' --source 'ADF Front' --resolution 150 convert *.png $CUR/$1\n\nI ran the script like this. scan-single-sided output-file-to-save.pdf\n\nYou’ll probably need a different -d and --source for your scanner.\n\nI always expect using printers/scanners on Linux to be a nightmare and I was really surprised how scanimage Just Worked – I could just run my script with scan-single-sided receipts.pdf and it would scan a document and save it to receipts.pdf !.\n\nTwitter summary from 2020 so far When your coworker does great work, tell their manager",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2540,
+    "paragraph_count": 20
+  },
+  "content_hash": "01544df60caae180b1d8b5ad8d72af6ad5077b88",
+  "fetched_at": "2026-02-12T03:21:33+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

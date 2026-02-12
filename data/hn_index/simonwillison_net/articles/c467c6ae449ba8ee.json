@@ -1,0 +1,30 @@
+{
+  "id": "c467c6ae449ba8ee",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42832838,
+  "story_title": "Qwen2.5-7B-Instruct-1M and Qwen2.5-14B-Instruct-1M",
+  "story_date": "2025-01-26",
+  "story_timestamp": 1737900065,
+  "story_url": "https://simonwillison.net/2025/Jan/26/qwen25-1m",
+  "final_url": "https://simonwillison.net/2025/Jan/26/qwen25-1m/",
+  "hn_score": 98,
+  "hn_comments": 2,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42832838",
+  "title": "Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens",
+  "text": "Simon Willison’s Weblog\n\nQwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens ( via ) Very significant new release from Alibaba's Qwen team. Their openly licensed (sometimes Apache 2, sometimes Qwen license, I've had trouble keeping up) Qwen 2.5 LLM previously had an input token limit of 128,000 tokens. This new model increases that to 1 million, using a new technique called Dual Chunk Attention , first described in this paper from February 2024.\n\nThey've released two models on Hugging Face: Qwen2.5-7B-Instruct-1M and Qwen2.5-14B-Instruct-1M , both requiring CUDA and both under an Apache 2.0 license.\n\nYou'll need a lot of VRAM to run them at their full capacity:\n\nVRAM Requirement for processing 1 million-token sequences: Qwen2.5-7B-Instruct-1M : At least 120GB VRAM (total across GPUs). Qwen2.5-14B-Instruct-1M : At least 320GB VRAM (total across GPUs). If your GPUs do not have sufficient VRAM, you can still use Qwen2.5-1M models for shorter tasks.\n\nQwen recommend using their custom fork of vLLM to serve the models:\n\nYou can also use the previous framework that supports Qwen2.5 for inference, but accuracy degradation may occur for sequences exceeding 262,144 tokens.\n\nGGUF quantized versions of the models are already starting to show up. LM Studio's \"official model curator\" Bartowski published lmstudio-community/Qwen2.5-7B-Instruct-1M-GGUF and lmstudio-community/Qwen2.5-14B-Instruct-1M-GGUF - sizes range from 4.09GB to 8.1GB for the 7B model and 7.92GB to 15.7GB for the 14B.\n\nThese might not work well yet with the full context lengths as the underlying llama.cpp library may need some changes.\n\nI tried running the 8.1GB 7B model using Ollama on my Mac like this:\n\nollama run hf.co/lmstudio-community/Qwen2.5-7B-Instruct-1M-GGUF:Q8_0\n\nllm install llm-ollama llm models -q qwen # To search for the model ID # I set a shorter q1m alias: llm aliases set q1m hf.co/lmstudio-community/Qwen2.5-7B-Instruct-1M-GGUF:Q8_0\n\nI tried piping a large prompt in using files-to-prompt like this:\n\nfiles-to-prompt ~/Dropbox/Development/llm -e py -c | llm -m q1m 'describe this codebase in detail'\n\nThat should give me every Python file in my llm project . Piping that through ttok first told me this was 63,014 OpenAI tokens, I expect that count is similar for Qwen.\n\nThe result was disappointing : it appeared to describe just the last Python file that stream. Then I noticed the token usage report:\n\n2,048 input, 999 output\n\nThis suggests to me that something's not working right here - maybe the Ollama hosting framework is truncating the input, or maybe there's a problem with the GGUF I'm using?\n\nI'll update this post when I figure out how to run longer prompts through the new Qwen model using GGUF weights on a Mac.\n\nUpdate: It turns out Ollama has a num_ctx option which defaults to 2048, affecting the input context length. I tried this:\n\nfiles-to-prompt \\ ~/Dropbox/Development/llm \\ -e py -c | \\ llm -m q1m 'describe this codebase in detail' \\ -o num_ctx 80000\n\nBut I quickly ran out of RAM (I have 64GB but a lot of that was in use already) and hit Ctrl+C to avoid crashing my computer. I need to experiment a bit to figure out how much RAM is used for what context size.\n\nAwni Hannun shared tips for running mlx-community/Qwen2.5-7B-Instruct-1M-4bit using MLX, which should work for up to 250,000 tokens. They ran 120,000 tokens and reported:\n\nPeak RAM for prompt filling was 22GB Peak RAM for generation 12GB Prompt filling took 350 seconds on an M2 Ultra Generation ran at 31 tokens-per-second on M2 Ultra\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3957,
+    "paragraph_count": 29
+  },
+  "content_hash": "d8ce1c7281e139f5e83d5a2aa414116cea7ef9f5",
+  "fetched_at": "2026-02-12T03:18:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

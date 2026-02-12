@@ -1,6 +1,6 @@
 # HN Acquisition Worklog
 
-Last updated: 2026-02-11
+Last updated: 2026-02-12
 
 ## Completed Work (Method 1 Baseline)
 - Ranking/data preparation:
@@ -77,3 +77,96 @@ Last updated: 2026-02-11
   - `simonwillison.net`: index 150, articles 80
   - `daringfireball.net`: index 150, articles 80
   - `jvns.ca`: index 150, articles 79
+
+## Paul Graham Clean Re-Run (Method 2)
+- Before rerun:
+  - removed old output under `data/hn_index/paulgraham_com/articles`
+  - removed `data/hn_index/paulgraham_com/article_index.json`
+- Extractor update:
+  - improved fallback handling for short block extraction in `scripts/sync_hn_index_articles.py`
+- Rerun result:
+  - stories available: 150
+  - saved articles: 114
+  - fetch failures: 0
+  - extract failures: 0
+  - log: `logs/hn_article_runs/20260211-183449.json`
+- Unstored breakdown:
+  - `skipped_existing_url`: 13
+  - `duplicate_content_hash`: 23
+  - details file: `data/hn_index/paulgraham_com/article_failures.jsonl`
+
+## Cross-Domain Recheck + Incident (2026-02-12)
+- Recheck command (top 5, full cap):
+  - `python scripts/sync_hn_index_articles.py --max-domains 5 --max-articles-per-domain 200 --sleep-seconds 0`
+- Log:
+  - `logs/hn_article_runs/20260211-191502.json`
+- Observed result:
+  - no newly saved articles in this run
+  - many `fetch_failed` with `http_status=0` on unresolved URLs
+- Additional verification:
+  - DNS resolution failed in this runtime during manual checks (`Could not resolve host`)
+- Interpretation:
+  - this run is treated as an environment/connectivity incident, not direct extractor regression
+  - existing saved article files remain usable for offline quality checks
+
+## Quality Audit Added (2026-02-12)
+- Added script:
+  - `scripts/audit_hn_index_quality.py`
+- Audit run:
+  - `python scripts/audit_hn_index_quality.py`
+  - output: `logs/hn_quality_audits/20260211-191719.json`
+- Current snapshot (top 5 already in `data/hn_index`):
+  - `paulgraham.com`: stories 150, unique URLs 131, saved 114, coverage 0.870
+  - `krebsonsecurity.com`: stories 150, unique URLs 143, saved 80, coverage 0.559
+  - `simonwillison.net`: stories 150, unique URLs 149, saved 80, coverage 0.537
+  - `daringfireball.net`: stories 150, unique URLs 146, saved 80, coverage 0.548
+  - `jvns.ca`: stories 150, unique URLs 140, saved 79, coverage 0.564
+- Extractor-quality signal from saved corpus:
+  - `krebsonsecurity.com`, `simonwillison.net`, `daringfireball.net`, `jvns.ca`:
+    - parser = `generic_blocks` for all saved articles
+    - no very-short (<500 chars) saved articles
+  - `paulgraham.com`:
+    - high minimal-fallback usage due template structure
+    - still improved vs earlier 64-article result
+
+## New Documentation Added
+- Incidents and lessons:
+  - `docs/hn-ingestion-lessons.md`
+- Method 2 architecture and data contracts:
+  - `docs/hn-method2-architecture.md`
+
+## Reachability Follow-Up (2026-02-12)
+- User reported some `fetch_failed` URLs were actually accessible in browser.
+- Re-investigation result:
+  - sandbox environment had DNS resolution errors (`gaierror` / `Could not resolve host`)
+  - outside sandbox, sampled URLs returned normal `301/200`
+  - full outside-sandbox recheck of prior `fetch_failed` rows:
+    - `simonwillison_net`: 70/70 reachable
+    - `krebsonsecurity_com`: 64/64 reachable
+- Recovery runs (outside sandbox network):
+  - `python scripts/sync_hn_index_articles.py --domain simonwillison.net --max-articles-per-domain 200 --sleep-seconds 0`
+    - saved new: 69
+    - log: `logs/hn_article_runs/20260211-211826.json`
+  - `python scripts/sync_hn_index_articles.py --domain krebsonsecurity.com --max-articles-per-domain 200 --sleep-seconds 0`
+    - saved new: 63
+    - log: `logs/hn_article_runs/20260211-211920.json`
+  - `python scripts/sync_hn_index_articles.py --domain jvns.ca --max-articles-per-domain 200 --sleep-seconds 0`
+    - saved new: 61
+    - log: `logs/hn_article_runs/20260211-212137.json`
+  - `python scripts/sync_hn_index_articles.py --domain daringfireball.net --max-articles-per-domain 200 --sleep-seconds 0`
+    - saved new: 66
+    - log: `logs/hn_article_runs/20260211-212722.json`
+- Current totals after recovery:
+  - `data/hn_index/simonwillison_net/article_index.json`: 149 URLs
+  - `data/hn_index/krebsonsecurity_com/article_index.json`: 143 URLs
+  - `data/hn_index/jvns_ca/article_index.json`: 140 URLs
+  - `data/hn_index/daringfireball_net/article_index.json`: 146 URLs
+- Script telemetry improvements:
+  - `scripts/sync_hn_index_articles.py` now records:
+    - `fetch_error_type`
+    - `fetch_error_detail`
+    - `fetch_error_classification`
+    - summary `fetch_error_counts`
+  - summary now includes:
+    - `saved_articles_new`
+    - `saved_articles_total`

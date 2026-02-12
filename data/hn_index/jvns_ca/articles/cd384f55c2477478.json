@@ -1,0 +1,30 @@
+{
+  "id": "cd384f55c2477478",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 23668133,
+  "story_title": "How does SQLite work? Part 2: btrees",
+  "story_date": "2020-06-28",
+  "story_timestamp": 1593329926,
+  "story_url": "https://jvns.ca/blog/2014/10/02/how-does-sqlite-work-part-2-btrees",
+  "final_url": "https://jvns.ca/blog/2014/10/02/how-does-sqlite-work-part-2-btrees/",
+  "hn_score": 34,
+  "hn_comments": 17,
+  "hn_item_url": "https://news.ycombinator.com/item?id=23668133",
+  "title": "How does SQLite work? Part 2: btrees! (or: disk seeks are slow don't do them!)",
+  "text": "How does SQLite work? Part 2: btrees! (or: disk seeks are slow don't do them!)\n\nWelcome back to fun with databases! In Part 1 of this series, we learned that:\n\nSQLite databases are organized into fixed-size pages . I made an example database which had 1k pages.\n\nThe pages are all part of a kind of tree called a btree .\n\nThere are two kinds of pages: interior pages and leaf pages . Data is only stored in leaf pages.\n\nI mentioned last time that I put in some print statements to tell me every time I read a page, like this:\n\nsqlite> select * from fun where id = 10; Read a btree page, page number 4122 Read a btree page, page number 900 Read a btree page, page number 5\n\nLet’s understand a little bit more about how these btrees work! First, some theory.\n\nNormally when I think about tracking tree accesses, I think about it in terms of “how many times you need to jump to a new node”. So in a binary tree with depth 10, you might need to jump up to 10 times.\n\nOne of the most important things in database optimization is disk I/O. Reading more data than you absolutely need to read is really expensive, because seeking to a new location in a file takes a long time. It takes way less CPU time to search through your data than it does to read the data into memory (see: Computers are fast! , Latency Numbers Every Programmer Should Know ).\n\nSo for a simple database scan, reading more data than you need is a huge problem\n\nSo far we know that:\n\nOur database is organized into 1k pages\n\nWe want to read as little of the database as possible to write a query, and\n\nMy filesystem has a “block size” of 4k, which means that it’s impossible to read less than 4k at a time.\n\nWe can conclude from this that we want to read as few pages as possible . btrees are organized so that each node has lots of children, to keep the depth small, and so that we won’t have to read too many pages to find a row.\n\nMy 100,000 row SQLite database has a btree with depth 3, so to fetch a node I only need to read 3 pages. If I’d used a binary tree I would have needed to do log(100000) / log(2) = 16 seeks! That’s more than five times as many. So these btrees seem like a pretty good idea.\n\nThe index and table btrees\n\nSo far we’ve been talking like there’s only one btree. This isn’t actually true at all! My database has one table, and two btrees.\n\nEach table has a btree, made up of interior and leaf nodes. Leaf nodes contain all the data, and interior nodes point to other child nodes.\n\nEvery index for that table also has its own btree, where you can look up which row id a column value corresponds to. This is why maintaining lots of indexes is slow – every time you insert a row you need to update as many trees as you have indexes.\n\nLet’s dive into a query a bit more deeply. It turns out SQLite does a binary search inside every page of every btree to find out what node to go to next. I’ve printed out the indexes it tries while doing the binary search.\n\nsqlite> select * from fun where id = 1000; Read a btree page, page number 1 Searching for 1000... Read a btree page, page number 4122 Number of cells in page: 62 idx: 30 idx: 14 idx: 6 idx: 2 idx: 0 Read a btree page, page number 900 Number of cells in page: 67 idx: 33 idx: 16 idx: 7 idx: 3 idx: 1 idx: 2 Read a btree page, page number 7 Number of cells in page: 69 idx: 34 idx: 16 idx: 7 idx: 3 idx: 1 idx: 2 ------------------------------------- Looking for key: 99001 Read a btree page, page number 2 Number of cells in page: 19 Current key: index 9, value 51627 Current key: index 14, value 75920 Current key: index 16, value 86203 Current key: index 17, value 91286 Current key: index 18, value 95577 Read a btree page, page number 4091 Number of cells in page: 67 Current key: index 33, value 97372 Current key: index 50, value 98277 Current key: index 58, value 98698 Current key: index 62, value 98927 Current key: index 64, value 99044 Current key: index 63, value 98985 Read a btree page, page number 4129 Number of cells in page: 59 Current key: index 29, value 99015 Current key: index 14, value 99000 Current key: index 21, value 99007 Current key: index 17, value 99003 Current key: index 15, value 99001 1000|yummier\n\nWow, that was a lot of work. There were actually two separate searches here, in two different btrees.\n\nLook up the rowid associated with the number 1000 in the index btree – 99001 . ( some rowid docs ).\n\nLook up 99001 in the table btree .\n\nIt’s really neat to see it doing the binary search for 99001 inside each page! I couldn’t quite figure out how to get it to print out the comparisons it was doing when looking up 1000 in the index btree, because it does some weird function pointer magic to do comparisons.\n\nKamal is parsing SQLite databases with the Python construct module next to me right now and it is AMAZING. There may be future installments. Who knows!\n\nHow does SQLite work? Part 1: pages! How to set up a blog in 5 minutes",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4916,
+    "paragraph_count": 29
+  },
+  "content_hash": "26e74e03cecb0d19ae71cf6a52a4090af5d17fa5",
+  "fetched_at": "2026-02-12T03:21:35+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b6aefd85b0684797",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 28920623,
+  "story_title": "The Continuing Bizarre Decline in Science Reporting at the New York Times",
+  "story_date": "2021-10-19",
+  "story_timestamp": 1634649267,
+  "story_url": "https://daringfireball.net/linked/2021/10/11/continuing-bizarre-decline-in-science-reporting-at-nyt",
+  "final_url": "https://daringfireball.net/linked/2021/10/11/continuing-bizarre-decline-in-science-reporting-at-nyt",
+  "hn_score": 25,
+  "hn_comments": 12,
+  "hn_item_url": "https://news.ycombinator.com/item?id=28920623",
+  "title": "The Continuing Bizarre Decline in Science Reporting at The New York Times",
+  "text": "From an editors’ note appended to a New York Times report over the weekend, about COVID-19 vaccinations for children:\n\nAn earlier version of this article incorrectly described actions taken by regulators in Sweden and Denmark. They have halted use of the Moderna vaccine in children; they have not begun offering single doses. The article also misstated the number of Covid hospitalizations in U.S. children. It is more than 63,000 from August 2020 to October 2021, not 900,000 since the beginning of the pandemic.\n\nThe report is from Apoorva Mandavilli, the reporter who replaced longtime science reporter Donald McNeil on the Times’s COVID beat — the same reporter who last month approvingly quoted an epidemiologist who was against booster shots for adults on the nonsensical grounds that “the added benefit may be minimal — and obtained just as easily by wearing a mask, or avoiding indoor dining and crowded bars.”\n\nThe difference between 63,000 and 900,000 hospitalized children is not a small error — it’s more than an order of magnitude difference. If nearly a million U.S. children had been hospitalized from COVID-19, our entire perception of this pandemic would be fundamentally different. How did this error even make it past editing? It’s not even a remotely plausible figure given our lived experience of this pandemic.\n\nHere’s a good example of how mind-boggling this error is. The median household income in the U.S. is about $68,000 . Imagine if The New York Times ran a story about economic policy which stated that the average household income in the U.S. was $900,000. That’s preposterous. Yet that’s exactly how bad the science reporting at the Times has gotten — an error of that magnitude regarding a crucial COVID statistic went into print.\n\n★ Monday, 11 October 2021\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1867,
+    "paragraph_count": 7
+  },
+  "content_hash": "16844c5e61e320851b5ed3cdacf020fe1ac8d75a",
+  "fetched_at": "2026-02-12T03:27:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

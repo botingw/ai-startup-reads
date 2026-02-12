@@ -1,0 +1,30 @@
+{
+  "id": "d903e066aba41837",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 36073785,
+  "story_title": "New Playground: Memory Spy",
+  "story_date": "2023-05-25",
+  "story_timestamp": 1685022482,
+  "story_url": "https://jvns.ca/blog/2023/05/25/new-playground--memory-spy",
+  "final_url": "https://jvns.ca/blog/2023/05/25/new-playground--memory-spy/",
+  "hn_score": 98,
+  "hn_comments": 5,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36073785",
+  "title": "New playground: memory spy",
+  "text": "New playground: memory spy\n\nHello! Today we’re releasing a new playground called “memory spy”. It lets you run C programs and see how their variables are represented in memory. It’s designed to be accessible to folks who don’t know C – it comes with bunch of extremely simple example C programs that you can poke at. Here’s the link:\n\nThis is a companion to the “how integers and floats work” zine we’ve been working on, so the goal is mostly to look at how number types (integers and floats) are represented.\n\nHow computers actually represent variables can seem kind of abstract, so I wanted to make it easy for folks to see how a real computer actually represents variables in memory.\n\nwhy is it useful to look at C?\n\nYou might be wondering – I don’t write C! Why should I care how C programs represent variables in memory?\n\nIn this playground I’m mostly interested in showing people how integers and floats are represented. And low-level languages generally all represent integers and floats in the same way – a 32-bit unsigned int is going to be the same in C, C++, Rust, Go, Swift, etc. The exact name of the type is different, but the representation is the same.\n\nIn higher-level languages like Python it’s a little different, but under the hood a float in Python contains a C double , so the C representation is still pretty relevant.\n\nyou don’t have to know C\n\nIt uses C because C is the language where it’s the most straightforward to map between “the code in your program” and “what’s in your computer’s memory”.\n\nBut if you’re not comfortable with C, this playground is still for you! We put together a bunch of example programs where you can run them and look at each variable’s value.\n\nNone of the example programs use any fancy features of C – a lot of the code is extremely simple, like char byte = 'a'; . So you should be mostly able to understand what’s going on even if you don’t know C at all.\n\nBehind the scenes, there’s a server that:\n\ncompiles the program with clang\n\nruns the program with the C debugger lldb (using a Python lldb script)\n\nreturns a JSON file with the values of the variable on every line, as an array of bytes\n\nThen the frontend formats the array of bytes so you can look at it. The display logic isn’t very fancy – ultimately it’s a pretty thin wrapper around lldb.\n\nThe two main limitations I can think of right now are:\n\nthere’s no support for loops (it’ll run them, but it’ll only tell you the value of the variable the first time through the loop)\n\nit only supports defining one variable per line\n\nThere are probably more, it’s a very simple project.\n\nPython Tutor by Philip Guo was a huge inspiration. It has a different focus – it also lets you step through programs in a debugger, but it’s more focused on helping the user build a mental model for how variables and control flow work.\n\nwhat about security?\n\nIn general my approach to running arbitrary untrusted code is 20% sandboxing and 80% making sure that it’s an extremely low value attack target so it’s not worth trying to break in.\n\nPrograms are terminated after 1 second of runtime, they run in a container with no network access, and the machine they’re running on has no sensitive data on it and a very small CPU.\n\nsome notes on the tech stack\n\nThe backend is in Go, plus a Python script to script the interactions with lldb. (here’s the source for the lldb script and the source for the Go server right now ). I’m using bubblewrap to sandbox lldb.\n\nAs always the frontend is using Vue. You can see the frontend source with “view source” if you want.\n\nThe main fancy thing that happens on the frontend is that I use tree sitter to figure out which lines of the code have variables defined on them.\n\nAs usual these days, I built this project with Marie Claire LeBlanc Flanagan . I think the design decision I’m the happiest with is how we handled navigating the program you’re running. Instead of using next/previous arrows to step through the code one line at a time, you can just click on a line to view its variables.\n\nThis “click on a line” design wouldn’t make sense in a normal debugger context because usually you have loops and a line might be run more than once. But our focus here isn’t on control flow, and none of the example programs have loops.\n\nThe other thing I’m happy with is the decision to use regular links like ( <a href=\"#example=hexadecimal\"> ) for all the navigation. There’s an onhashchange Javascript event that takes care of making sure we update the page to match the new URL.\n\nI think there were more design struggles but I forget what they were right now.\n\nHere’s the link again:\n\nLet me know on Twitter or Mastodon if you notice any problems.\n\nIntroducing \"Implement DNS in a Weekend\" Some blogging myths",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4744,
+    "paragraph_count": 36
+  },
+  "content_hash": "b571c05c0445dd8bf75eccd54e89e150bfd26772",
+  "fetched_at": "2026-02-12T03:21:22+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

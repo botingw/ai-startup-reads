@@ -1,0 +1,30 @@
+{
+  "id": "a95967ce85736e1c",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 43462317,
+  "story_title": "DeepSeek releases their latest DeepSeek v3 model, now featuring an MIT license",
+  "story_date": "2025-03-24",
+  "story_timestamp": 1742816501,
+  "story_url": "https://simonwillison.net/2025/Mar/24/deepseek",
+  "final_url": "https://simonwillison.net/2025/Mar/24/deepseek/",
+  "hn_score": 34,
+  "hn_comments": 1,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43462317",
+  "title": "deepseek-ai/DeepSeek-V3-0324",
+  "text": "Simon Willison’s Weblog\n\ndeepseek-ai/DeepSeek-V3-0324 . Chinese AI lab DeepSeek just released the latest version of their enormous DeepSeek v3 model, baking the release date into the name DeepSeek-V3-0324 .\n\nThe license is MIT (that's new - previous DeepSeek v3 had a custom license), the README is empty and the release adds up a to a total of 641 GB of files, mostly of the form model-00035-of-000163.safetensors .\n\nThe model only came out a few hours ago and MLX developer Awni Hannun already has it running at >20 tokens/second on a 512GB M3 Ultra Mac Studio ($9,499 of ostensibly consumer-grade hardware) via mlx-lm and this mlx-community/DeepSeek-V3-0324-4bit 4bit quantization, which reduces the on-disk size to 352 GB.\n\nI think that means if you have that machine you can run it with my llm-mlx plugin like this, but I've not tried myself!\n\nllm mlx download-model mlx-community/DeepSeek-V3-0324-4bit llm chat -m mlx-community/DeepSeek-V3-0324-4bit\n\nThe new model is also listed on OpenRouter . You can try a chat at openrouter.ai/chat?models=deepseek/deepseek-chat-v3-0324:free .\n\nHere's what the chat interface gave me for \"Generate an SVG of a pelican riding a bicycle\":\n\nI have two API keys with OpenRouter - one of them worked with the model, the other gave me a No endpoints found matching your data policy error - I think because I had a setting on that key disallowing models from training on my activity. The key that worked was a free key with no attached billing credentials.\n\nFor my working API key the llm-openrouter plugin let me run a prompt like this:\n\nllm install llm-openrouter llm keys set openrouter # Paste key here llm -m openrouter/deepseek/deepseek-chat-v3-0324:free \"best fact about a pelican\"\n\nHere's that \"best fact\" - the terminal output included Markdown and an emoji combo, here that's rendered.\n\nOne of the most fascinating facts about pelicans is their unique throat pouch , called a gular sac , which can hold up to 3 gallons (11 liters) of water —three times more than their stomach! Here’s why it’s amazing: - Fishing Tool : They use it like a net to scoop up fish, then drain the water before swallowing. - Cooling Mechanism : On hot days, pelicans flutter the pouch to stay cool by evaporating water. - Built-in \"Shopping Cart\" : Some species even use it to carry food back to their chicks. Bonus fact: Pelicans often fish cooperatively , herding fish into shallow water for an easy catch. Would you like more cool pelican facts? 🐦🌊\n\nIn putting this post together I got Claude to build me this new tool for finding the total on-disk size of a Hugging Face repository, which is available in their API but not currently displayed on their website.\n\nUpdate : Here's a notable independent benchmark from Paul Gauthier :\n\nDeepSeek's new V3 scored 55% on aider's polyglot benchmark , significantly improving over the prior version. It's the #2 non-thinking/reasoning model, behind only Sonnet 3.7. V3 is competitive with thinking models like R1 & o3-mini.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3407,
+    "paragraph_count": 21
+  },
+  "content_hash": "17167c9ece6d945ac03899472750b61209cef00e",
+  "fetched_at": "2026-02-12T03:18:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

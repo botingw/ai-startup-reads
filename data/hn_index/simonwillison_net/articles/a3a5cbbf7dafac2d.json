@@ -1,0 +1,30 @@
+{
+  "id": "a3a5cbbf7dafac2d",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 43378001,
+  "story_title": "Mlx-community/OLMo-2-0325-32B-Instruct-4bit",
+  "story_date": "2025-03-16",
+  "story_timestamp": 1742106812,
+  "story_url": "https://simonwillison.net/2025/Mar/16/olmo2",
+  "final_url": "https://simonwillison.net/2025/Mar/16/olmo2/",
+  "hn_score": 64,
+  "hn_comments": 23,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43378001",
+  "title": "mlx-community/OLMo-2-0325-32B-Instruct-4bit",
+  "text": "Simon Willison’s Weblog\n\nmlx-community/OLMo-2-0325-32B-Instruct-4bit ( via ) OLMo 2 32B claims to be \"the first fully-open model (all data, code, weights, and details are freely available) to outperform GPT3.5-Turbo and GPT-4o mini\". Thanks to the MLX project here's a recipe that worked for me to run it on my Mac, via my llm-mlx plugin.\n\nTo install the model:\n\nllm install llm-mlx llm mlx download-model mlx-community/OLMo-2-0325-32B-Instruct-4bit\n\nThat downloads 17GB to ~/.cache/huggingface/hub/models--mlx-community--OLMo-2-0325-32B-Instruct-4bit .\n\nTo start an interactive chat with OLMo 2:\n\nllm chat -m mlx-community/OLMo-2-0325-32B-Instruct-4bit\n\nllm -m mlx-community/OLMo-2-0325-32B-Instruct-4bit 'Generate an SVG of a pelican riding a bicycle' -o unlimited 1\n\nThe -o unlimited 1 removes the cap on the number of output tokens - the default for llm-mlx is 1024 which isn't enough to attempt to draw a pelican.\n\nThe pelican it drew is refreshingly abstract:\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1379,
+    "paragraph_count": 15
+  },
+  "content_hash": "01c5774c69f8f2a844e3126634d5a79a611a86bc",
+  "fetched_at": "2026-02-12T03:18:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

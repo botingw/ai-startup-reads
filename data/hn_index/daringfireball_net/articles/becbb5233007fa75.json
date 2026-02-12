@@ -1,0 +1,30 @@
+{
+  "id": "becbb5233007fa75",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 24751538,
+  "story_title": "Gruber on ‘10 Principles for the Microsoft Store on Windows’",
+  "story_date": "2020-10-12",
+  "story_timestamp": 1602464654,
+  "story_url": "https://daringfireball.net/2020/10/microsoft_principles_translation",
+  "final_url": "https://daringfireball.net/2020/10/microsoft_principles_translation",
+  "hn_score": 33,
+  "hn_comments": 5,
+  "hn_item_url": "https://news.ycombinator.com/item?id=24751538",
+  "title": "Translation From Adorable Bullshit to English of Microsoft’s ‘10 Principles for the Microsoft Store on Windows’",
+  "text": "Translation From Adorable Bullshit to English of Microsoft’s ‘10 Principles for the Microsoft Store on Windows’\n\nRima Alaily, Microsoft vice president and deputy general counsel, announcing the company’s 10 principles for the Microsoft Store on Windows :\n\nWe and others have raised questions and, at times, expressed concerns about app stores on other digital platforms. However, we recognize that we should practice what we preach. So, today, we are adopting 10 principles — building on the ideas and work of the Coalition for App Fairness (CAF) — to promote choice, ensure fairness and promote innovation on Windows 10, our most popular platform, and our own Microsoft Store on Windows 10.\n\n1. Developers will have the freedom to choose whether to distribute their apps for Windows through our app store. We will not block competing app stores on Windows.\n\nWindows will continue to work as Windows always has.\n\n2. We will not block an app from Windows based on a developer’s business model or how it delivers content and services, including whether content is installed on a device or streamed from the cloud.\n\nWe would sure like to get our Xbox Game Pass streaming games into a single app on iOS.\n\nWe will not block an app from Windows based on a developer’s choice of which payment system to use for processing purchases made in its app.\n\nWe would sure like to drop Apple’s in-app payments from our Office apps for iOS. Can you even fucking believe we have to cut them in on these subscriptions?\n\n[ Principles 4–10. ]\n\nWe also operate a store on the Xbox console. It’s reasonable to ask why we are not also applying these principles to that Xbox store today.\n\nWe’re really in a pickle explaining this one.\n\nGame consoles are specialized devices optimized for a particular use.\n\nGame consoles are general purpose computers limited to particular uses by the platform owners.\n\nThough well-loved by their fans, they are vastly outnumbered in the marketplace by PCs and phones.\n\nWe sure wish our attempts at a phone platform had taken off.\n\nAnd the business model for game consoles is very different to the ecosystem around PCs or phones. Console makers such as Microsoft invest significantly in developing dedicated console hardware but sell them below cost or at very low margins to create a market that game developers and publishers can benefit from.\n\nGame consoles are different because we own a successful game console platform.\n\nGiven these fundamental differences in the significance of the platform and the business model, we have more work to do to establish the right set of principles for game consoles.\n\nWe’re not changing anything about Xbox.\n\nWe think it is important to have a public discussion about how to fairly balance the interests of software developers and platform owners and the best path forward for app stores on our most popular platforms.\n\nWe know it’s a long shot but we’re hoping to rally public opinion to demand that Apple run iOS like a PC platform.\n\nApps play an important role in the daily lives of billions of consumers and help to enable the modern digital economy for millions of businesses.\n\nThere’s a lot of money at stake here and we really blew it with our attempts at a phone platform.\n\nWe know that regulators and policymakers are reviewing these issues and considering legal reforms to promote competition and innovation in digital markets. We think the CAF principles, and our implementation of them, can serve as productive examples. Applying these principles to the Microsoft Store on Windows 10 is a first step and we look forward to feedback from developers and the broader community.\n\nNothing is changing on Windows, which remains every bit as open as it always has been. Nothing is changing on Xbox, which remains every bit as closed as it always has been (which is actually quite a bit more closed than even iOS). But we’re sure hoping government regulators will force Apple to open up iOS and treat it more like a PC platform where third-party developers are free to do what they want, because we know Apple won’t do it of their own volition because we wouldn’t either if we were them.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4215,
+    "paragraph_count": 27
+  },
+  "content_hash": "1d3dd79c5b81b0a09c0162cba97f092139f79257",
+  "fetched_at": "2026-02-12T03:27:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

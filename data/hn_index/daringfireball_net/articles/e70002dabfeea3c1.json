@@ -1,0 +1,30 @@
+{
+  "id": "e70002dabfeea3c1",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 45943912,
+  "story_title": "Meta Replaced the Native WhatsApp for Windows 11 with a Shitty Web App",
+  "story_date": "2025-11-16",
+  "story_timestamp": 1763269004,
+  "story_url": "https://daringfireball.net/2025/11/meta_whatsapp_windows_shitty_web_app",
+  "final_url": "https://daringfireball.net/2025/11/meta_whatsapp_windows_shitty_web_app",
+  "hn_score": 26,
+  "hn_comments": 18,
+  "hn_item_url": "https://news.ycombinator.com/item?id=45943912",
+  "title": "Meta Replaced the Native Windows WhatsApp App With a Shitty Web App",
+  "text": "Meta Replaced the Native Windows WhatsApp App With a Shitty Web App\n\nMayank Parmar, writing for Windows Latest :\n\nWhatsApp on Windows 11 has just got a “major” upgrade, and you’re probably going to hate it because it simply loads web.whatsapp.com in a WebView2 container. This means WhatsApp on Windows 11 is cooked, and it’s back to being absolute garbage in terms of performance. WhatsApp is one of those Windows apps that went from being a web wrapper to a native app and then back to the web again after all these years of investment. WhatsApp for Windows was originally an Electron app, and it was eventually replaced with UWP after years of investment. Four years later, WhatsApp is going back to WebView2, abandoning the original WinUI/UWP native idea. [...] An app can use a lot of memory, and it does not necessarily mean it’s a performance nightmare, but the issue with the new WhatsApp is that it feels sluggish. You’re going to notice sluggish performance, long loading time, and other performance issues when browsing different conversations. We also noticed that it does not work well with Windows notifications. It also struggles with Windows 11’s Do Not Disturb mode or Active Hours. And there are delayed notifications problems as well.\n\nI found this post interesting on a few fronts.\n\nFirst, from the perspective of Meta. They replaced a shitty web app wrapper for Windows with a modern native Windows app, one that seemingly pleased Windows aficionados like Parmar. And now they’ve thrown that app away, going back to what that native app replaced four years ago: a web app wrapper that is bloated, slow, and unsurprisingly has poor support for native Windows features. It’s bad enough that so many large companies never even bother creating native apps, but it feels even worse to see a good native app abandoned.\n\nSecond, it’s interesting reading Parmar’s list of gripes about the new web-app-wrapper WhatsApp app. All his gripes have merit, but it struck me that none of them are about the UI. Maybe the web app’s UI is actually fine? I have no idea. But I suspect it’s more that the Windows nerd mindset has UI design quality and adherence to recommended platform idioms way down on their list of priorities. That’s why they’re Windows users, not Mac users.\n\nLastly, I wonder if this bodes poorly for the future of the current WhatsApp app for MacOS , a native app written using Mac Catalyst , Apple’s framework for porting iOS UIKit apps to the Mac. Like most Catalyst apps, WhatsApp for Mac isn’t a good Mac app. It doesn’t support the Services menu at all. It doesn’t let you open chats into standalone windows, or open more than one chat window. It opens its Settings right in its one main window. The whole “there’s only one window, and everything is in that one window” design is very iOS. The menu bar is a HIG prescriptivist’s nightmare. All the multi-word menu commands are in Sentence case rather than Title Case (except, of course, for the menu commands that come “free” with Catalyst — how do the developers of the app not notice this?), and the menu title order goes: File, Chat, Edit, Call, View, Window, Help (obviously it should be File, Edit, View, Chat, Call, Window, Help). Has there ever once, in 41 years, been a good Mac app that puts a menu between “File” and “Edit”?\n\nBut, still, WhatsApp for Mac is a better Mac app than any Electron app I’ve ever used . Examining it now, it seems lightweight on both CPU usage and memory. It feels a bit better to me than either Signal or Beeper, both of which are developed using Electron, and both of which consume more RAM than WhatsApp. To name just one obvious nicety: when you send a new message in an older chat in WhatsApp, that chat animates as it moves to the top of the list of chats. It slides up, and other chats slide down as they re-sort. In the Signal and Beeper apps for Mac, an updated chat just zaps to the top of the chat list, with no animation at all. Gross.\n\nThe question is, did Meta scrap its native Windows app because they don’t care that much about Windows in particular? Or because they don’t care that much about native desktop apps, period — and a crude web app wrapper is coming to Mac next? WhatsApp for Mac is currently the top-ranked free app in the Mac App Store — but it’s also the top-ranked free Windows app in the Microsoft Store . Meta did just ship a native Apple Watch app for WhatsApp, but if you want an app for WatchOS, it has to be native. You can’t ship a web app wrapper like an Electron app there.\n\nPersonally, I won’t care too much if Meta shitcans the WhatsApp Mac app, because I barely use WhatsApp. But outside America, WhatsApp is the dominant messaging platform in much (most?) of the world. I’d be worried if I were a Mac user who uses WhatsApp heavily.\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4869,
+    "paragraph_count": 11
+  },
+  "content_hash": "d18f21d0c92bb3b53c355e316959e216fbd8344e",
+  "fetched_at": "2026-02-12T03:27:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

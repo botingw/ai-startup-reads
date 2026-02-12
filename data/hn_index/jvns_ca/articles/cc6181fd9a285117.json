@@ -1,0 +1,30 @@
+{
+  "id": "cc6181fd9a285117",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 36475974,
+  "story_title": "New zine: How integers and floats work",
+  "story_date": "2023-06-26",
+  "story_timestamp": 1687742052,
+  "story_url": "https://jvns.ca/blog/2023/06/23/new-zine--how-integers-and-floats-work",
+  "final_url": "https://jvns.ca/blog/2023/06/23/new-zine--how-integers-and-floats-work/",
+  "hn_score": 153,
+  "hn_comments": 102,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36475974",
+  "title": "New zine: How Integers and Floats Work",
+  "text": "New zine: How Integers and Floats Work\n\nHello! On Wednesday, we released a new zine: How Integers and Floats Work !\n\nYou can get it for $12 here: https://wizardzines.com/zines/integers-floats , or get an 13-pack of all my zines here .\n\nthe table of contents\n\nHere’s the table of contents!\n\nNow let’s talk about some of the motivations for writing this zine!\n\nmotivation 1: demystify binary\n\nI wrote this zine because I used to find binary data really impenetrable. There are all these 0s and 1s! What does it mean?\n\nBut if you look at any binary file format, most of it is integers! For example, if you look at the DNS parsing in Implement DNS in a Weekend , it’s all about encoding and decoding a bunch of integers (plus some ASCII strings, which arguably are also arrays of integers).\n\nSo I think that learning how integers work in depth is a really nice way to get started with understanding binary file formats. The zine also talks about some other tricks for encoding binary data into integers with binary operations and bit flags.\n\nmotivation 2: explain floating point\n\nThe second motivation was to explain floating point. Floating point is pretty weird! (see examples of floating point problems for a very long list)\n\nAnd almost all explanations of floating point I’ve read have been really math and notation heavy in a way that I find pretty unpleasant and confusing, even though I love math more than most people (I did a pure math degree) and am pretty good at it.\n\nWe spent weeks working on a clearer explanation of floating point with minimal math jargon and lots of pictures and I think we got there. Here’s one example page, on the floating point number line:\n\nit comes with a playground: memory spy!\n\nOne of my favourite ways to learn about how my computer represents things in memory has been to use a debugger to look at the memory of a real program.\n\nBut C debuggers like gdb are pretty hard to use at first! So Marie and I made a playground called Memory Spy . It runs a C debugger behind the scenes, but it provides a much simpler interface – there are a bunch of very simple example C programs, and you can just click on each line to view how the variable on that line is represented in memory.\n\nHere’s a screenshot:\n\nMemory Spy is inspired by Philip Guo’s great Python Tutor .\n\nfloat.exposed is great\n\nWhen doing demos and research for this zine, I found myself reaching for float.exposed a lot to show how numbers are encoded in floating point. It’s by Bartosz Ciechanowski , who has tons of other great visualizations on his site.\n\nI loved it so much that I made a clone called integer.exposed for integers (with permission), so that people could look at integers in a similar way.\n\nsome blog posts I wrote along the way\n\nHere are a few blog posts I wrote while thinking about how to write this zine:\n\nexamples of floating point problems\n\nexamples of problems with integers\n\nsome possible reasons for 8-bit bytes\n\nyou can get a print copy shipped to you!\n\nThere’s always been the option to print the zines yourself on your home printer.\n\nBut this time there’s a new option too: you can get a print copy shipped to you! (just click on the “print version” link on this page )\n\nThe only caveat is print orders will ship in August – I need to wait for orders to come in to get an idea of how many I should print before sending it to the printer.\n\npeople who helped with this zine\n\nI don’t make these zines by myself!\n\nI worked with Marie LeBlanc Flanagan every morning for 5 months to clarify explanations and build memory spy .\n\nThe cover is by Vladimir Kašiković, Gersande La Flèche did copy editing, Dolly Lanuza did editing, another friend did technical review.\n\nStefan Karpinski gave a talk 10 years ago at the Recurse Center (I even blogged about it at the time ) which was the first explanation of floating point that ever made any sense to me. He also explained how signed integers work to me in a Mastodon post a few months ago, when I was in the middle of writing the zine.\n\nAnd finally, I want to thank all the beta readers – 60 of you read the zine and left comments about what was confusing, what was working, and ideas for how to make it better. It made the end product so much better.\n\nAs always: if you’ve bought zines in the past, thank you for all your support over the years. I couldn’t do this without you.\n\nSome blogging myths Open sourcing the nginx playground",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4402,
+    "paragraph_count": 39
+  },
+  "content_hash": "48cd1932d264bc20def98132948c14b963fc53ad",
+  "fetched_at": "2026-02-12T03:21:14+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

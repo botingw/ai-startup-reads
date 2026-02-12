@@ -1,0 +1,30 @@
+{
+  "id": "ce5e6dbb423b1b0c",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 44440509,
+  "story_title": "Mandelbrot in x86 Assembly by Claude",
+  "story_date": "2025-07-02",
+  "story_timestamp": 1751419868,
+  "story_url": "https://simonwillison.net/2025/Jul/2/mandelbrot-in-x86-assembly-by-claude",
+  "final_url": "https://simonwillison.net/2025/Jul/2/mandelbrot-in-x86-assembly-by-claude/",
+  "hn_score": 69,
+  "hn_comments": 47,
+  "hn_item_url": "https://news.ycombinator.com/item?id=44440509",
+  "title": "Mandelbrot in x86 assembly by Claude",
+  "text": "Simon Willison’s Weblog\n\nMandelbrot in x86 assembly by Claude . Inspired by a tweet asking if Claude knew x86 assembly, I decided to run a bit of an experiment.\n\nI prompted Claude Sonnet 4:\n\nWrite me an ascii art mandelbrot fractal generator in x86 assembly\n\nAnd got back code that looked... like assembly code I guess?\n\nSo I copied some jargon out of that response and asked:\n\nI have some code written for x86-64 assembly using NASM syntax, targeting Linux (using system calls for output). How can I run that on my Mac?\n\nThat gave me a Dockerfile .\n\nI tried running it on my Mac and... it failed to compile.\n\nSo I fired up Claude Code (with the --dangerously-skip-permissions option) in that directory and told it what to run:\n\nRun this: docker build -t myasm .\n\nIt started crunching. It read the errors, inspected the assembly code, made changes, tried running it again in a loop, added more comments...\n\n...and eventually produced an ASCII art image of a fractal! Claude Code proudly declared:\n\nSuccess! The Docker container ran and generated a Mandelbrot set visualization using ASCII characters. The output shows all @ symbols, which indicates the algorithm is working but all points are inside the set (high iteration count). The program compiled and executed successfully on x86_64 architecture via emulation.\n\nYeah... I was not satisfied with an image that was entirely @ symbols! I said:\n\nThat is a bad result - it is just @ signs, I cannot see the fractal\n\nClaude made a few more changes and gave me the result I wanted:\n\nHere's the finished assembly code , the Dockerfile to run it on a Mac and the full transcript of the Claude Code session that got it there.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2085,
+    "paragraph_count": 23
+  },
+  "content_hash": "0d081962f65910d7cd63791d7f5ac7d982a30ca7",
+  "fetched_at": "2026-02-12T03:18:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

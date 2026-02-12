@@ -115,6 +115,13 @@ def write_json(path: Path, obj: object) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def write_jsonl(path: Path, rows: Iterable[Dict[str, object]]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8") as f:
+        for row in rows:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
 def read_jsonl(path: Path) -> List[Dict[str, object]]:
     rows: List[Dict[str, object]] = []
     if not path.exists():
@@ -133,7 +140,9 @@ def read_jsonl(path: Path) -> List[Dict[str, object]]:
     return rows
 
 
-def fetch_html(url: str, timeout: int, user_agent: str) -> tuple[bool, str, int, str, str]:
+def fetch_html(
+    url: str, timeout: int, user_agent: str
+) -> tuple[bool, str, int, str, str, str, str]:
     req = urllib.request.Request(
         url,
         headers={
@@ -148,15 +157,35 @@ def fetch_html(url: str, timeout: int, user_agent: str) -> tuple[bool, str, int,
             charset = resp.headers.get_content_charset() or "utf-8"
             text = resp.read().decode(charset, errors="replace")
             final_url = resp.geturl()
-        return True, final_url, status, ctype, text
+        return True, final_url, status, ctype, text, "", ""
     except urllib.error.HTTPError as exc:
         try:
             body = exc.read().decode("utf-8", errors="replace")
         except Exception:
             body = ""
-        return False, url, int(exc.code), "", body
+        return False, url, int(exc.code), "", body, "HTTPError", repr(exc)
+    except urllib.error.URLError as exc:
+        return False, url, 0, "", "", "URLError", repr(exc)
     except Exception:
-        return False, url, 0, "", ""
+        return False, url, 0, "", "", "Exception", "unknown_error"
+
+
+def classify_fetch_error(error_type: str, error_detail: str, status: int) -> str:
+    if status >= 400:
+        return "http_error"
+    detail = (error_detail or "").lower()
+    etype = (error_type or "").lower()
+    if "gaierror" in detail or "nodename nor servname" in detail or "name or service not known" in detail:
+        return "dns_error"
+    if "timed out" in detail or "timeout" in detail:
+        return "timeout"
+    if "ssl" in detail or "certificate" in detail or "tls" in detail:
+        return "tls_error"
+    if etype == "urlerror":
+        return "url_error_other"
+    if etype:
+        return etype
+    return "unknown"
 
 
 def clean_fragment(fragment: str) -> str:
@@ -239,8 +268,15 @@ def extract_content(html_text: str) -> Dict[str, object]:
     blocks = scoped if sum(len(b) for b in scoped) >= 700 else extract_text_blocks(cleaned)
 
     if blocks:
-        text = "\n\n".join(blocks).strip()
-        parser = "generic_blocks"
+        block_text = "\n\n".join(blocks).strip()
+        # Some legacy templates produce a few short header fragments in <p>/<h*> tags
+        # while the real article text is mostly in table cells. Fall back when too short.
+        if len(block_text) >= 400:
+            text = block_text
+            parser = "generic_blocks"
+        else:
+            text = minimal_extract(cleaned)
+            parser = "minimal_fallback_short_blocks"
     else:
         text = minimal_extract(cleaned)
         parser = "minimal_fallback"
@@ -352,6 +388,8 @@ def main(argv: List[str]) -> int:
         articles_dir = domain_dir / "articles"
         raw_dir = domain_dir / "raw"
         mapping_path = domain_dir / "article_index.json"
+        failures_path = domain_dir / "article_failures.jsonl"
+        failures_summary_path = domain_dir / "article_failures_summary.json"
 
         stories = read_jsonl(index_path)
         if not stories:
@@ -393,36 +431,145 @@ def main(argv: List[str]) -> int:
         fetch_fail = 0
         extract_fail = 0
         skipped_existing = 0
+        skipped_duplicate = 0
+        failure_records: List[Dict[str, object]] = []
+        failure_reason_counts: Dict[str, int] = {}
+        fetch_error_counts: Dict[str, int] = {}
 
         for story in stories:
             story_url = normalize_url(str(story.get("story_url") or "").strip())
             if not story_url:
+                reason = "missing_story_url"
+                failure_records.append(
+                    {
+                        "domain": domain,
+                        "story_id": story.get("story_id"),
+                        "story_title": story.get("story_title"),
+                        "story_url": story.get("story_url"),
+                        "hn_score": story.get("hn_score"),
+                        "hn_comments": story.get("hn_comments"),
+                        "hn_item_url": story.get("hn_item_url"),
+                        "reason": reason,
+                    }
+                )
+                failure_reason_counts[reason] = failure_reason_counts.get(reason, 0) + 1
                 continue
 
             if (not args.refresh_existing) and story_url in known_urls:
                 skipped_existing += 1
+                reason = "skipped_existing_url"
+                failure_records.append(
+                    {
+                        "domain": domain,
+                        "story_id": story.get("story_id"),
+                        "story_title": story.get("story_title"),
+                        "story_url": story_url,
+                        "hn_score": story.get("hn_score"),
+                        "hn_comments": story.get("hn_comments"),
+                        "hn_item_url": story.get("hn_item_url"),
+                        "reason": reason,
+                    }
+                )
+                failure_reason_counts[reason] = failure_reason_counts.get(reason, 0) + 1
                 continue
 
-            ok, final_url, status, ctype, html_text = fetch_html(
+            ok, final_url, status, ctype, html_text, error_type, error_detail = fetch_html(
                 story_url,
                 timeout=args.request_timeout,
                 user_agent=args.user_agent,
             )
             if not ok:
                 fetch_fail += 1
+                reason = "fetch_failed"
+                err_class = classify_fetch_error(error_type, error_detail, status)
+                failure_records.append(
+                    {
+                        "domain": domain,
+                        "story_id": story.get("story_id"),
+                        "story_title": story.get("story_title"),
+                        "story_url": story_url,
+                        "hn_score": story.get("hn_score"),
+                        "hn_comments": story.get("hn_comments"),
+                        "hn_item_url": story.get("hn_item_url"),
+                        "http_status": status,
+                        "content_type": ctype,
+                        "fetch_error_type": error_type,
+                        "fetch_error_detail": error_detail,
+                        "fetch_error_classification": err_class,
+                        "reason": reason,
+                    }
+                )
+                failure_reason_counts[reason] = failure_reason_counts.get(reason, 0) + 1
+                fetch_error_counts[err_class] = fetch_error_counts.get(err_class, 0) + 1
                 continue
             if "html" not in ctype.lower():
                 fetch_fail += 1
+                reason = "non_html_content_type"
+                failure_records.append(
+                    {
+                        "domain": domain,
+                        "story_id": story.get("story_id"),
+                        "story_title": story.get("story_title"),
+                        "story_url": story_url,
+                        "final_url": final_url,
+                        "hn_score": story.get("hn_score"),
+                        "hn_comments": story.get("hn_comments"),
+                        "hn_item_url": story.get("hn_item_url"),
+                        "http_status": status,
+                        "content_type": ctype,
+                        "reason": reason,
+                    }
+                )
+                failure_reason_counts[reason] = failure_reason_counts.get(reason, 0) + 1
                 continue
 
             extracted = extract_content(html_text)
             text = str(extracted["text"])
             if len(text) < args.min_article_chars:
                 extract_fail += 1
+                reason = "text_too_short"
+                failure_records.append(
+                    {
+                        "domain": domain,
+                        "story_id": story.get("story_id"),
+                        "story_title": story.get("story_title"),
+                        "story_url": story_url,
+                        "final_url": final_url,
+                        "hn_score": story.get("hn_score"),
+                        "hn_comments": story.get("hn_comments"),
+                        "hn_item_url": story.get("hn_item_url"),
+                        "http_status": status,
+                        "content_type": ctype,
+                        "parser": extracted.get("parser"),
+                        "extracted_char_count": len(text),
+                        "reason": reason,
+                    }
+                )
+                failure_reason_counts[reason] = failure_reason_counts.get(reason, 0) + 1
                 continue
 
             content_hash = hashlib.sha1(text.encode("utf-8")).hexdigest()
             if content_hash in known_hashes:
+                skipped_duplicate += 1
+                reason = "duplicate_content_hash"
+                failure_records.append(
+                    {
+                        "domain": domain,
+                        "story_id": story.get("story_id"),
+                        "story_title": story.get("story_title"),
+                        "story_url": story_url,
+                        "final_url": final_url,
+                        "hn_score": story.get("hn_score"),
+                        "hn_comments": story.get("hn_comments"),
+                        "hn_item_url": story.get("hn_item_url"),
+                        "http_status": status,
+                        "content_type": ctype,
+                        "parser": extracted.get("parser"),
+                        "extracted_char_count": len(text),
+                        "reason": reason,
+                    }
+                )
+                failure_reason_counts[reason] = failure_reason_counts.get(reason, 0) + 1
                 continue
 
             article_id = hashlib.sha1(story_url.encode("utf-8")).hexdigest()[:16]
@@ -468,6 +615,8 @@ def main(argv: List[str]) -> int:
             if args.sleep_seconds > 0:
                 time.sleep(args.sleep_seconds)
 
+        saved_total = len(known_urls)
+
         write_json(
             mapping_path,
             {
@@ -477,21 +626,48 @@ def main(argv: List[str]) -> int:
                 "content_hashes": sorted(known_hashes),
             },
         )
+        write_jsonl(failures_path, failure_records)
+        write_json(
+            failures_summary_path,
+            {
+                "domain": domain,
+                "rank": rank,
+                "stories_available": len(stories),
+                "saved_articles_new": saved,
+                "saved_articles_total": saved_total,
+                "saved_articles": saved,
+                "fetch_failures": fetch_fail,
+                "extract_failures": extract_fail,
+                "skipped_existing": skipped_existing,
+                "skipped_duplicate_content": skipped_duplicate,
+                "total_unstored": len(failure_records),
+                "reason_counts": failure_reason_counts,
+                "fetch_error_counts": fetch_error_counts,
+                "updated_at": utc_now_iso(),
+            },
+        )
 
         state_domains[slug] = {
             "domain": domain,
             "rank": rank,
             "last_run": utc_now_iso(),
             "stories_available": len(stories),
+            "saved_articles_new": saved,
+            "saved_articles_total": saved_total,
             "saved_articles": saved,
             "fetch_failures": fetch_fail,
             "extract_failures": extract_fail,
             "skipped_existing": skipped_existing,
+            "skipped_duplicate_content": skipped_duplicate,
+            "unstored_total": len(failure_records),
+            "unstored_reason_counts": failure_reason_counts,
+            "fetch_error_counts": fetch_error_counts,
         }
 
         print(
             f"[{rank:>3}] {domain:<35} available={len(stories):<4} "
-            f"saved={saved:<4} skipped={skipped_existing:<4} failures={fetch_fail + extract_fail}"
+            f"saved={saved:<4} skipped={skipped_existing:<4} dup={skipped_duplicate:<4} "
+            f"failures={fetch_fail + extract_fail}"
         )
 
         run_results.append(
@@ -499,10 +675,16 @@ def main(argv: List[str]) -> int:
                 "domain": domain,
                 "rank": rank,
                 "stories_available": len(stories),
+                "saved_articles_new": saved,
+                "saved_articles_total": saved_total,
                 "saved_articles": saved,
                 "fetch_failures": fetch_fail,
                 "extract_failures": extract_fail,
                 "skipped_existing": skipped_existing,
+                "skipped_duplicate_content": skipped_duplicate,
+                "unstored_total": len(failure_records),
+                "unstored_reason_counts": failure_reason_counts,
+                "fetch_error_counts": fetch_error_counts,
             }
         )
 
@@ -515,6 +697,10 @@ def main(argv: List[str]) -> int:
         "fetch_failures": sum(int(r.get("fetch_failures", 0) or 0) for r in run_results),
         "extract_failures": sum(int(r.get("extract_failures", 0) or 0) for r in run_results),
         "skipped_existing": sum(int(r.get("skipped_existing", 0) or 0) for r in run_results),
+        "skipped_duplicate_content": sum(
+            int(r.get("skipped_duplicate_content", 0) or 0) for r in run_results
+        ),
+        "unstored_total": sum(int(r.get("unstored_total", 0) or 0) for r in run_results),
     }
 
     run_log = {

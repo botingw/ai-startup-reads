@@ -1,0 +1,30 @@
+{
+  "id": "5c30546461128d00",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41676659,
+  "story_title": "Nanodjango",
+  "story_date": "2024-09-27",
+  "story_timestamp": 1727466645,
+  "story_url": "https://simonwillison.net/2024/Sep/24/nanodjango",
+  "final_url": "https://simonwillison.net/2024/Sep/24/nanodjango/",
+  "hn_score": 32,
+  "hn_comments": 3,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41676659",
+  "title": "nanodjango",
+  "text": "Simon Willison’s Weblog\n\nnanodjango . Richard Terry demonstrated this in a lightning talk at DjangoCon US today. It's the latest in a long line of attempts to get Django to work with a single file (I had a go at this problem 15 years ago with djng ) but this one is really compelling.\n\nI tried nanodjango out just now and it works exactly as advertised. First install it like this:\n\npip install nanodjango\n\nCreate a counter.py file:\n\nfrom django . db import models from nanodjango import Django app = Django () @ app . admin # Registers with the Django admin class CountLog ( models . Model ): timestamp = models . DateTimeField ( auto_now_add = True ) @ app . route ( \"/\" ) def count ( request ): CountLog . objects . create () return f\"<p>Number of page loads: { CountLog . objects . count () } </p>\"\n\nThen run it like this (it will run migrations and create a superuser as part of that first run):\n\nnanodjango run counter.py\n\nThat's it! This gave me a fully configured Django application with models, migrations, the Django Admin configured and a bunch of other goodies such as Django Ninja for API endpoints.\n\nHere's the full documentation .\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1559,
+    "paragraph_count": 15
+  },
+  "content_hash": "0b70898800e4ffcf9a69d2ac83fcc1bc98e075be",
+  "fetched_at": "2026-02-12T03:18:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

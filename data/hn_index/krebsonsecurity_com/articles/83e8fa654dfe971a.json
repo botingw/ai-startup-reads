@@ -1,0 +1,30 @@
+{
+  "id": "83e8fa654dfe971a",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 41436133,
+  "story_title": "Sextortion scams now include photos of your home",
+  "story_date": "2024-09-03",
+  "story_timestamp": 1725364276,
+  "story_url": "https://krebsonsecurity.com/2024/09/sextortion-scams-now-include-photos-of-your-home",
+  "final_url": "https://krebsonsecurity.com/2024/09/sextortion-scams-now-include-photos-of-your-home/",
+  "hn_score": 52,
+  "hn_comments": 61,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41436133",
+  "title": "Sextortion Scams Now Include Photos of Your Home",
+  "text": "An old but persistent email scam known as “ sextortion ” has a new personalized touch: The missives, which claim that malware has captured webcam footage of recipients pleasuring themselves, now include a photo of the target’s home in a bid to make threats about publishing the videos more frightening and convincing.\n\nThis week, several readers reported receiving sextortion emails that addressed them by name and included images of their street or front yard that were apparently lifted from an online mapping application such as Google Maps .\n\nThe message purports to have been sent from a hacker who’s compromised your computer and used your webcam to record a video of you while you were watching porn. The missive threatens to release the video to all of your contacts unless you pay a Bitcoin ransom. In this case, the demand is just shy of $2,000, payable by scanning a QR code embedded in the email.\n\nFollowing a salutation that includes the recipient’s full name, the start of the message reads, “Is visiting [recipient’s street address] a more convenient way to contact if you don’t take action. Nice location btw.” Below that is the photo of the recipient’s street address.\n\nA semi-redacted screenshot of a newish sextortion scam that includes a photo of the target’s front yard.\n\nThe message tells people they have 24 hours to pay up, or else their embarrassing videos will be released to all of their contacts, friends and family members.\n\n“Don’t even think about replying to this, it’s pointless,” the message concludes. “I don’t make mistakes, [recipient’s name]. If I notice that you’ve shared or discussed this email with someone else, your shitty video will instantly start getting sent to your contacts.”\n\nThe remaining sections of the two-page sextortion message (which arrives as a PDF attachment) are fairly formulaic and include thematic elements seen in most previous sextortion waves. Those include claims that the extortionist has installed malware on your computer (in this case the scammer claims the spyware is called “Pegasus,” and that they are watching everything you do on your machine).\n\nPrevious innovations in sextortion customization involved sending emails that included at least one password they had previously used at an account online that was tied to their email address.\n\nSextortion — even semi-automated scams like this one with no actual physical leverage to backstop the extortion demand — is a serious crime that can lead to devastating consequences for victims. Sextortion occurs when someone threatens to distribute your private and sensitive material if you don’t provide them with images of a sexual nature, sexual favors, or money.\n\nAccording to the FBI, here are some things you can do to avoid becoming a victim:\n\n-Never send compromising images of yourself to anyone, no matter who they are — or who they say they are. -Don’t open attachments from people you don’t know, and be wary of opening attachments even from those you do know. -Turn off [and/or cover] any web cameras when you are not using them.\n\nThe FBI says in many sextortion cases, the perpetrator is an adult pretending to be a teenager, and you are just one of the many victims being targeted by the same person. If you believe you’re a victim of sextortion, or know someone else who is, the FBI wants to hear from you: Contact your local FBI office (or toll-free at 1-800-CALL-FBI).\n\nThis entry was posted on Tuesday 3rd of September 2024 11:45 AM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3470,
+    "paragraph_count": 14
+  },
+  "content_hash": "b4e92f84dea468cf2b002342bee9c2b205800391",
+  "fetched_at": "2026-02-12T03:19:06+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

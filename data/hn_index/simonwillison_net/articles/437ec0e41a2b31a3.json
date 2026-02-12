@@ -1,0 +1,30 @@
+{
+  "id": "437ec0e41a2b31a3",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41749288,
+  "story_title": "Compiling and running sqlite3-rsync from a branch",
+  "story_date": "2024-10-05",
+  "story_timestamp": 1728115149,
+  "story_url": "https://til.simonwillison.net/sqlite/compile-sqlite3-rsync",
+  "final_url": "https://til.simonwillison.net/sqlite/compile-sqlite3-rsync",
+  "hn_score": 63,
+  "hn_comments": 15,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41749288",
+  "title": "Compiling and running sqlite3-rsync",
+  "text": "Simon Willison's TILs My blog\n\nCompiling and running sqlite3-rsync\n\nToday I heard about the sqlite3-rsync command, currently available in a branch in the SQLite code repository. It provides a mechanism for efficiently creating or updating a copy of a SQLite database that is running in WAL mode, either locally or via SSH to another server.\n\nUpdate: Thanks to gary_0 on Hacker News here's a MUCH simpler recipe:\n\ngit clone https://github.com/sqlite/sqlite.git cd sqlite ./configure make sqlite3-rsync\n\nSo it looks like the sqlite-rsync command is no longer limited to a branch.\n\nHow I compiled it without using make sqlite3-rsync\n\nAfter some poking around (and some hints from Claude) I found a recipe for compiling and running it that seems to work:\n\ncd /tmp git clone https://github.com/sqlite/sqlite.git cd sqlite git checkout sqlite3-rsync ./configure make sqlite3.c cd tool gcc -o sqlite3-rsync sqlite3-rsync.c ../sqlite3.c -DSQLITE_ENABLE_DBPAGE_VTAB ./sqlite3-rsync --help\n\nHere I'm cloning from the GitHub mirror of the SQLite Fossil repo , purely to save myself from learning how to use Fossil.\n\nThe first step is to run ./configure and then make sqlite3.c in the root directory. This creates the SQLite amalgamation file - a single C file containing the full implementation of SQLite, which I can then use as part of compiling the sqlite3-rsync tool.\n\nIt took me quite a few iterations to get to this recipe for compiling the tool itself:\n\ngcc -o sqlite3-rsync sqlite3-rsync.c ../sqlite3.c -DSQLITE_ENABLE_DBPAGE_VTAB\n\nThe -DSQLITE_ENABLE_DBPAGE_VTAB flag is necessary to enable the dbpage virtual table, which is used by the sqlite3-rsync tool. Without that I got this error when trying to run it:\n\nERROR: unable to prepare SQL [SELECT hash(data) FROM sqlite_dbpage WHERE pgno<=min(1,7338) ORDER BY pgno]: no such table: sqlite_dbpage\n\nTrying out sqlite-rsync\n\nHaving compiled the utility I tested it out like this:\n\ncurl https://datasette.io/content.db -o /tmp/content.db # Enable WAL mode sqlite3 /tmp/content.db \" PRAGMA journal_mode=WAL \" # And run the copy ./sqlite3-rsync /tmp/content.db /tmp/content-copy.db\n\nThen I made a change to /tmp/content.db :\n\nsqlite3 /tmp/content.db ' create table test (id integer primary key) '\n\nConfirmed it was not present in /tmp/content-copy.db :\n\nsqlite3 /tmp/content-copy.db ' .tables '\n\nAnd ran this command to sync them up again:\n\n./sqlite3-rsync /tmp/content.db /tmp/content-copy.db\n\nWhich resulted in that new table being created in the copy:\n\nsqlite3 /tmp/content-copy.db ' .tables ' | grep test\n\nI haven't yet tried running the command over SSH: you first need to compile and deploy the sqlite3-rsync binary to the remote server and drop it somewhere on the path (the documentation suggests /usr/local/bin ).\n\nHaving done that this should work:\n\nsqlite3-rsync user@host:/path/to/remote.db /path/to/local-copy.db\n\nsqlite Trying out cr-sqlite on macOS - 2023-09-12\n\nsqlite Compile a new sqlite3 binary on Ubuntu - 2020-04-30\n\nsqlite Replicating SQLite with rqlite - 2020-12-28\n\nsqlite Copy tables between SQLite databases - 2023-04-03\n\nsqlite Building a specific version of SQLite with pysqlite on macOS/Linux - 2021-08-14\n\nsqlite Compiling the SQLite spellfix.c module on macOS - 2020-09-19\n\nsqlite Compile and run a new SQLite version with the existing sqlite3 Python library on macOS - 2023-08-22\n\nsqlite Enabling WAL mode for SQLite database files - 2020-08-09\n\nsqlite One-liner for running queries against CSV files with SQLite - 2022-06-20\n\nsqlite Running Steampipe extensions in sqlite-utils and Datasette - 2023-12-20\n\nCreated 2024-10-04T13:50:54-07:00, updated 2024-10-06T14:50:09-07:00 · History · Edit",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3668,
+    "paragraph_count": 40
+  },
+  "content_hash": "126269ed2483c257f9590ba75b01dcd7caf31ab8",
+  "fetched_at": "2026-02-12T03:18:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

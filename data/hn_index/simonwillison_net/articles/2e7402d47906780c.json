@@ -1,0 +1,30 @@
+{
+  "id": "2e7402d47906780c",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 43824153,
+  "story_title": "Giving Software Away for Free",
+  "story_date": "2025-04-28",
+  "story_timestamp": 1745848718,
+  "story_url": "https://simonwillison.net/2025/Apr/28/give-it-away-for-free",
+  "final_url": "https://simonwillison.net/2025/Apr/28/give-it-away-for-free/",
+  "hn_score": 92,
+  "hn_comments": 52,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43824153",
+  "title": "Giving software away for free",
+  "text": "Simon Willison’s Weblog\n\nIf you want to create completely free software for other people to use, the absolute best delivery mechanism right now is static HTML and JavaScript served from a free web host with an established reputation.\n\nThanks to WebAssembly the set of potential software that can be served in this way is vast and, I think, under appreciated. Pyodide means we can ship client-side Python applications now!\n\nThis assumes that you would like your gift to the world to keep working for as long as possible, while granting you the freedom to lose interest and move onto other projects without needing to keep covering expenses far into the future.\n\nEven the cheapest hosting plan requires you to monitor and update billing details every few years. Domains have to be renewed. Anything that runs server-side will inevitably need to be upgraded someday - and the longer you wait between upgrades the harder those become.\n\nMy top choice for this kind of thing in 2025 is GitHub, using GitHub Pages. It's free for public repositories and I haven't seen GitHub break a working URL that they have hosted in the 17+ years since they first launched.\n\nA few years ago I'd have recommended Heroku on the basis that their free plan had stayed reliable for more than a decade, but Salesforce took that accumulated goodwill and incinerated it in 2022 .\n\nIt almost goes without saying that you should release it under an open source license. The license alone is not enough to ensure regular human beings can make use of what you have built though: give people a link to something that works!\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2004,
+    "paragraph_count": 13
+  },
+  "content_hash": "e8c36701df04eb24d6336829805c746beff925dd",
+  "fetched_at": "2026-02-12T03:18:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

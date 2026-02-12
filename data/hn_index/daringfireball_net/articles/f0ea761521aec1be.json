@@ -1,0 +1,30 @@
+{
+  "id": "f0ea761521aec1be",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 20874268,
+  "story_title": "Basecamp Didn't Want to Run This Ad",
+  "story_date": "2019-09-04",
+  "story_timestamp": 1567560605,
+  "story_url": "https://daringfireball.net/linked/2019/09/03/basecamp-didnt-want-to-run-this-ad",
+  "final_url": "https://daringfireball.net/linked/2019/09/03/basecamp-didnt-want-to-run-this-ad",
+  "hn_score": 21,
+  "hn_comments": 4,
+  "hn_item_url": "https://news.ycombinator.com/item?id=20874268",
+  "title": "Basecamp Didn’t Want to Run This Ad",
+  "text": "When Google puts 4 paid ads ahead of the first organic result for your own brand name, you’re forced to pay up if you want to be found. It’s a shakedown. It’s ransom. But at least we can have fun with it. Search for Basecamp and you may see this attached ad.\n\nAnd of course, Google doesn’t let you target any of their own trademarks this way, and won’t even let you mention “Google” in your ad text. And Google no longer visually styles paid results distinctively from actual search results — just the little “Ad” icon before the result URL.\n\n★ Tuesday, 3 September 2019\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.5,
+    "char_count": 646,
+    "paragraph_count": 4
+  },
+  "content_hash": "40c5bc05ea4a60817fac0b8d292460173898366a",
+  "fetched_at": "2026-02-12T03:27:22+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

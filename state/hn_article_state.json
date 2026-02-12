@@ -3,52 +3,90 @@
     "paulgraham_com": {
       "domain": "paulgraham.com",
       "rank": 1,
-      "last_run": "2026-02-11T23:42:38+00:00",
-      "stories_available": 80,
-      "saved_articles": 55,
-      "fetch_failures": 0,
-      "extract_failures": 6,
-      "skipped_existing": 11
+      "last_run": "2026-02-12T01:15:02+00:00",
+      "stories_available": 150,
+      "saved_articles": 0,
+      "fetch_failures": 23,
+      "extract_failures": 0,
+      "skipped_existing": 127,
+      "skipped_duplicate_content": 0,
+      "unstored_total": 150,
+      "unstored_reason_counts": {
+        "skipped_existing_url": 127,
+        "fetch_failed": 23
+      }
     },
     "krebsonsecurity_com": {
       "domain": "krebsonsecurity.com",
       "rank": 2,
-      "last_run": "2026-02-11T23:44:39+00:00",
-      "stories_available": 80,
-      "saved_articles": 70,
+      "last_run": "2026-02-12T03:20:09+00:00",
+      "stories_available": 150,
+      "saved_articles_new": 0,
+      "saved_articles_total": 143,
+      "saved_articles": 0,
       "fetch_failures": 0,
       "extract_failures": 0,
-      "skipped_existing": 10
+      "skipped_existing": 150,
+      "skipped_duplicate_content": 0,
+      "unstored_total": 150,
+      "unstored_reason_counts": {
+        "skipped_existing_url": 150
+      },
+      "fetch_error_counts": {}
     },
     "simonwillison_net": {
       "domain": "simonwillison.net",
       "rank": 3,
-      "last_run": "2026-02-11T23:45:05+00:00",
-      "stories_available": 80,
-      "saved_articles": 80,
+      "last_run": "2026-02-12T03:19:52+00:00",
+      "stories_available": 1,
+      "saved_articles_new": 0,
+      "saved_articles_total": 149,
+      "saved_articles": 0,
       "fetch_failures": 0,
       "extract_failures": 0,
-      "skipped_existing": 0
+      "skipped_existing": 1,
+      "skipped_duplicate_content": 0,
+      "unstored_total": 1,
+      "unstored_reason_counts": {
+        "skipped_existing_url": 1
+      },
+      "fetch_error_counts": {}
     },
     "daringfireball_net": {
       "domain": "daringfireball.net",
       "rank": 4,
-      "last_run": "2026-02-11T23:45:13+00:00",
-      "stories_available": 80,
-      "saved_articles": 80,
+      "last_run": "2026-02-12T03:27:22+00:00",
+      "stories_available": 150,
+      "saved_articles_new": 66,
+      "saved_articles_total": 146,
+      "saved_articles": 66,
       "fetch_failures": 0,
       "extract_failures": 0,
-      "skipped_existing": 0
+      "skipped_existing": 84,
+      "skipped_duplicate_content": 0,
+      "unstored_total": 84,
+      "unstored_reason_counts": {
+        "skipped_existing_url": 84
+      },
+      "fetch_error_counts": {}
     },
     "jvns_ca": {
       "domain": "jvns.ca",
       "rank": 5,
-      "last_run": "2026-02-11T23:45:43+00:00",
-      "stories_available": 80,
-      "saved_articles": 79,
+      "last_run": "2026-02-12T03:21:37+00:00",
+      "stories_available": 150,
+      "saved_articles_new": 61,
+      "saved_articles_total": 140,
+      "saved_articles": 61,
       "fetch_failures": 0,
       "extract_failures": 0,
-      "skipped_existing": 1
+      "skipped_existing": 89,
+      "skipped_duplicate_content": 0,
+      "unstored_total": 89,
+      "unstored_reason_counts": {
+        "skipped_existing_url": 89
+      },
+      "fetch_error_counts": {}
     }
   }
 }

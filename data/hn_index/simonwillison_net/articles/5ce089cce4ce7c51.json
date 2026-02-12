@@ -1,0 +1,30 @@
+{
+  "id": "5ce089cce4ce7c51",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 45158586,
+  "story_title": "Google's new AI mode is good, actually",
+  "story_date": "2025-09-07",
+  "story_timestamp": 1757241787,
+  "story_url": "https://simonwillison.net/2025/Sep/7/ai-mode",
+  "final_url": "https://simonwillison.net/2025/Sep/7/ai-mode/",
+  "hn_score": 129,
+  "hn_comments": 66,
+  "hn_item_url": "https://news.ycombinator.com/item?id=45158586",
+  "title": "AI mode is good, actually",
+  "text": "Simon Willison’s Weblog\n\nWhen I wrote about how good ChatGPT with GPT-5 is at search yesterday I nearly added a note about how comparatively disappointing Google's efforts around this are.\n\nI'm glad I left that out, because it turns out Google's new \"AI mode\" is genuinely really good! It feels very similar to GPT-5 search but returns results much faster.\n\nwww.google.com/ai (not available in the EU, as I found out this morning since I'm staying in France for a few days.)\n\nHere's what I got for the following question:\n\nAnthropic but lots of physical books and cut them up and scan them for training data. Do any other AI labs do the same thing?\n\nI'll be honest: I hadn't spent much time with AI mode for a couple of reasons:\n\nMy expectations of \"AI mode\" were extremely low based on my terrible experience of \"AI overviews\"\n\nThe name \"AI mode\" is so generic!\n\nBased on some initial experiments I'm impressed - Google finally seem to be taking full advantage of their search infrastructure for building out truly great AI-assisted search.\n\nI do have one disappointment: AI mode will tell you that it's \"running 5 searches\" but it won't tell you what those searches are! Seeing the searches that were run is really important for me in evaluating the likely quality of the end results. I've had the same problem with Google's Gemini app in the past - the lack of transparency as to what it's doing really damages my trust.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1837,
+    "paragraph_count": 16
+  },
+  "content_hash": "2f4bd94c656723f02f697e2bc6c3ca5a7bcd92f0",
+  "fetched_at": "2026-02-12T03:18:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

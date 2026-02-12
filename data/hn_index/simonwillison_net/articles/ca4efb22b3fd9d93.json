@@ -1,0 +1,30 @@
+{
+  "id": "ca4efb22b3fd9d93",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42024661,
+  "story_title": "SmolLM2",
+  "story_date": "2024-11-02",
+  "story_timestamp": 1730518260,
+  "story_url": "https://simonwillison.net/2024/Nov/2/smollm2",
+  "final_url": "https://simonwillison.net/2024/Nov/2/smollm2/",
+  "hn_score": 110,
+  "hn_comments": 47,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42024661",
+  "title": "SmolLM2",
+  "text": "Simon Willison’s Weblog\n\nSmolLM2 ( via ) New from Loubna Ben Allal and her research team at Hugging Face:\n\nSmolLM2 is a family of compact language models available in three size: 135M, 360M, and 1.7B parameters. They are capable of solving a wide range of tasks while being lightweight enough to run on-device. [...] It was trained on 11 trillion tokens using a diverse dataset combination: FineWeb-Edu, DCLM, The Stack, along with new mathematics and coding datasets that we curated and will release soon.\n\nThe model weights are released under an Apache 2 license. I've been trying these out using my llm-gguf plugin for LLM and my first impressions are really positive.\n\nHere's a recipe to run a 1.7GB Q8 quantized model from lmstudio-community :\n\nllm install llm-gguf llm gguf download-model https://huggingface.co/lmstudio-community/SmolLM2-1.7B-Instruct-GGUF/resolve/main/SmolLM2-1.7B-Instruct-Q8_0.gguf -a smol17 llm chat -m smol17\n\nOr at the other end of the scale, here's how to run the 138MB Q8 quantized 135M model :\n\nllm gguf download-model https://huggingface.co/lmstudio-community/SmolLM2-135M-Instruct-GGUF/resolve/main/SmolLM2-135M-Instruct-Q8_0.gguf' -a smol135m llm chat -m smol135m\n\nThe blog entry to accompany SmolLM2 should be coming soon, but in the meantime here's the entry from July introducing the first version: SmolLM - blazingly fast and remarkably powerful .\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1801,
+    "paragraph_count": 14
+  },
+  "content_hash": "3a208e0c6978f6caa03afcbab9926cd29bfe950c",
+  "fetched_at": "2026-02-12T03:18:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

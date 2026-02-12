@@ -1,0 +1,30 @@
+{
+  "id": "caa9b744d736330f",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 43826425,
+  "story_title": "On Lisp (1993)",
+  "story_date": "2025-04-28",
+  "story_timestamp": 1745861954,
+  "story_url": "https://www.paulgraham.com/onlisptext.html",
+  "final_url": "https://www.paulgraham.com/onlisptext.html",
+  "hn_score": 38,
+  "hn_comments": 5,
+  "hn_item_url": "https://news.ycombinator.com/item?id=43826425",
+  "title": "Download",
+  "text": "Download --> With thanks to Alan Apt of Prentice Hall for giving me back the copyright and Chip Coldwell for reproducing it from the original tex files, here finally is a digital version of On Lisp . [ 600K Compressed Postscript File ] [ 1412K Postscript File ] [ 1030K PDF File ] This is identical to the printed version, except that nine diagrams are missing. If you see a blank figure, that's what happened. These unfortunately seem to be lost. Note: Identical means including mistakes . Please let me know if you find more. More Info: Code from the Book The Roots of Lisp What Made Lisp Different Arc: A New Dialect of Lisp On Lisp © mmii pg.",
+  "parser": "minimal_fallback",
+  "quality": {
+    "score": 0.4,
+    "char_count": 646,
+    "paragraph_count": 1
+  },
+  "content_hash": "2eb8957ae657855fec2ca5589addbd550267c785",
+  "fetched_at": "2026-02-12T00:34:47+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

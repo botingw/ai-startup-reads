@@ -1,0 +1,30 @@
+{
+  "id": "575a97768e59b6c5",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 42643423,
+  "story_title": "When you search for ‚Google' on Bing, Bing masquerades as Google",
+  "story_date": "2025-01-09",
+  "story_timestamp": 1736396819,
+  "story_url": "https://daringfireball.net/linked/2025/01/08/bing-google-masquerade",
+  "final_url": "https://daringfireball.net/linked/2025/01/08/bing-google-masquerade",
+  "hn_score": 21,
+  "hn_comments": 4,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42643423",
+  "title": "When You Search for ‘Google’ on Bing, Bing Attempts to Trick You Into Thinking the Results Page Is Google",
+  "text": "Tom Warren, The Verge:\n\nMicrosoft is pulling yet another trick to get people to use its Bing search engine. If you use Bing right now without signing into a Microsoft account and search for Google, you’ll get a page that looks an awful lot like... Google. It’s a clear attempt from Microsoft to make Bing look like Google for this specific search query, and other searches just list the usual Bing search results without this special interface. The Google result includes a search bar, an image that looks a lot like a Google Doodle, and even some small text under the search bar just like Google does. Microsoft even automatically scrolls down the page slightly to mask its own Bing search bar that appears at the top of search results.\n\nThe idea here is that Edge is the default browser on Windows, and Edge remains the only browser that sets Bing as its default search engine. And so a lot of technically un-savvy Windows users open their browser (Edge) and type “Google”. This trick is meant to make them think they’re now on Google, and I have to say, it’s really well done. The lack of Google’s main logo above the search box is explained by the Google-Doodle -style illustration. It’s common for Google itself to do that. The autoscrolling moves the page down just far enough to move Bing’s own page header out of the viewable page content. But because they just autoscroll down from the Bing page header, as opposed to hiding it completely (say, using display: none in CSS) you can see it by just scrolling back up. But who thinks to scroll up immediately after typing a search term and hitting Return? (No one.) They even actually have the word “Google” and Google’s actual logo on the results page, in an “info box” for Google, the “American tech company”. See for yourself .\n\nIt’s an exquisite dirty trick, and I’ll bet it actually works remarkably well. Google itself has long claimed that “google” is the most-searched-for term on Bing . I’ll bet that presenting the results for that search this way greatly increases the number of users who, thinking they’re actually now on Google, perform the search they intended to do on Google right there on Bing. And then do it again, and again, until some helpful friend or colleague shows them how to install a better browser or just switch Edge’s default search to Google .\n\nThis is the most classic old-school Microsoft rat fuck they’ve pulled in a long while. They used to scheme up these type of devious moves all the time back in the ’80s and ’90s. Deceptive enough to work, but with plausible deniability, however thin, for every aspect of it. Glad to see they’ve still got it in them.\n\n★ Wednesday, 8 January 2025\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2752,
+    "paragraph_count": 7
+  },
+  "content_hash": "73efc3219b95c9df8f2c3bc958fdeb868f879740",
+  "fetched_at": "2026-02-12T03:27:22+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

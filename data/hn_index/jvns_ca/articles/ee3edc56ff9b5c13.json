@@ -1,0 +1,30 @@
+{
+  "id": "ee3edc56ff9b5c13",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 25121670,
+  "story_title": "Drawing lots of faces with sketch-RNN",
+  "story_date": "2020-11-17",
+  "story_timestamp": 1605587122,
+  "story_url": "https://jvns.ca/blog/2020/11/16/day-5--lots-of-faces-with-sketch-rnn",
+  "final_url": "https://jvns.ca/blog/2020/11/16/day-5--lots-of-faces-with-sketch-rnn/",
+  "hn_score": 33,
+  "hn_comments": 2,
+  "hn_item_url": "https://news.ycombinator.com/item?id=25121670",
+  "title": "Day 5: drawing lots of faces with sketch-rnn",
+  "text": "Day 5: drawing lots of faces with sketch-rnn\n\nHello! This week it’s generative art week at RC, and I thought it would be fun to generate drawings of faces.\n\nSomeone suggested the Google Quickdraw dataset, which has a lot of pictures of faces. And even though I think most of the faces in there are not really that interesting, I really quite like some of them, like these two:\n\nSo that seems like somewhere to start!\n\nstep 1: get the sketch-rnn model\n\nsketch-rnn is an RNN trained on the quickdraw dataset that generates line drawings. You can see it in action in Monica Dinculescu’s very fun magic sketchpad demo here – you start making a drawing, and it’ll complete you drawing as a cat / bridge / whatever you want.\n\nI figured that would be a fun place to start, and ml5js has a tutorial showing how to write Javascript code to draw things with sketch-rnn , which I followed.\n\nstep 2: make the tutorial code use async/await\n\nThe ml5js example had a bunch of global variables and callbacks and I found it difficult to work with, so I spent a while refactoring it to use async/await so that I could play around with it more easily. This took a while but I got it to work.\n\nstep 3: make sketch-rnn draw lots of faces and put them into a gallery\n\nI started out with making a more interactive website, but decided to instead do something really simple to start: just get the model to draw a lot of faces and see how I felt about them.\n\nHere’s the resulting (very janky, not responsive) website I made, which draws faces and then puts them into a little “gallery” on the right: lots of sketch-rnn faces . You can see it “live” drawing the faces which is fun.\n\nThe set of images that comes out looks something like this:\n\nI don’t really like any of these faces, but it’s a start! It’s also very slow on my 2015 laptop, but faster on the iPad. I didn’t spend a lot of time profiling it, but it seems to spend a lot of time in some function with lstm in its name – I don’t know what an LSTM is exactly but I know it’s a component of an RNN, so I guess (as you’d expect) it just has a lot of math to do in Javascript to calculate the next line to draw and that’s slow.\n\nnext step: maybe find out if sketch-rnn can tell the difference between “interesting” and “boring” faces\n\nI think that this face:\n\nis a lot more interesting than this face:\n\nCan I convince the neural network to distinguish between faces that I think are ‘interesting’ and ‘boring’ and maybe only generate more “interesting” faces? We’ll see! Right now I am stuck on trying to get a pre-trained model loaded into Python, so there’s a long way to go.\n\nI did find someone who’d done something kind of similar, on bad flamingos vs good flamingos in the quickdraw dataset.\n\nI still don’t really know anything about RNNs, but maybe if I can answer this question I will learn something about them.\n\nalso there’s a refrigerator poetry forum\n\nHere’s that refrigerator poetry forum I was talking about last week: https://refrigerator-poetry-forum.herokuapp.com/ . You can write magnet poetry-style poems on a refrigerator. People wrote some charming poems and I’m happy with it. I think I might use Rails for another project in the future.\n\nHopefully people won’t abuse it, if there’s abuse I’ll just take it off the internet probably.\n\nHow do you write simple explanations without sounding condescending? Day 8: Start with something that works",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3397,
+    "paragraph_count": 24
+  },
+  "content_hash": "6f64a6658fe4e0a9f3a32197932aa2048d8766a7",
+  "fetched_at": "2026-02-12T03:21:35+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

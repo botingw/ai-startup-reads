@@ -1,0 +1,30 @@
+{
+  "id": "e4650a03ad6b22e8",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 40677784,
+  "story_title": "Generative AI Is Not Going to Build Your Engineering Team for You",
+  "story_date": "2024-06-14",
+  "story_timestamp": 1718328765,
+  "story_url": "https://simonwillison.net/2024/Jun/12/generative-ai-is-not-going-to-build-your-engineering-team",
+  "final_url": "https://simonwillison.net/2024/Jun/12/generative-ai-is-not-going-to-build-your-engineering-team/",
+  "hn_score": 30,
+  "hn_comments": 18,
+  "hn_item_url": "https://news.ycombinator.com/item?id=40677784",
+  "title": "Generative AI Is Not Going To Build Your Engineering Team For You",
+  "text": "Simon Willison’s Weblog\n\nGenerative AI Is Not Going To Build Your Engineering Team For You ( via ) This barnstormer of an essay is a long read by Charity Majors, and I find myself wanting to quote almost every paragraph.\n\nIt thoroughly and passionately debunks the idea that generative AI means that teams no longer need to hire junior programmers.\n\nThis is for several key reasons. First is the familiar pipeline argument - we need juniors in order to grow new intermediate and senior engineers:\n\nSoftware is an apprenticeship industry. You can’t learn to be a software engineer by reading books. You can only learn by doing…and doing, and doing, and doing some more. No matter what your education consists of, most learning happens on the job—period. And it never ends! Learning and teaching are lifelong practices; they have to be, the industry changes so fast. It takes a solid seven-plus years to forge a competent software engineer. (Or as most job ladders would call it, a “senior software engineer”.) That’s many years of writing, reviewing, and deploying code every day, on a team alongside more experienced engineers. That’s just how long it seems to take.\n\nWhat does it mean to be a senior engineer? It’s a lot more than just writing code:\n\nTo me, being a senior engineer is not primarily a function of your ability to write code. It has far more to do with your ability to understand, maintain, explain, and manage a large body of software in production over time, as well as the ability to translate business needs into technical implementation. So much of the work is around crafting and curating these large, complex sociotechnical systems, and code is just one representation of these systems. […] People act like writing code is the hard part of software. It is not. It never has been, it never will be. Writing code is the easiest part of software engineering , and it’s getting easier by the day. The hard parts are what you do with that code—operating it, understanding it, extending it, and governing it over its entire lifecycle.\n\nBut I find the most convincing arguments are the ones about team structure itself:\n\nHiring engineers is about composing teams . The smallest unit of software ownership is not the individual, it’s the team […] Have you ever been on a team packed exclusively with staff or principal engineers? It is not fun . That is not a high-functioning team. There is only so much high-level architecture and planning work to go around, there are only so many big decisions that need to be made. These engineers spend most of their time doing work that feels boring and repetitive, so they tend to over-engineer solutions and/or cut corners—sometimes at the same time. They compete for the “fun” stuff and find reasons to pick technical fights with each other. They chronically under-document and under-invest in the work that makes systems simple and tractable. […] The best teams are ones where no one is bored, because every single person is working on something that challenges them and pushes their boundaries. The only way you can get this is by having a range of skill levels on the team.\n\nCharity finishes with advice on hiring juniors, including ensuring that your organization is in the right shape to do so effectively.\n\nThe only thing worse than never hiring any junior engineers is hiring them into an awful experience where they can’t learn anything.\n\nSeriously though, read the whole thing. It contains such a density of accumulated engineering management wisdom.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3931,
+    "paragraph_count": 17
+  },
+  "content_hash": "b155980e6299c00a04f450480753055c8447c4bb",
+  "fetched_at": "2026-02-12T03:18:25+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "cc4be245713c1453",
+  "source_channel": "method2_hn",
+  "domain": "krebsonsecurity.com",
+  "domain_slug": "krebsonsecurity_com",
+  "domain_rank": 2,
+  "author": "Brian Krebs",
+  "topics": "security, malware, fraud",
+  "story_id": 39675245,
+  "story_title": "Incognito Darknet Market Mass-Extorts Buyers, Sellers",
+  "story_date": "2024-03-11",
+  "story_timestamp": 1710193126,
+  "story_url": "https://krebsonsecurity.com/2024/03/incognito-darknet-market-mass-extorts-buyers-sellers",
+  "final_url": "https://krebsonsecurity.com/2024/03/incognito-darknet-market-mass-extorts-buyers-sellers/",
+  "hn_score": 34,
+  "hn_comments": 3,
+  "hn_item_url": "https://news.ycombinator.com/item?id=39675245",
+  "title": "Incognito Darknet Market Mass-Extorts Buyers, Sellers",
+  "text": "Borrowing from the playbook of ransomware purveyors, the darknet narcotics bazaar Incognito Market has begun extorting all of its vendors and buyers, threatening to publish cryptocurrency transaction and chat records of users who refuse to pay a fee ranging from $100 to $20,000. The bold mass extortion attempt comes just days after Incognito Market administrators reportedly pulled an “exit scam” that left users unable to withdraw millions of dollars worth of funds from the platform.\n\nAn extortion message currently on the Incognito Market homepage.\n\nIn the past 24 hours, the homepage for the Incognito Market was updated to include a blackmail message from its owners, saying they will soon release purchase records of vendors who refuse to pay to keep the records confidential.\n\n“We got one final little nasty surprise for y’all,” reads the message to Incognito Market users. “We have accumulated a list of private messages, transaction info and order details over the years. You’ll be surprised at the number of people that relied on our ‘auto-encrypt’ functionality. And by the way, your messages and transaction IDs were never actually deleted after the ‘expiry’….SURPRISE SURPRISE!!! Anyway, if anything were to leak to law enforcement, I guess nobody never slipped up.”\n\nIncognito Market says it plans to publish the entire dump of 557,000 orders and 862,000 cryptocurrency transaction IDs at the end of May.\n\n“Whether or not you and your customers’ info is on that list is totally up to you,” the Incognito administrators advised. “And yes, this is an extortion!!!!”\n\nThe extortion message includes a “Payment Status” page that lists the darknet market’s top vendors by their handles, saying at the top that “you can see which vendors care about their customers below.” The names in green supposedly correspond to users who have already opted to pay.\n\nThe “Payment Status” page set up by the Incognito Market extortionists.\n\nWe’ll be publishing the entire dump of 557k orders and 862k crypto transaction IDs at the end of May, whether or not you and your customers’ info is on that list is totally up to you. And yes, this is an extortion!!!!\n\nIncognito Market said it plans to open up a “whitelist portal” for buyers to remove their transaction records “in a few weeks.”\n\nThe mass-extortion of Incognito Market users comes just days after a large number of users reported they were no longer able to withdraw funds from their buyer or seller accounts. The cryptocurrency-focused publication Cointelegraph.com reported Mar. 6 that Incognito was exit-scamming its users out of their bitcoins and Monero deposits.\n\nCoinTelegraph notes that Incognito Market administrators initially lied about the situation, and blamed users’ difficulties in withdrawing funds on recent changes to Incognito’s withdrawal systems.\n\nIncognito Market deals primarily in narcotics, so it’s likely many users are now worried about being outed as drug dealers. Creating a new account on Incognito Market presents one with an ad for 5 grams of heroin selling for $450.\n\nNew Incognito Market users are treated to an ad for $450 worth of heroin.\n\nThe double whammy now hitting Incognito Market users is somewhat akin to the double extortion techniques employed by many modern ransomware groups, wherein victim organizations are hacked, relieved of sensitive information and then presented with two separate ransom demands: One in exchange for a digital key needed to unlock infected systems, and another to secure a promise that any stolen data will not be published or sold, and will be destroyed.\n\nIncognito Market has priced its extortion for vendors based on their status or “level” within the marketplace. Level 1 vendors can supposedly have their information removed by paying a $100 fee. However, larger “Level 5” vendors are asked to cough up $20,000 payments.\n\nThe past is replete with examples of similar darknet market exit scams, which tend to happen eventually to all darknet markets that aren’t seized and shut down by federal investigators, said Brett Johnson , a convicted and reformed cybercriminal who built the organized cybercrime community Shadowcrew many years ago.\n\n“Shadowcrew was the precursor to today’s Darknet Markets and laid the foundation for the way modern cybercrime channels still operate today,” Johnson said. “The Truth of Darknet Markets? ALL of them are Exit Scams. The only question is whether law enforcement can shut down the market and arrest its operators before the exit scam takes place.”\n\nThis entry was posted on Monday 11th of March 2024 12:19 PM",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4579,
+    "paragraph_count": 19
+  },
+  "content_hash": "136c6e6e9c42ff70e44994e0d87235d1d20c18fc",
+  "fetched_at": "2026-02-12T03:19:12+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

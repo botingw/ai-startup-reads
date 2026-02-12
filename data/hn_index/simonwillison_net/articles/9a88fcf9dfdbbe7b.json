@@ -1,0 +1,30 @@
+{
+  "id": "9a88fcf9dfdbbe7b",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 45253807,
+  "story_title": "GPT‑5-Codex and upgrades to Codex",
+  "story_date": "2025-09-15",
+  "story_timestamp": 1757949455,
+  "story_url": "https://simonwillison.net/2025/Sep/15/gpt-5-codex",
+  "final_url": "https://simonwillison.net/2025/Sep/15/gpt-5-codex/",
+  "hn_score": 57,
+  "hn_comments": 15,
+  "hn_item_url": "https://news.ycombinator.com/item?id=45253807",
+  "title": "GPT‑5-Codex and upgrades to Codex",
+  "text": "Simon Willison’s Weblog\n\nGPT‑5-Codex and upgrades to Codex . OpenAI half-released a new model today: GPT‑5-Codex, a fine-tuned GPT-5 variant explicitly designed for their various AI-assisted programming tools.\n\nUpdate : OpenAI call it a \"version of GPT-5\", they don't explicitly describe it as a fine-tuned model. Calling it a fine-tune was my mistake here.\n\nI say half-released because it's not yet available via their API, but they \"plan to make GPT‑5-Codex available in the API soon\".\n\nI wrote about the confusing array of OpenAI products that share the name Codex a few months ago. This new model adds yet another, though at least \"GPT-5-Codex\" (using two hyphens) is unambiguous enough not to add to much more to the confusion.\n\nAt this point it's best to think of Codex as OpenAI's brand name for their coding family of models and tools.\n\nThe new model is already integrated into their VS Code extension, the Codex CLI and their Codex Cloud asynchronous coding agent. I'd been calling that last one \"Codex Web\" but I think Codex Cloud is a better name since it can also be accessed directly from their iPhone app.\n\nCodex Cloud also has a new feature: you can configure it to automatically run code review against specific GitHub repositories (I found that option on chatgpt.com/codex/settings/code-review ) and it will create a temporary container to use as part of those reviews. Here's the relevant documentation .\n\nSome documented features of the new GPT-5-Codex model:\n\nSpecifically trained for code review, which directly supports their new code review feature.\n\n\"GPT‑5-Codex adapts how much time it spends thinking more dynamically based on the complexity of the task.\" Simple tasks (like \"list files in this directory\") should run faster. Large, complex tasks should use run for much longer - OpenAI report Codex crunching for seven hours in some cases!\n\nIncreased score on their proprietary \"code refactoring evaluation\" from 33.9% for GPT-5 (high) to 51.3% for GPT-5-Codex (high). It's hard to evaluate this without seeing the details of the eval but it does at least illustrate that refactoring performance is something they've focused on here.\n\n\"GPT‑5-Codex also shows significant improvements in human preference evaluations when creating mobile websites\" - in the past I've habitually prompted models to \"make it mobile-friendly\", maybe I don't need to do that any more.\n\n\"We find that comments by GPT‑5-Codex are less likely to be incorrect or unimportant\" - I originally misinterpreted this as referring to comments in code but it's actually about comments left on code reviews.\n\nThe system prompt for GPT-5-Codex in Codex CLI is worth a read. It's notably shorter than the system prompt for other models - here's a diff .\n\nHere's the section of the updated system prompt that talks about comments:\n\nAdd succinct code comments that explain what is going on if code is not self-explanatory. You should not add comments like \"Assigns the value to the variable\", but a brief comment might be useful ahead of a complex code block that the user would otherwise have to spend time parsing out. Usage of these comments should be rare.\n\nTheo Browne has a video review of the model and accompanying features. He was generally impressed but noted that it was surprisingly bad at using the Codex CLI search tool to navigate code. Hopefully that's something that can fix with a system prompt update.\n\nFinally, can it drew a pelican riding a bicycle? Without API access I instead got Codex Cloud to have a go by prompting:\n\nGenerate an SVG of a pelican riding a bicycle, save as pelican.svg\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 4012,
+    "paragraph_count": 25
+  },
+  "content_hash": "e53e1b440a9ec8b0e2512599be9b8adad308f517",
+  "fetched_at": "2026-02-12T03:18:22+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

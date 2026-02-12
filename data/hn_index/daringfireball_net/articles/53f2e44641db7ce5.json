@@ -1,0 +1,30 @@
+{
+  "id": "53f2e44641db7ce5",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 36645582,
+  "story_title": "Now Apollo faces the cliff",
+  "story_date": "2023-07-08",
+  "story_timestamp": 1688817432,
+  "story_url": "https://daringfireball.net/2023/07/now_apollo_faces_the_cliff",
+  "final_url": "https://daringfireball.net/2023/07/now_apollo_faces_the_cliff",
+  "hn_score": 34,
+  "hn_comments": 7,
+  "hn_item_url": "https://news.ycombinator.com/item?id=36645582",
+  "title": "Now Apollo Faces the Cliff",
+  "text": "Now Apollo Faces the Cliff\n\nWhen Twitter unceremoniously pulled the plug on third-party clients earlier this year, commercial Twitter clients like Tweetbot and Twitterrific were left in a perilous position. I wrote :\n\nTwitter’s kneecapping of third-party clients didn’t just mean that their future revenue was gone — it meant revenue they’d already collected from App Store subscriptions would need to go back to customers in the form of prorated refunds for the remaining months on each and every user’s annual subscriptions. Consider the gut punch of losing your job — you stop earning income. It’s brutal. Now imagine that the way it worked when you get fired or laid off is that you’re also suddenly on the hook to pay back the last, say, 6 months of your income. That’s where Tapbots and The Iconfactory are. I can’t recall a situation like this, with an ecosystem of third-party clients collecting subscriptions and then having the first-party service yank the carpet out from under them — and their customers — with zero warning or sunset period.\n\nAlas, this situation has become a recurring theme. Now it’s Apollo , the exquisitely well-made Reddit client by Christian Selig. The situation is nearly identical: Apollo stopped working earlier this week, and Selig is on the hook for hundreds of thousands of dollars in refunds to annual subscribers.\n\nJust as with Tweetbot and Twitterrific, if you’re a subscriber to Apollo, here’s what you can do to support Selig:\n\nReinstall Apollo if you’ve already deleted it; otherwise, make sure you’re running the latest version.\n\nTap the “I Don’t Need a Refund” button.\n\nFeel good and go buy yourself a treat, knowing you helped a talented developer (and nice person).\n\nHere’s Selig, in his goodbye post on the Apollo subreddit :\n\nIt feels disingenuous on the surface to say “I want to thank all of you”, but in this case it’s demonstrably true. I’ve worked on this app for over 9 years, and I’ve never felt burned out, I get such a crazy amount of energy and enjoyment out of building something so publicly alongside such an awesome community, and you seriously have no idea how easy product development is when your north star is just “listen to what people are saying”. [...] I’m really heartbroken with how this whole process unfolded, I truly drank the Kool Aid talking to Reddit at the beginning that this was something they were going into in good faith with the interest of developers, moderators, and the community as a whole, but as many people pointed out to me, it’s clear now that ultimately wasn’t their intent. If they wanted something that could work for everyone, they would have simply made an effort to listen, instead of being dishonest, callous, and punitive in pricing. I’m sorry to all the folks who, like me, lost Apollo abruptly as a result of this. I had so much more I wanted to do with this app! But, legitimately, I really feel a sense of that “Don’t cry because it’s over, smile because it happened” right now. I grew up so much developing Apollo, I met and learned from so many incredible people, made lifelong friends, got to go to multiple WWDCs and was even featured in a few, and I got to work on a product and platform I absolutely loved for 9 years. That’s an incredible run, and it’s hard to feel anything but thankful for that.\n\nIn addition to the “I Don’t Need a Refund” button, the final release of Apollo has a bunch of bonus content, including a few dozen wallpapers and some treats for Selig’s other app, Pixel Pals . I find Selig’s good spirits in the face of this debacle to be inspiring. (See also: Selig’s recent appearance on The Talk Show .)\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3715,
+    "paragraph_count": 12
+  },
+  "content_hash": "0a1104c12e59114dbf3a6222fd58bc6fab3d6c6a",
+  "fetched_at": "2026-02-12T03:27:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

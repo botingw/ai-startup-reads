@@ -1,0 +1,30 @@
+{
+  "id": "67a280de6c4af510",
+  "source_channel": "method2_hn",
+  "domain": "paulgraham.com",
+  "domain_slug": "paulgraham_com",
+  "domain_rank": 1,
+  "author": "Paul Graham",
+  "topics": "startups, technology, entrepreneurship",
+  "story_id": 28238124,
+  "story_title": "The Top of My Todo List (2012)",
+  "story_date": "2021-08-19",
+  "story_timestamp": 1629386463,
+  "story_url": "http://www.paulgraham.com/todo.html",
+  "final_url": "https://paulgraham.com/todo.html",
+  "hn_score": 31,
+  "hn_comments": 18,
+  "hn_item_url": "https://news.ycombinator.com/item?id=28238124",
+  "title": "The Top of My Todo List",
+  "text": "The Top of My Todo List --> April 2012 A palliative care nurse called Bronnie Ware made a list of the biggest regrets of the dying . Her list seems plausible. I could see myself — can see myself — making at least 4 of these 5 mistakes. If you had to compress them into a single piece of advice, it might be: don't be a cog. The 5 regrets paint a portrait of post-industrial man, who shrinks himself into a shape that fits his circumstances, then turns dutifully till he stops. The alarming thing is, the mistakes that produce these regrets are all errors of omission. You forget your dreams, ignore your family, suppress your feelings, neglect your friends, and forget to be happy. Errors of omission are a particularly dangerous type of mistake, because you make them by default. I would like to avoid making these mistakes. But how do you avoid mistakes you make by default? Ideally you transform your life so it has other defaults. But it may not be possible to do that completely. As long as these mistakes happen by default, you probably have to be reminded not to make them. So I inverted the 5 regrets, yielding a list of 5 commands Don't ignore your dreams; don't work too much; say what you think; cultivate friendships; be happy. which I then put at the top of the file I use as a todo list. Japanese Translation",
+  "parser": "minimal_fallback_short_blocks",
+  "quality": {
+    "score": 0.6,
+    "char_count": 1322,
+    "paragraph_count": 1
+  },
+  "content_hash": "0bbae58844cebe3349a7359cc8f9d525ef5f843e",
+  "fetched_at": "2026-02-12T00:34:48+00:00",
+  "http_status": 200,
+  "content_type": "text/html"
+}

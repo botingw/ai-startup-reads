@@ -1,0 +1,30 @@
+{
+  "id": "48d551c113434c2a",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 39926673,
+  "story_title": "Cally: Accessibility Statement",
+  "story_date": "2024-04-04",
+  "story_timestamp": 1712192006,
+  "story_url": "https://simonwillison.net/2024/Apr/2/cally-accessibility-statement",
+  "final_url": "https://simonwillison.net/2024/Apr/2/cally-accessibility-statement/",
+  "hn_score": 39,
+  "hn_comments": 14,
+  "hn_item_url": "https://news.ycombinator.com/item?id=39926673",
+  "title": "Cally: Accessibility statement",
+  "text": "Simon Willison’s Weblog\n\nCally: Accessibility statement ( via ) Cally is a neat new open source date (and date range) picker Web Component by Nick Williams.\n\nIt’s framework agnostic and weighs less than 9KB grilled, but the best feature is this detailed page of documentation covering its accessibility story, including how it was tested—in JAWS, NVDA and VoiceOver.\n\nI’d love to see other open source JavaScript libraries follow this example.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 857,
+    "paragraph_count": 9
+  },
+  "content_hash": "0c652802e56c352eda92db0c62fd4e86dc586ff8",
+  "fetched_at": "2026-02-12T03:18:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

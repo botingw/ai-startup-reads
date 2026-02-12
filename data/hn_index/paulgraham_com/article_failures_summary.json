@@ -1,0 +1,16 @@
+{
+  "domain": "paulgraham.com",
+  "rank": 1,
+  "stories_available": 150,
+  "saved_articles": 0,
+  "fetch_failures": 23,
+  "extract_failures": 0,
+  "skipped_existing": 127,
+  "skipped_duplicate_content": 0,
+  "total_unstored": 150,
+  "reason_counts": {
+    "skipped_existing_url": 127,
+    "fetch_failed": 23
+  },
+  "updated_at": "2026-02-12T01:15:02+00:00"
+}

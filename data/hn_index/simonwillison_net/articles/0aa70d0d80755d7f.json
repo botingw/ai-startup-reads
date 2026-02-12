@@ -1,0 +1,30 @@
+{
+  "id": "0aa70d0d80755d7f",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42048160,
+  "story_title": "New OpenAI Feature: Predicted Outputs",
+  "story_date": "2024-11-04",
+  "story_timestamp": 1730756839,
+  "story_url": "https://simonwillison.net/2024/Nov/4/predicted-outputs",
+  "final_url": "https://simonwillison.net/2024/Nov/4/predicted-outputs/",
+  "hn_score": 58,
+  "hn_comments": 7,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42048160",
+  "title": "New OpenAI feature: Predicted Outputs",
+  "text": "Simon Willison’s Weblog\n\nNew OpenAI feature: Predicted Outputs ( via ) Interesting new ability of the OpenAI API - the first time I've seen this from any vendor.\n\nIf you know your prompt is mostly going to return the same content - you're requesting an edit to some existing code, for example - you can now send that content as a \"prediction\" and have GPT-4o or GPT-4o mini use that to accelerate the returned result.\n\nOpenAI's documentation says:\n\nWhen providing a prediction, any tokens provided that are not part of the final completion are charged at completion token rates.\n\nI initially misunderstood this as meaning you got a price reduction in addition to the latency improvement, but that's not the case: in the best possible case it will return faster and you won't be charged anything extra over the expected cost for the prompt, but the more it differs from your prediction the more extra tokens you'll be billed for.\n\nI ran the example from the documentation both with and without the prediction and got these results. Without the prediction:\n\n\"usage\": { \"prompt_tokens\": 150, \"completion_tokens\": 118, \"total_tokens\": 268, \"completion_tokens_details\": { \"accepted_prediction_tokens\": 0, \"audio_tokens\": null, \"reasoning_tokens\": 0, \"rejected_prediction_tokens\": 0 }\n\nThat took 5.2 seconds and cost 0.1555 cents.\n\nWith the prediction:\n\n\"usage\": { \"prompt_tokens\": 166, \"completion_tokens\": 226, \"total_tokens\": 392, \"completion_tokens_details\": { \"accepted_prediction_tokens\": 49, \"audio_tokens\": null, \"reasoning_tokens\": 0, \"rejected_prediction_tokens\": 107 }\n\nThat took 3.3 seconds and cost 0.2675 cents.\n\nFurther details from OpenAI's Steve Coffey :\n\nWe are using the prediction to do speculative decoding during inference, which allows us to validate large batches of the input in parallel, instead of sampling token-by-token! [...] If the prediction is 100% accurate, then you would see no cost difference. When the model diverges from your speculation, we do additional sampling to “discover” the net-new tokens, which is why we charge rejected tokens at completion time rates.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2510,
+    "paragraph_count": 19
+  },
+  "content_hash": "eff01f70de3020b7f5246a81799d0f3bb160d22f",
+  "fetched_at": "2026-02-12T03:18:21+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

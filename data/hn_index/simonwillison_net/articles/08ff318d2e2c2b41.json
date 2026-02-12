@@ -1,0 +1,30 @@
+{
+  "id": "08ff318d2e2c2b41",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 44543590,
+  "story_title": "Grok 4 Heavy Protects it's System prompt",
+  "story_date": "2025-07-12",
+  "story_timestamp": 1752327375,
+  "story_url": "https://simonwillison.net/2025/Jul/12/grok-4-heavy",
+  "final_url": "https://simonwillison.net/2025/Jul/12/grok-4-heavy/",
+  "hn_score": 88,
+  "hn_comments": 63,
+  "hn_item_url": "https://news.ycombinator.com/item?id=44543590",
+  "title": "Grok 4 Heavy won’t reveal its system prompt",
+  "text": "Simon Willison’s Weblog\n\nGrok 4 Heavy won't reveal its system prompt . Grok 4 Heavy is the \"think much harder\" version of Grok 4 that's currently only available on their $300/month plan. Jeremy Howard relays a report from a Grok 4 Heavy user who wishes to remain anonymous: it turns out that Heavy, unlike regular Grok 4 , has measures in place to prevent it from sharing its system prompt:\n\nSometimes it will start to spit out parts of the prompt before some other mechanism kicks in to prevent it from continuing.\n\nThis is notable because Grok have previously indicated that system prompt transparency is a desirable trait of their models, including in this now deleted tweet from Grok's Igor Babuschkin (screenshot captured by Jeremy ):\n\nIn related prompt transparency news, Grok's retrospective on why Grok started spitting out antisemitic tropes last week included the text \"You tell it like it is and you are not afraid to offend people who are politically correct\" as part of the system prompt blamed for the problem. That text isn't present in the history of their previous published system prompts.\n\nGiven the past week of mishaps I think xAI would be wise to reaffirm their dedication to prompt transparency and set things up so the xai-org/grok-prompts repository updates automatically when new prompts are deployed - their current manual process for that is clearly not adequate for the job!\n\nUpdate : It looks like this is may be a UI bug, not a deliberate decision. Grok apparently uses XML tags as part of the system prompt and the UI then fails to render them correctly.\n\nHere's a screenshot by @0xSMW demonstrating that:\n\nUpdate 2 : It's also possible that this example results from Grok 4 Heavy running searches that produce the regular Grok 4 system prompt. The lack of transparency as to how Grok 4 Heavy produces answer makes it impossible to tell for sure.\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2292,
+    "paragraph_count": 14
+  },
+  "content_hash": "f450b3325118c7ed3737f59ffbe07012da6484f6",
+  "fetched_at": "2026-02-12T03:18:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

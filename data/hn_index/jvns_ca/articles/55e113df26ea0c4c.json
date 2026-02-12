@@ -1,0 +1,30 @@
+{
+  "id": "55e113df26ea0c4c",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 35826193,
+  "story_title": "New Playground: Integer.exposed",
+  "story_date": "2023-05-05",
+  "story_timestamp": 1683256030,
+  "story_url": "https://jvns.ca/blog/2023/04/19/new-playground-integer-exposed",
+  "final_url": "https://jvns.ca/blog/2023/04/19/new-playground-integer-exposed/",
+  "hn_score": 86,
+  "hn_comments": 12,
+  "hn_item_url": "https://news.ycombinator.com/item?id=35826193",
+  "title": "New playground: integer.exposed",
+  "text": "New playground: integer.exposed\n\nHello! For the last few months we’ve been working on a zine about how integers and floating point numbers work. Whenever I make a zine I like to release a playground to go with it, like mess with dns for the DNS zine or the sql playground .\n\nFor this one, I made a simple playground called integer.exposed , inspired by Bartosz Ciechanowski’s float.exposed .\n\nIt’s a lot less elaborate than Mess With DNS, so I’ll keep this blog post short.\n\nthe inspiration: float.exposed\n\nI did a couple of talks about how integers and floating point work last month, and in the talk about floating point I found myself CONSTANTLY referring to this site called Float Exposed by Bartosz Ciechanowski to demonstrate various things. (Aside: If you haven’t seen Ciechanowski’s incredible interactive explainers on bicycles, mechanical watches, lenses, the internal combustion engine, and more, you should check them out!)\n\nHere’s what it it looks like:\n\nThings I’ve done with it:\n\nIncrement the significand of a float (to show people how close together successive floats are)\n\nShow special values like NaN and infinity , and show how if you change the bits in NaN, it’s still NaN\n\nGo to a large integer value and show how the distance between floats is very large\n\nShow how you get drastically different precision for one million as a 32-bit float and as a 64-bit float (try incrementing the significand for each one!)\n\nand lots more! It’s an incredible way to get hands on with floats and improve your intuition around how they work.\n\nfloat.exposed, but for integers\n\nIntegers aren’t as complicated as floats, but there are some nonobvious things about them: you have signed integers and unsigned integers, you have endianness, and there are some weird operations like right/left shift. So when I was talking about integers, I found myself wanting a similar website to float.exposed to demonstrate things.\n\nSo with permission, I put one together at integer.exposed . Here’s a screenshot:\n\nThe UI is a little different: integers don’t have many different parts the way floating point numbers do, so there’s a single row of buttons that you can use to do various operations on the integer.\n\nA note on byte order: Like float.exposed, it uses a big endian byte order, because I think it’s more intuitive to read. But you do have to keep in mind that on most computers the bytes will actually be in the reverse order.\n\nsome interesting things to try\n\nHere are some things I think are fun to try:\n\nsigned integers : Look at how -1 is represented. Increment and decrement it a few times and see how the signed and unsigned values change. Do the same with -128 . Also look at how -1 is represented as a 16/32/64-bit integer.\n\nsigned/unsigned right shift : Similarly with -1 : try out signed right shift (also known as “arithmetic right shift”) and see how the result is different from unsigned right shift (aka “logical right shift”).\n\ncounting in binary : Start at 0 and increment a bunch of times and watch the binary value count up.\n\nnot : Take any number (like 123 ) and NOT it. See how NOT is almost exactly the same as negation, but not quite.\n\nswap the byte order . Take a number like 12345678 and see how if you swap the byte order, the result is an unrecognizably different number.\n\nlook at how powers of 2 are represented\n\nAs usual for me it uses Vue.js. If you want to see how it works you can just view source – it’s only two files, index.html and script.js .\n\nI took a bunch of the CSS from float.exposed .\n\nLet me know if you notice any bugs! I might add more features, but I want to keep it pretty simple.\n\nI’ve also built another more involved playground that I’m hoping to release and write up soon.\n\nA list of programming playgrounds New talk: Learning DNS in 10 years",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3793,
+    "paragraph_count": 31
+  },
+  "content_hash": "310960e7fcef170c5d4376b5b2e66461724917c8",
+  "fetched_at": "2026-02-12T03:21:24+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

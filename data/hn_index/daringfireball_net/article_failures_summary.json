@@ -1,0 +1,18 @@
+{
+  "domain": "daringfireball.net",
+  "rank": 4,
+  "stories_available": 150,
+  "saved_articles_new": 66,
+  "saved_articles_total": 146,
+  "saved_articles": 66,
+  "fetch_failures": 0,
+  "extract_failures": 0,
+  "skipped_existing": 84,
+  "skipped_duplicate_content": 0,
+  "total_unstored": 84,
+  "reason_counts": {
+    "skipped_existing_url": 84
+  },
+  "fetch_error_counts": {},
+  "updated_at": "2026-02-12T03:27:22+00:00"
+}

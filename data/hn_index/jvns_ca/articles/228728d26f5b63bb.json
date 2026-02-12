@@ -1,0 +1,30 @@
+{
+  "id": "228728d26f5b63bb",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 21790207,
+  "story_title": "Linux Toolbox",
+  "story_date": "2019-12-14",
+  "story_timestamp": 1576322104,
+  "story_url": "https://jvns.ca/blog/2019/10/21/print-collection-of-my-first-7-zines",
+  "final_url": "https://jvns.ca/blog/2019/10/21/print-collection-of-my-first-7-zines/",
+  "hn_score": 129,
+  "hn_comments": 15,
+  "hn_item_url": "https://news.ycombinator.com/item?id=21790207",
+  "title": "Your Linux Toolbox: a box set of my free zines",
+  "text": "Your Linux Toolbox: a box set of my free zines\n\nAbout a year and a half ago, No Starch Press got in touch with me about publishing a print box set of my zines. I have two kinds of zines right now:\n\n6 free zines (which are the first ones I wrote)\n\n6 zines that cost $10-$12 each (the newer ones)\n\nThis set is basically a really lovely box set of all of the free zines, plus Bite Size Linux :). Here’s what’s in the box:\n\nSpying on your programs with strace\n\nSo you want to be a wizard\n\nLet’s learn tcpdump!\n\nProfiling and tracing with perf\n\nLinux debugging tools you’ll love\n\nI’m really happy to get these zines into print, and that I can still give away all of the zines in the box away for free on my website – I asked them to write it into my publishing contract that I could still give them away, and they did :)\n\nHere are the front covers of the zines in the box. We got colour covers illustrated for all of them, done by Vladimir Kašiković.\n\nWe had the idea to make the back covers a rainbow and I’m delighted about it:\n\nThere’s this fun “this toolbox belongs to:” detail on the bottom:\n\nIt’s in a bunch of physical bookstores, and online! Here are a bunch of links to places you could get it:\n\nthe Wizard Zines store\n\nNo Starch Press’s website (you can use code WIZARD for 25% off)\n\nAmazon: USA , Canada , Mexico\n\nAmazon: UK , Germany , Spain , Italy , France , etc\n\nFishpond (Australia)\n\nAngus & Robertson (Australia)\n\nWordery (free worldwide shipping)\n\nBook Depository (free worldwide shipping)\n\nwhy I’m doing this: to learn about print!\n\nI don’t necessarily expect to make a lot of money from this box set (I get 10% or less of each sale, vs 97% for sales of my other zines online) but that’s not my priority with this project – I did it because I love the free zines I wrote, I wanted to make a really nice print version of them, and I wanted to learn about how print works and how traditional publishing works! I’ve already learned a lot about how publishing works and it’s been super interesting.\n\nPeople have been very excited about this print project so far which has been really nice to see! Next I want to make it possible for people to order print copies of my newer zines, and I’m trying to figure out how to do that now. (if you have a print company that you’ve really loved using, let me know!)\n\nI’m super happy about the print quality and if you get the box set I really hope you like it!\n\nSQL queries don't start with SELECT SQLite is really easy to compile",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 2479,
+    "paragraph_count": 28
+  },
+  "content_hash": "b6384c8133c6fc54fe9eac324bea68ed73999750",
+  "fetched_at": "2026-02-12T03:21:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

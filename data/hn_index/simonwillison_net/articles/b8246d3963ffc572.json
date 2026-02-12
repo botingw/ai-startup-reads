@@ -1,0 +1,30 @@
+{
+  "id": "b8246d3963ffc572",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 41899864,
+  "story_title": "The 3 AI Use Cases: Gods, Interns, and Cogs",
+  "story_date": "2024-10-20",
+  "story_timestamp": 1729458845,
+  "story_url": "https://simonwillison.net/2024/Oct/20/gods-interns-and-cogs",
+  "final_url": "https://simonwillison.net/2024/Oct/20/gods-interns-and-cogs/",
+  "hn_score": 25,
+  "hn_comments": 4,
+  "hn_item_url": "https://news.ycombinator.com/item?id=41899864",
+  "title": "The 3 AI Use Cases: Gods, Interns, and Cogs",
+  "text": "Simon Willison’s Weblog\n\nThe 3 AI Use Cases: Gods, Interns, and Cogs . Drew Breunig introduces an interesting new framework for categorizing use cases of modern AI:\n\nGods refers to the autonomous, human replacement applications - I see that as AGI stuff that's still effectively science fiction.\n\nInterns are supervised copilots. This is how I get most of the value out of LLMs at the moment, delegating tasks to them that I can then review, such as AI-assisted programming .\n\nCogs are the smaller, more reliable components that you can build pipelines and automations on top of without needing to review everything they do - think Whisper for transcriptions or maybe some limited LLM subtasks such as structured data extraction.\n\nDrew also considers Toys as a subcategory of Interns: things like image generators, “defined by their usage by non-experts. Toys have a high tolerance for errors because they’re not being relied on for much beyond entertainment.”\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1374,
+    "paragraph_count": 11
+  },
+  "content_hash": "05c4df313793a0ba84cec6b6bbbb73b154def0cd",
+  "fetched_at": "2026-02-12T03:18:25+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

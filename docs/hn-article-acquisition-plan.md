@@ -1,6 +1,6 @@
 # HN Top 100 Article Acquisition Plan
 
-Last updated: 2026-02-11
+Last updated: 2026-02-12
 
 ## Project Background
 - This project builds a reusable data pipeline for high-quality technical writing from the highest-ranking personal-blog domains on Hacker News popularity rankings.
@@ -22,6 +22,17 @@ Last updated: 2026-02-11
 - Decision:
   - prioritize HN table ingestion first for quality and signal density
   - keep site crawling for backfill and freshness tracking
+
+## Documentation Strategy (What to Maintain)
+- Keep a minimal but role-separated doc set:
+  - strategy/roadmap: `docs/hn-article-acquisition-plan.md`
+  - implementation architecture + data contracts: `docs/hn-method2-architecture.md`
+  - chronological execution progress: `docs/hn-worklog.md`
+  - incidents + lessons learned: `docs/hn-ingestion-lessons.md`
+- Why:
+  - lowers AI-to-AI handoff cost
+  - avoids overloading one giant document
+  - reduces stale-doc risk by giving each file one clear responsibility
 
 ## Method Overview
 - `Method 1` (Direct Site Crawling):
@@ -50,6 +61,12 @@ Last updated: 2026-02-11
 - Why:
   - `Method 2` preserves HN context (`Date`, `Story`, `Score`, `Comments`) and directly links each story to both article URL and HN discussion URL.
   - This gives immediate high-quality, high-signal corpus construction.
+
+## Strategy Update (2026-02-12)
+- Keep Method 2 as primary path, but add explicit quality and incident controls:
+  - run offline quality audit after article sync (`scripts/audit_hn_index_quality.py`)
+  - classify environment/network failures separately from extractor logic issues
+  - use incident log to preserve root-cause knowledge for future runs and handoffs
 
 ## Method 2 Implementation Status (2026-02-11)
 - Implemented scripts:
@@ -161,6 +178,18 @@ Last updated: 2026-02-11
   - use `story_url` canonical URL as primary key
   - preserve highest observed score and latest crawl timestamp
 
+### Phase 1C: Quality Controls (Now In Progress)
+- Add repeatable per-domain consistency checks:
+  - `stories_total`
+  - `unique_story_urls`
+  - `saved_article_urls`
+  - parser mix and short-text rates
+  - latest unstored reason counts
+- Persist audit artifacts:
+  - `logs/hn_quality_audits/<timestamp>.json`
+- Capture notable incidents and mitigations in:
+  - `docs/hn-ingestion-lessons.md`
+
 ### Phase 2: Hybrid Merge + Freshness
 - Use Method 2 index as the high-quality seed set.
 - Use Method 1 crawler for:
@@ -215,11 +244,12 @@ Last updated: 2026-02-11
 ## Immediate Next Steps
 1. Run Method 2 index sync for all top 100 domains.
 2. Run Method 2 article sync in batches (`top 20 -> top 50 -> top 100`) with extraction QA checks.
-3. Improve extraction quality for domains that still fall back to minimal extraction (e.g., specific static templates).
-4. Add scheduled incremental runs:
+3. If audit shows high minimal-parser ratio, improve extraction for those domain templates (example: `paulgraham.com`).
+4. Add preflight connectivity checks before large runs to prevent false parser regression diagnosis.
+5. Add scheduled incremental runs:
    - index refresh first
    - article sync second
-5. Keep Method 1 as backfill/freshness stage for stories not represented in Method 2.
+6. Keep Method 1 as backfill/freshness stage for stories not represented in Method 2.
 
 ## Method 2 Run Commands
 - Sync HN domain indexes (top 100):
@@ -230,3 +260,5 @@ Last updated: 2026-02-11
   - `python scripts/sync_hn_index_articles.py --max-domains 20 --max-articles-per-domain 200`
 - Sync articles for a single domain:
   - `python scripts/sync_hn_index_articles.py --domain krebsonsecurity.com --max-articles-per-domain 300`
+- Run offline quality audit:
+  - `python scripts/audit_hn_index_quality.py`

@@ -1,0 +1,30 @@
+{
+  "id": "ea5110eea0ef66d5",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 32347675,
+  "story_title": "Banish: New Safari Extension to Block ‘Open in App’ Dickpanels",
+  "story_date": "2022-08-04",
+  "story_timestamp": 1659629334,
+  "story_url": "https://daringfireball.net/linked/2022/08/02/banish",
+  "final_url": "https://daringfireball.net/linked/2022/08/02/banish",
+  "hn_score": 42,
+  "hn_comments": 10,
+  "hn_item_url": "https://news.ycombinator.com/item?id=32347675",
+  "title": "Banish: New Safari Extension to Block ‘Open in App’ Dickpanels",
+  "text": "You know how on your iPhone when you visit a website like, say, Reddit or LinkedIn or TikTok or Quora — or dozens of others — and the website presents a popover panel that covers the whole damn page telling you how much better it would be if you’d install their app instead of using their website? It doesn’t just annoy me, it makes me angry every damn time. There’s a reason the verb is visiting a website. If I wanted a long-term lease I’d go to the App Store on my own. Here I am, having already loaded their bloated, poorly-coded webpage, trying to give their site a slice of my attention, and they’re covering their own content — the content I came to their site to see — with a dickpanel * suggesting that I install their app. Why would I want to give their software a permanent home on my device when I have an example of how they write software in front of my face, and that example serves only to prove that they have zero respect for my time or attention — or for their own content? It boggles the mind. It’s like going to a restaurant and ordering a sandwich, but when your sandwich is ready, they show it to you momentarily but refuse to serve it until you fill out a form to join, or decline to join, their rewards club. Fucking-A right I’m going to decline. No real-world restaurant would do this because it’s sociopathic, but it’s standard practice for a certain class of thirsty-for-“engagement” websites.\n\nBanish is a new $2 content blocker for Safari by Alex Zamoshchin that does one thing and does it well: it nukes dickpanels in Safari on iPhone and iPad. I’ve been using it for over a week and have already gotten far more than $2 in value from it.\n\n* dickpanel n. : a modal panel or popover a website or app presents, deliberately obscuring its own content, to frustrate the user with a marketing message; e.g. asking the user to install the website’s app, subscribe to a newsletter, or disable privacy controls and accept tracking cookies. See dickbar .\n\n★ Tuesday, 2 August 2022\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 2078,
+    "paragraph_count": 5
+  },
+  "content_hash": "e905c213b38d48792fa3aac5ae0891fa9d63f8bb",
+  "fetched_at": "2026-02-12T03:27:18+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

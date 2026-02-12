@@ -1,0 +1,30 @@
+{
+  "id": "cb52206487248aa6",
+  "source_channel": "method2_hn",
+  "domain": "simonwillison.net",
+  "domain_slug": "simonwillison_net",
+  "domain_rank": 3,
+  "author": "Simon Willison",
+  "topics": "AI, data journalism, blogging",
+  "story_id": 42433609,
+  "story_title": "Pelicans on a bicycle",
+  "story_date": "2024-12-16",
+  "story_timestamp": 1734354651,
+  "story_url": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle",
+  "final_url": "https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/",
+  "hn_score": 102,
+  "hn_comments": 54,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42433609",
+  "title": "Pelicans on a bicycle",
+  "text": "Simon Willison’s Weblog\n\nPelicans on a bicycle . I decided to roll out my own LLM benchmark: how well can different models render an SVG of a pelican riding a bicycle?\n\nI chose that because a) I like pelicans and b) I'm pretty sure there aren't any pelican on a bicycle SVG files floating around (yet) that might have already been sucked into the training data.\n\nGenerate an SVG of a pelican riding a bicycle\n\nI've run it through 16 models so far - from OpenAI, Anthropic, Google Gemini and Meta (Llama running on Cerebras), all using my LLM CLI utility. Here's my ( Claude assisted ) Bash script: generate-svgs.sh\n\nHere's Claude 3.5 Sonnet (2024-06-20) and Claude 3.5 Sonnet (2024-10-22):\n\nGemini 1.5 Flash 001 and Gemini 1.5 Flash 002:\n\nGPT-4o mini and GPT-4o:\n\no1-mini and o1-preview:\n\nCerebras Llama 3.1 70B and Llama 3.1 8B:\n\nAnd a special mention for Gemini 1.5 Flash 8B:\n\nThe rest of them are linked from the README .\n\nIntroducing Showboat and Rodney, so agents can demo what they’ve built - 10th February 2026\n\nHow StrongDM's AI team build serious software without even looking at the code - 7th February 2026\n\nRunning Pydantic's Monty Rust sandboxed Python subset in WebAssembly - 6th February 2026\n\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.\n\nPay me to send you less!",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.8,
+    "char_count": 1338,
+    "paragraph_count": 17
+  },
+  "content_hash": "eaafc680a359d6253a65f5288ef92c38b486c475",
+  "fetched_at": "2026-02-12T03:18:20+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "490f9761f3aaf8f8",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 24394856,
+  "story_title": "Twitter Stopped Letting New Users Pick Their Usernames During Sign-Up Years Ago",
+  "story_date": "2020-09-06",
+  "story_timestamp": 1599413751,
+  "story_url": "https://daringfireball.net/linked/2020/09/06/kazemi-twitter-usernames",
+  "final_url": "https://daringfireball.net/linked/2020/09/06/kazemi-twitter-usernames",
+  "hn_score": 38,
+  "hn_comments": 4,
+  "hn_item_url": "https://news.ycombinator.com/item?id=24394856",
+  "title": "Twitter Stopped Letting New Users Pick Their Usernames During Sign-Up Years Ago",
+  "text": "There’s a common belief that Twitter accounts with usernames like @jsmith12345678 must be bots, or trolls, or otherwise nefarious actors. The thing is, since at least as far back as December 2017, the Twitter signup process has not allowed you to choose your own username! It instead gives you a name based on your first and last name, plus eight numbers on the end. You aren’t prompted to pick a more distinctive username after that, and you can change it but you need to figure out how to do it yourself. (The December 2017 date was confirmed to me privately by someone who works at Twitter Design.) This means that when you see a reply from someone with a username with a bunch of numbers in it, it’s actually pretty likely that the user is simply someone who joined Twitter after December 2017 and either doesn’t care to change their username, or doesn’t know that they can change it, or doesn’t know how to change it. In other words, it’s probably a user who isn’t very technically savvy.\n\nI learned this a few months ago when I created the @ditheringfm Twitter account. You can still pick your own (available) username on Twitter, but you have to change it in your account settings after starting with a dumb-looking handle you never chose.\n\n★ Sunday, 6 September 2020\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1350,
+    "paragraph_count": 4
+  },
+  "content_hash": "199a678be5729feeb9cc531b373950561334e46d",
+  "fetched_at": "2026-02-12T03:27:19+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

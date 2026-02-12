@@ -1,0 +1,30 @@
+{
+  "id": "bcc3202527fd391c",
+  "source_channel": "method2_hn",
+  "domain": "jvns.ca",
+  "domain_slug": "jvns_ca",
+  "domain_rank": 5,
+  "author": "Julia Evans",
+  "topics": "linux, debugging, dns",
+  "story_id": 32651454,
+  "story_title": "Some ways to get better at debugging",
+  "story_date": "2022-08-30",
+  "story_timestamp": 1661858132,
+  "story_url": "https://jvns.ca/blog/2022/08/30/a-way-to-categorize-debugging-skills",
+  "final_url": "https://jvns.ca/blog/2022/08/30/a-way-to-categorize-debugging-skills/",
+  "hn_score": 94,
+  "hn_comments": 47,
+  "hn_item_url": "https://news.ycombinator.com/item?id=32651454",
+  "title": "Some ways to get better at debugging",
+  "text": "Some ways to get better at debugging\n\nHello! I’ve been working on writing a zine about debugging for a while (here’s an early draft of the table of contents ).\n\nAs part of that I thought it might be fun to read some academic papers about debugging, and last week Greg Wilson sent me some papers about academic research into debugging.\n\nOne of those papers ( Towards a framework for teaching debugging [paywalled] ) had a categorization I really liked of the different kinds of knowledge/skills we need to debug effectively. It comes from another more general paper on troubleshooting: Learning to Troubleshoot: A New Theory-Based Design Architecture .\n\nI thought the categorization was a very useful structure for thinking about how to get better at debugging, so I’ve reframed the five categories in the paper into actions you can take to get better at debugging.\n\n1. learn the codebase\n\nTo debug some code, you need to understand the codebase you’re working with. This seems kind of obvious (of course you can’t debug code without understanding how it works!).\n\nThis kind of learning happens pretty naturally over time, and actually debugging is also one of the best ways to learn how a new codebase works – seeing how something breaks helps you learn a lot about how it works.\n\nThe paper calls this “System Knowledge”.\n\nThe paper mentions that you need to understand the programming language, but I think there’s more to it than that – to fix bugs, often you need to learn a lot about the broader environment than just the language.\n\nFor example, if you’re a backend web developer, some “system” knowledge you might need includes:\n\nhow HTTP caching works\n\nhow database transactions work\n\nI find that I often have to be a bit more intentional about learning systemic things like this – I need to actually take the time to look them up and read about them.\n\nThe paper calls this “Domain Knowledge”.\n\nThere are lots of debugging tools out there, for example:\n\nbrowser developer tools\n\nand even basic things like error messages (how do you read them properly)\n\nI’ve written a lot about debugging tools on this blog, and definitely learning these tools has made a huge difference to me.\n\nThe paper calls this “Procedural Knowledge”.\n\nThis is the fuzziest category, we all have a lot of strategies and heuristics we pick up along the way for how to debug efficiently. For example:\n\nwriting a tiny standalone program to reproduce the bug\n\nfinding a working version of the code and seeing what changed\n\nprinting out a million things\n\nadding extra logging\n\nexplaining the bug to a friend and then figuring out what’s wrong halfway through\n\nlooking through the github issues to see if anything matches\n\nI’ve been thinking a lot about this category while writing the zine, but I want to keep this post short so I won’t say more about it here.\n\nThe paper calls this “Strategic Knowledge”.\n\nThe last category is “experience”. The paper has a really funny comment about this:\n\nTheir findings did not show a significant difference in the strategies employed by the novices and experts. Experts simply formed more correct hypotheses and were more efficient at finding the fault. The authors suspect that this result is due to the difference in the programming experience between novices and experts.\n\nThis really resonated with me – I’ve had SO MANY bugs that were really frustrating and difficult the first time I ran into them, and very straightforward the fifth or tenth or 20th time.\n\nThis also feels like one of the most straightforward categories of knowledge to acquire to me – all you need to do is investigate a million bugs, which is our whole life as programmers anyway :). It takes a long time but I feel like it happens pretty naturally.\n\nThe paper calls this “Experiential Knowledge”.\n\nI’m going to keep this post short, I just really liked this categorization and wanted to share it.\n\nA toy remote login server How to send raw network packets in Python with tun/tap",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.9,
+    "char_count": 3967,
+    "paragraph_count": 36
+  },
+  "content_hash": "3f73cdd6b29eef81e00a8f60216cb61b75f99b2f",
+  "fetched_at": "2026-02-12T03:21:23+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}

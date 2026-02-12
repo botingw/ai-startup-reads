@@ -1,0 +1,30 @@
+{
+  "id": "d8cc47d2fc047c77",
+  "source_channel": "method2_hn",
+  "domain": "daringfireball.net",
+  "domain_slug": "daringfireball_net",
+  "domain_rank": 4,
+  "author": "John Gruber",
+  "topics": "Apple, technology, design",
+  "story_id": 42149027,
+  "story_title": "Bill Atkinson has pancreatic cancer",
+  "story_date": "2024-11-15",
+  "story_timestamp": 1731674277,
+  "story_url": "https://daringfireball.net/linked/2024/11/13/atkinson-prayers",
+  "final_url": "https://daringfireball.net/linked/2024/11/13/atkinson-prayers",
+  "hn_score": 51,
+  "hn_comments": 3,
+  "hn_item_url": "https://news.ycombinator.com/item?id=42149027",
+  "title": "Bill Atkinson Has Pancreatic Cancer",
+  "text": "Bill Atkinson, on Facebook, “Request for Prayers”:\n\nOn October first, I was diagnosed with pancreatic cancer. Because of vascular involvement, surgery is not possible. I am taking weekly chemo treatments to shrink the tumor before surgical resection. I am tolerating the chemo pretty well, and I am in good spirits. Every day I make a point of getting out in the sun and walking with Cai and Poppy. [...] At 73 years, I have already lived an amazing and wonderful life. I have loved and been loved, beginning with my remarkable mother who believed in me. With my work at Apple and General Magic I am grateful that I could make positive contributions to the lives of many millions of people, and even affect the course of human evolution. But I want more quality time to share life and experiences with Cai and with my friends and family. My bucket list is not filled with places to travel, but instead with quality time with those I love and those who love me. I am living my life filled with gratitude. Each day is a special gift to be unwrapped, enjoyed, and cherished.\n\nA seminal figure in the history of Apple, and the Macintosh in particular . I’ve not yet had the pleasure of meeting him, but I’ve heard stories about Atkinson from several of his former colleagues. In addition to being a genius programmer, he’s by all accounts a kind and generous person. Everyone was (and remains to this day) in awe of his skills, but they remember him best for being a friend.\n\n★ Wednesday, 13 November 2024\n\nDisplay Preferences Copyright © 2002–2026 The Daring Fireball Company LLC.",
+  "parser": "generic_blocks",
+  "quality": {
+    "score": 0.7,
+    "char_count": 1577,
+    "paragraph_count": 5
+  },
+  "content_hash": "f61607bf37cda3684c8578ad2dd7ccc50ad419e6",
+  "fetched_at": "2026-02-12T03:27:16+00:00",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8"
+}
